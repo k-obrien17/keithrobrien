@@ -1,6 +1,90 @@
 {
   "changes": [
     {
+      "date": "2026-12-01",
+      "type": "added",
+      "title": "In Blood",
+      "artists": "Ladytron",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "title": "time loop at hot slit",
+      "artists": "PISS",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "title": "Waiting To Know You",
+      "artists": "The Fiery Furnaces",
+      "year": 2006
+    },
+    {
+      "date": "2026-12-01",
+      "type": "removed",
+      "title": "Let's Make Love and Listen to Death From Above",
+      "artists": "CSS",
+      "year": 2006
+    },
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "title": "Sweepstakes Prize",
+      "artists": "Mirah",
+      "year": 2000
+    },
+    {
+      "date": "2026-12-01",
+      "type": "removed",
+      "title": "The Real Slim Shady",
+      "artists": "Eminem",
+      "year": 2000
+    },
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "title": "1880 Or So",
+      "artists": "Television",
+      "year": 1992
+    },
+    {
+      "date": "2026-12-01",
+      "type": "removed",
+      "title": "They Reminisce Over You (T.R.O.Y.)",
+      "artists": "Pete Rock & C.L. Smooth",
+      "year": 1992
+    },
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "title": "Primitive Painters",
+      "artists": "Felt",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-01",
+      "type": "removed",
+      "title": "Tarzan Boy",
+      "artists": "Baltimora",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "title": "Fortune - Remastered Edition",
+      "artists": "Felt",
+      "year": 1982
+    },
+    {
+      "date": "2026-12-01",
+      "type": "removed",
+      "title": "The Safety Dance",
+      "artists": "Men Without Hats",
+      "year": 1982
+    },
+    {
       "date": "2026-11-26",
       "type": "added",
       "title": "Ivy",
@@ -1122,11 +1206,6 @@
           "artists": "The Go-Go's"
         },
         {
-          "id": "4UB3TaEGEY9WoOpxYNMgy4",
-          "title": "The Safety Dance",
-          "artists": "Men Without Hats"
-        },
-        {
           "id": "3aAuIvgJGdp4wWd60riWfB",
           "title": "Valerie",
           "artists": "Steve Winwood"
@@ -1205,6 +1284,11 @@
           "id": "1Ulh5rWbhhV3PltDadTBZC",
           "title": "State Trooper",
           "artists": "Bruce Springsteen"
+        },
+        {
+          "id": "23PTGGR1SfiHNj2pv1nFfR",
+          "title": "Fortune - Remastered Edition",
+          "artists": "Felt"
         }
       ]
     },
@@ -1487,9 +1571,9 @@
           "artists": "Nena"
         },
         {
-          "id": "273uCXd7NPrInaiNqtkOrA",
-          "title": "Tarzan Boy",
-          "artists": "Baltimora"
+          "id": "6lNdJVx5QloSub5FcX9Pmm",
+          "title": "Primitive Painters",
+          "artists": "Felt"
         }
       ]
     },
@@ -2412,14 +2496,39 @@
           "artists": "Luscious Jackson"
         },
         {
+          "id": "7tUEDtHchueeUJTfEFEhii",
+          "title": "Right Here - Human Nature Radio Mix",
+          "artists": "SWV"
+        },
+        {
+          "id": "25CbtOzU8Pn17SAaXFjIR3",
+          "title": "Take The Power Back",
+          "artists": "Rage Against The Machine"
+        },
+        {
           "id": "3R97rNX7JnmshCWBwOSFet",
           "title": "My Lovin' (You're Never Gonna Get It)",
           "artists": "En Vogue"
         },
         {
-          "id": "05sOCR8SfGjcf7D6bsQfUp",
-          "title": "Silent All These Years - 2015 Remaster",
-          "artists": "Tori Amos"
+          "id": "5sFDReWLrZHLFZFjHsjUTS",
+          "title": "Would? (2022 Remaster)",
+          "artists": "Alice In Chains"
+        },
+        {
+          "id": "5JKSty49E9iv1Tj6lfx68n",
+          "title": "Crossover",
+          "artists": "EPMD"
+        },
+        {
+          "id": "786h4kDeZiX5nYvOwA3wtE",
+          "title": "These Are Days",
+          "artists": "10,000 Maniacs"
+        },
+        {
+          "id": "6I1ESyGhZAEzZvxkxGyUZS",
+          "title": "Dyslexic Heart",
+          "artists": "Paul Westerberg"
         },
         {
           "id": "6q03mlzKsM1m3TLpi6T6Cw",
@@ -2437,24 +2546,19 @@
           "artists": "Screaming Trees"
         },
         {
-          "id": "4wbDALtjwuwBxtMgjuumoi",
-          "title": "Goodbye",
-          "artists": "The Sundays"
-        },
-        {
-          "id": "25CbtOzU8Pn17SAaXFjIR3",
-          "title": "Take The Power Back",
-          "artists": "Rage Against The Machine"
-        },
-        {
           "id": "54sZxcHbQubdbmjEdAFp7w",
           "title": "When Will They Shoot?",
           "artists": "Ice Cube"
         },
         {
-          "id": "5sFDReWLrZHLFZFjHsjUTS",
-          "title": "Would? (2022 Remaster)",
-          "artists": "Alice In Chains"
+          "id": "05sOCR8SfGjcf7D6bsQfUp",
+          "title": "Silent All These Years - 2015 Remaster",
+          "artists": "Tori Amos"
+        },
+        {
+          "id": "4wbDALtjwuwBxtMgjuumoi",
+          "title": "Goodbye",
+          "artists": "The Sundays"
         },
         {
           "id": "263aNAQCeFSWipk896byo6",
@@ -2472,24 +2576,14 @@
           "artists": "PJ Harvey"
         },
         {
-          "id": "6I1ESyGhZAEzZvxkxGyUZS",
-          "title": "Dyslexic Heart",
-          "artists": "Paul Westerberg"
-        },
-        {
-          "id": "5JKSty49E9iv1Tj6lfx68n",
-          "title": "Crossover",
-          "artists": "EPMD"
-        },
-        {
           "id": "3nBOTBNCyICHIuWuZXaFSp",
           "title": "Monty Got A Raw Deal",
           "artists": "R.E.M."
         },
         {
-          "id": "2Mb3zpobD0CvJGWv6NpsPy",
-          "title": "They Reminisce Over You (T.R.O.Y.)",
-          "artists": "Pete Rock & C.L. Smooth"
+          "id": "0g2758Rj9D0iUUZxf7oLnY",
+          "title": "If I Can't Change Your Mind",
+          "artists": "Sugar"
         },
         {
           "id": "1jMhREZUQHgSO1tt1Bzte4",
@@ -2497,19 +2591,9 @@
           "artists": "Lush"
         },
         {
-          "id": "786h4kDeZiX5nYvOwA3wtE",
-          "title": "These Are Days",
-          "artists": "10,000 Maniacs"
-        },
-        {
           "id": "4G3dZN9o3o2X4VKwt4CLts",
           "title": "Passin' Me By",
           "artists": "The Pharcyde"
-        },
-        {
-          "id": "7tUEDtHchueeUJTfEFEhii",
-          "title": "Right Here - Human Nature Radio Mix",
-          "artists": "SWV"
         },
         {
           "id": "4eIfmbGZy21bvnBLHSf7DE",
@@ -2522,9 +2606,9 @@
           "artists": "Christina y Los Subterraneos"
         },
         {
-          "id": "0g2758Rj9D0iUUZxf7oLnY",
-          "title": "If I Can't Change Your Mind",
-          "artists": "Sugar"
+          "id": "5kRGLbl5wemYO1zFPjyJcz",
+          "title": "1880 Or So",
+          "artists": "Television"
         },
         {
           "id": "2ozI3VNDpzQbpVtZ34Y61G",
@@ -3497,11 +3581,6 @@
           "artists": "Coldplay"
         },
         {
-          "id": "3yfqSUWxFvZELEM4PmlwIR",
-          "title": "The Real Slim Shady",
-          "artists": "Eminem"
-        },
-        {
           "id": "1RwDsaft1szD0FO3DVEtaT",
           "title": "The Lost Art Of Keeping A Secret",
           "artists": "Queens of the Stone Age"
@@ -3565,6 +3644,11 @@
           "id": "3C41w4YPDCfGuxzQNjvk8O",
           "title": "Quality Control",
           "artists": "Jurassic 5"
+        },
+        {
+          "id": "7s3548yd3bletCda8v5zQs",
+          "title": "Sweepstakes Prize",
+          "artists": "Mirah"
         }
       ]
     },
@@ -4092,29 +4176,14 @@
       "playlistId": "498q4ir0TofGI5JqbxMr3x",
       "tracks": [
         {
+          "id": "0vek0LcCbvcMtj0GkXMMJy",
+          "title": "Do You Want To",
+          "artists": "Franz Ferdinand"
+        },
+        {
           "id": "57QpgJA1yNN5DyhYaN4x4p",
           "title": "Losing My Edge",
           "artists": "LCD Soundsystem"
-        },
-        {
-          "id": "4Fr6fS9B8HiAJ1VLwgPmIk",
-          "title": "What Else Is There? - Thin White Duke Mix",
-          "artists": "Röyksopp"
-        },
-        {
-          "id": "43pZjkhBz717I5X8xepfwm",
-          "title": "My Friend Dario",
-          "artists": "Vitalic"
-        },
-        {
-          "id": "3WBIrVpJjV6fthZLrlRNVL",
-          "title": "My Mathematical Mind",
-          "artists": "Spoon"
-        },
-        {
-          "id": "1u1YU1LE0FWHFOHpR2iXua",
-          "title": "Casimir Pulaski Day",
-          "artists": "Sufjan Stevens"
         },
         {
           "id": "01MBhRpvFkbeRwAp7gcF2W",
@@ -4122,19 +4191,49 @@
           "artists": "Beck"
         },
         {
-          "id": "0vek0LcCbvcMtj0GkXMMJy",
-          "title": "Do You Want To",
-          "artists": "Franz Ferdinand"
+          "id": "31rk2z6XreitvUgfJURMil",
+          "title": "The Corner",
+          "artists": "Common, The Last Poets"
+        },
+        {
+          "id": "5RjbFGeWVsCpw8EcE8OrvZ",
+          "title": "Gone",
+          "artists": "Kanye West, Consequence, Cam'ron"
+        },
+        {
+          "id": "24PWKmemCvqfyVXODhoKHW",
+          "title": "Sittin' Sidewayz (feat. Big Pokey)",
+          "artists": "Paul Wall, Big Pokey"
+        },
+        {
+          "id": "2ipfJdlc1OqoKRUSsjfpDw",
+          "title": "You Are A Runner And I Am My Father's Son",
+          "artists": "Wolf Parade"
+        },
+        {
+          "id": "78a7Z2OIPNySBCtyA8RDX1",
+          "title": "Soft Power",
+          "artists": "Ladytron"
+        },
+        {
+          "id": "43pZjkhBz717I5X8xepfwm",
+          "title": "My Friend Dario",
+          "artists": "Vitalic"
+        },
+        {
+          "id": "4Fr6fS9B8HiAJ1VLwgPmIk",
+          "title": "What Else Is There? - Thin White Duke Mix",
+          "artists": "Röyksopp"
+        },
+        {
+          "id": "2YxXuCdbUpil3P7tRjhW1t",
+          "title": "Banquet",
+          "artists": "Bloc Party"
         },
         {
           "id": "5ugzDiilhy6ILKmKfhEzd7",
           "title": "The Hand That Feeds",
           "artists": "Nine Inch Nails"
-        },
-        {
-          "id": "31rk2z6XreitvUgfJURMil",
-          "title": "The Corner",
-          "artists": "Common, The Last Poets"
         },
         {
           "id": "4bz7uB4edifWKJXSDxwHcs",
@@ -4147,29 +4246,14 @@
           "artists": "Clap Your Hands Say Yeah"
         },
         {
-          "id": "24PWKmemCvqfyVXODhoKHW",
-          "title": "Sittin' Sidewayz (feat. Big Pokey)",
-          "artists": "Paul Wall, Big Pokey"
-        },
-        {
           "id": "5JfrAbqlA9nppd2Qzh6Nxx",
           "title": "The Infanta",
           "artists": "The Decemberists"
         },
         {
-          "id": "24HPkbkXJsIFC4eyg63zgQ",
-          "title": "Wraith Pinned to the Mist and Other Games",
-          "artists": "of Montreal"
-        },
-        {
-          "id": "2ipfJdlc1OqoKRUSsjfpDw",
-          "title": "You Are A Runner And I Am My Father's Son",
-          "artists": "Wolf Parade"
-        },
-        {
-          "id": "5RjbFGeWVsCpw8EcE8OrvZ",
-          "title": "Gone",
-          "artists": "Kanye West, Consequence, Cam'ron"
+          "id": "3WBIrVpJjV6fthZLrlRNVL",
+          "title": "My Mathematical Mind",
+          "artists": "Spoon"
         },
         {
           "id": "3rN3BHWnlvRkXIhE7KGbSU",
@@ -4177,9 +4261,9 @@
           "artists": "Caribou"
         },
         {
-          "id": "78a7Z2OIPNySBCtyA8RDX1",
-          "title": "Soft Power",
-          "artists": "Ladytron"
+          "id": "1u1YU1LE0FWHFOHpR2iXua",
+          "title": "Casimir Pulaski Day",
+          "artists": "Sufjan Stevens"
         },
         {
           "id": "6Wce7iw9Mnr8LQFT0OsT5i",
@@ -4197,14 +4281,14 @@
           "artists": "Amerie"
         },
         {
-          "id": "2YxXuCdbUpil3P7tRjhW1t",
-          "title": "Banquet",
-          "artists": "Bloc Party"
-        },
-        {
           "id": "0Uk9wK9ykfIwlEMfWUj31q",
           "title": "Tropical Ice-land",
           "artists": "The Fiery Furnaces"
+        },
+        {
+          "id": "24HPkbkXJsIFC4eyg63zgQ",
+          "title": "Wraith Pinned to the Mist and Other Games",
+          "artists": "of Montreal"
         },
         {
           "id": "36Ad2OVdv1nLKlrSrgt9OU",
@@ -4332,11 +4416,6 @@
           "artists": "Clipse"
         },
         {
-          "id": "1Jd9W7k8DTnBSovDSxK77n",
-          "title": "Let's Make Love and Listen to Death From Above",
-          "artists": "CSS"
-        },
-        {
           "id": "2OD2gn76MbZTQnfvVpCUNq",
           "title": "Tell Me When to Go (feat. Keak da Sneak)",
           "artists": "E-40, Keak Da Sneak"
@@ -4345,6 +4424,11 @@
           "id": "65dt3QxZB1ygfJbmWkJUg0",
           "title": "Your Eyes Are Liars",
           "artists": "Sound Team"
+        },
+        {
+          "id": "5wNx6jiWwuzo1bY5cBL6Ve",
+          "title": "Waiting To Know You",
+          "artists": "The Fiery Furnaces"
         }
       ]
     },
@@ -6462,14 +6546,14 @@
           "artists": "Mandy, Indiana"
         },
         {
-          "id": "0frdgqqz7rjEZ4SQIH169V",
-          "title": "Crossing Guard",
-          "artists": "Model/Actriz"
-        },
-        {
           "id": "1kccKNibPNlyCVqhdg8NYE",
           "title": "Barley",
           "artists": "Water From Your Eyes"
+        },
+        {
+          "id": "0frdgqqz7rjEZ4SQIH169V",
+          "title": "Crossing Guard",
+          "artists": "Model/Actriz"
         },
         {
           "id": "1waqS2zPI3Z1zTvJOa2hVC",
@@ -7135,6 +7219,16 @@
           "id": "3HGZUb5t818Ie2MsJJZhMq",
           "title": "Ivy",
           "artists": "Worldpeace DMT"
+        },
+        {
+          "id": "2racW0aErUrkuJSDpPGdZj",
+          "title": "In Blood",
+          "artists": "Ladytron"
+        },
+        {
+          "id": "2HbXSfR2DyXPVN05lfIDkG",
+          "title": "time loop at hot slit",
+          "artists": "PISS"
         }
       ]
     }

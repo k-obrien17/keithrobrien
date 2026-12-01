@@ -26,11 +26,6 @@
       "artists": "Fine"
     },
     {
-      "id": "3EnMpeoPYtFVFqO3306SfD",
-      "title": "Tiny Raisin",
-      "artists": "Suki Waterhouse"
-    },
-    {
       "id": "5cVPVZJK7Kl1h3zoezocx0",
       "title": "Spit",
       "artists": "Gelli Haha"
@@ -91,6 +86,11 @@
       "artists": "The Knife"
     },
     {
+      "id": "252uwichmLXhrtDY5GTLNi",
+      "title": "Nothing Natural",
+      "artists": "Lush"
+    },
+    {
       "id": "4yDPUrGef0gWT4LSS13lwy",
       "title": "Mother Of Pearl",
       "artists": "Roxy Music"
@@ -127,6 +127,18 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "title": "Nothing Natural",
+      "artists": "Lush"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "removed",
+      "title": "Tiny Raisin",
+      "artists": "Suki Waterhouse"
+    },
     {
       "date": "2026-11-23",
       "type": "added",

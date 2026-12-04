@@ -1,6 +1,76 @@
 {
   "changes": [
     {
+      "date": "2026-12-04",
+      "type": "added",
+      "title": "Tell Me (U Want It)",
+      "artists": "underscores",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "type": "added",
+      "title": "Light Night Mountains All That",
+      "artists": "Ratboys",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "type": "added",
+      "title": "Now I’m",
+      "artists": "Grace Ives",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "type": "added",
+      "title": "In the Kingdom",
+      "artists": "Mazzy Star",
+      "year": 2013
+    },
+    {
+      "date": "2026-12-04",
+      "type": "removed",
+      "title": "IV. Sweatpants",
+      "artists": "Childish Gambino",
+      "year": 2013
+    },
+    {
+      "date": "2026-12-04",
+      "type": "added",
+      "title": "Roseblood",
+      "artists": "Mazzy Star",
+      "year": 1996
+    },
+    {
+      "date": "2026-12-04",
+      "type": "removed",
+      "title": "1nce Again (feat. Tammy Lucas) - Radio Version",
+      "artists": "A Tribe Called Quest, Tammy Lucas",
+      "year": 1996
+    },
+    {
+      "date": "2026-12-04",
+      "type": "removed",
+      "title": "Cold Rock a Party",
+      "artists": "MC Lyte",
+      "year": 1996
+    },
+    {
+      "date": "2026-12-04",
+      "type": "added",
+      "title": "Love Vigilantes - 2015 Remaster",
+      "artists": "New Order",
+      "year": 1985
+    },
+    {
+      "date": "2026-12-04",
+      "type": "removed",
+      "title": "The Perfect Kiss - 2015 Remaster",
+      "artists": "New Order",
+      "year": 1985
+    },
+    {
       "date": "2026-12-01",
       "type": "added",
       "title": "In Blood",
@@ -1676,11 +1746,6 @@
           "artists": "The Replacements"
         },
         {
-          "id": "2bXR3wHjJ7zBZ7RRuTVCvQ",
-          "title": "The Perfect Kiss - 2015 Remaster",
-          "artists": "New Order"
-        },
-        {
           "id": "0unvHfYWvfXFmso09WJCwb",
           "title": "Intro",
           "artists": "Sonic Youth"
@@ -1704,6 +1769,11 @@
           "id": "2iWTHXaFtRSMhd5OLpYD7f",
           "title": "Life's What You Make It - 1997 Remaster",
           "artists": "Talk Talk"
+        },
+        {
+          "id": "1gsQmDnyXfq6jPIXYCPKHB",
+          "title": "Love Vigilantes - 2015 Remaster",
+          "artists": "New Order"
         }
       ]
     },
@@ -2603,7 +2673,7 @@
         {
           "id": "2k9AGbzQIGqPz2PDBVuobA",
           "title": "Tú por mí",
-          "artists": "Christina y Los Subterraneos"
+          "artists": "Christina y Los Subterraneos, Christina Rosenvinge"
         },
         {
           "id": "5kRGLbl5wemYO1zFPjyJcz",
@@ -3086,11 +3156,6 @@
           "artists": "Outkast"
         },
         {
-          "id": "2uWMj52ImAeeGQFJmVlU5H",
-          "title": "1nce Again (feat. Tammy Lucas) - Radio Version",
-          "artists": "A Tribe Called Quest, Tammy Lucas"
-        },
-        {
           "id": "5hHdrN23SMuJkAsoyUcN24",
           "title": "Danger - Original Mix",
           "artists": "Blahzay Blahzay"
@@ -3099,6 +3164,11 @@
           "id": "2rhHotHUkQTBUfpMVne5rZ",
           "title": "Call the Doctor",
           "artists": "Sleater-Kinney"
+        },
+        {
+          "id": "2qV5Ce0sMlFsrseRO5CTMU",
+          "title": "Roseblood",
+          "artists": "Mazzy Star"
         },
         {
           "id": "1rJM37Dd4OcSJvzI84yCcP",
@@ -3114,11 +3184,6 @@
           "id": "6MdqqkQ8sSC0WB4i8PyRuQ",
           "title": "No Diggity",
           "artists": "Blackstreet, Dr. Dre, Queen Pen"
-        },
-        {
-          "id": "1iVdwLsbPsKnqUoZOWlEqv",
-          "title": "Cold Rock a Party",
-          "artists": "MC Lyte"
         },
         {
           "id": "0n9D5BLKdwCbSOLWZISiZN",
@@ -5256,11 +5321,6 @@
           "artists": "Sky Ferreira"
         },
         {
-          "id": "00GOPLxW4PGQuUYdPJh8K1",
-          "title": "IV. Sweatpants",
-          "artists": "Childish Gambino"
-        },
-        {
           "id": "79zhandwZPrlTWemEpIgxy",
           "title": "Despair",
           "artists": "Yeah Yeah Yeahs"
@@ -5339,6 +5399,11 @@
           "id": "4ZcMkb82H73dvCVRENj0DR",
           "title": "On My Own",
           "artists": "Low"
+        },
+        {
+          "id": "0hCjDPhl5JbFpYbrlebXvB",
+          "title": "In the Kingdom",
+          "artists": "Mazzy Star"
         }
       ]
     },
@@ -7229,6 +7294,21 @@
           "id": "2HbXSfR2DyXPVN05lfIDkG",
           "title": "time loop at hot slit",
           "artists": "PISS"
+        },
+        {
+          "id": "2fIv98BZ6NdkeYLZAvNzP7",
+          "title": "Tell Me (U Want It)",
+          "artists": "underscores"
+        },
+        {
+          "id": "7uuisfl3OQhIIL7uT9jr65",
+          "title": "Light Night Mountains All That",
+          "artists": "Ratboys"
+        },
+        {
+          "id": "3FxQbxKpiBTfTMO2MFrwbg",
+          "title": "Now I’m",
+          "artists": "Grace Ives"
         }
       ]
     }

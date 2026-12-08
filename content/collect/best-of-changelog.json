@@ -1,6 +1,160 @@
 {
   "changes": [
     {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "I could",
+      "artists": "Fine",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "I'm Not In Pain",
+      "artists": "@",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Hellbent",
+      "artists": "Naomi Scott",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Bizarre",
+      "artists": "Madonna, Martin Garrix",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Molly In The Club",
+      "artists": "Sophia Stel",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "At Dawn",
+      "artists": "Roy Montgomery, Martha Skye Murphy",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "The Play of Light and Dark",
+      "artists": "Roy Montgomery, Martha Skye Murphy",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "As It Was Before This",
+      "artists": "Hana Stretton",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Stupid Bitches",
+      "artists": "Grace Ives",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Danceteria",
+      "artists": "Madonna",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "One Step Away",
+      "artists": "Madonna",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Blackberry Marmalade",
+      "artists": "Vince Staples",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Berlin",
+      "artists": "Quiet Light",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "expectations (feat. Chappell Roan)",
+      "artists": "Olivia Rodrigo, Chappell Roan",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Self Tape",
+      "artists": "Quiet Light",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Keepsake",
+      "artists": "Ana Roxanne",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Starting From Zero (feat. Michael McDonald)",
+      "artists": "Justice, Michael McDonald",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "removed",
+      "title": "God I Wonder",
+      "artists": "Bassvictim",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Until The Day Is Done",
+      "artists": "R.E.M.",
+      "year": 2008
+    },
+    {
+      "date": "2026-12-08",
+      "type": "removed",
+      "title": "Heavy Water/I'd Rather Be Sleeping",
+      "artists": "Grouper",
+      "year": 2008
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Words",
+      "artists": "Doves",
+      "year": 2002
+    },
+    {
+      "date": "2026-12-08",
+      "type": "removed",
+      "title": "What Used To Be French",
+      "artists": "Secret Machines",
+      "year": 2002
+    },
+    {
       "date": "2026-12-04",
       "type": "added",
       "title": "Tell Me (U Want It)",
@@ -3971,9 +4125,9 @@
           "artists": "N.E.R.D, Vita, Lee Harvey"
         },
         {
-          "id": "2bWn5JYKoUaus3u7z6DFea",
-          "title": "What Used To Be French",
-          "artists": "Secret Machines"
+          "id": "7hohAnOPopeo4JB70c3wst",
+          "title": "Words",
+          "artists": "Doves"
         }
       ]
     },
@@ -4111,6 +4265,16 @@
       "playlistId": "60u1BT1mJQhys0fZtnLRcK",
       "tracks": [
         {
+          "id": "2YIOkqKgg3jZEFoL5qcEPT",
+          "title": "The Rat",
+          "artists": "The Walkmen"
+        },
+        {
+          "id": "4iMRg0QlDbAr6zcPvthSxj",
+          "title": "Ladyflash",
+          "artists": "The Go! Team"
+        },
+        {
           "id": "1mS5iPeIAMITH5U1kcB4MO",
           "title": "Staring at the Sun",
           "artists": "TV On The Radio"
@@ -4121,19 +4285,14 @@
           "artists": "Kanye West"
         },
         {
-          "id": "2YIOkqKgg3jZEFoL5qcEPT",
-          "title": "The Rat",
-          "artists": "The Walkmen"
-        },
-        {
           "id": "0xOeB16JDbBJBJKSdHbElT",
           "title": "Rebellion (Lies)",
           "artists": "Arcade Fire"
         },
         {
-          "id": "4bAKDSZrZhnyVu3IcjAYLF",
-          "title": "I Luv the Valley OH!",
-          "artists": "Xiu Xiu"
+          "id": "0YlxU7N4EG9zb0COyxPNMg",
+          "title": "Chris Michaels",
+          "artists": "The Fiery Furnaces"
         },
         {
           "id": "4SIGlMRSgCYrMFpvPWKiii",
@@ -4161,9 +4320,9 @@
           "artists": "!!!"
         },
         {
-          "id": "4iMRg0QlDbAr6zcPvthSxj",
-          "title": "Ladyflash",
-          "artists": "The Go! Team"
+          "id": "5UBqe2ZSMZYybVMOsS7Alk",
+          "title": "Endless Factories",
+          "artists": "Division Of Laura Lee"
         },
         {
           "id": "0Xqse1TYQkvmLaYlHckL9H",
@@ -4189,11 +4348,6 @@
           "id": "1lIhjpG43IG5b6Ks7Ni6iT",
           "title": "Without Msg I Am Nothing",
           "artists": "Mclusky"
-        },
-        {
-          "id": "5UBqe2ZSMZYybVMOsS7Alk",
-          "title": "Endless Factories",
-          "artists": "Division Of Laura Lee"
         },
         {
           "id": "0YPDp1KIxVLTdh3vnvk6wd",
@@ -4226,14 +4380,14 @@
           "artists": "Franz Ferdinand"
         },
         {
-          "id": "0YlxU7N4EG9zb0COyxPNMg",
-          "title": "Chris Michaels",
-          "artists": "The Fiery Furnaces"
-        },
-        {
           "id": "003vvx7Niy0yvhvHt4a68B",
           "title": "Mr. Brightside",
           "artists": "The Killers"
+        },
+        {
+          "id": "4bAKDSZrZhnyVu3IcjAYLF",
+          "title": "I Luv the Valley OH!",
+          "artists": "Xiu Xiu"
         }
       ]
     },
@@ -4751,9 +4905,9 @@
           "artists": "David Byrne, Brian Eno"
         },
         {
-          "id": "6IUwiHsyKAZtfBy37Wu4ij",
-          "title": "Heavy Water/I'd Rather Be Sleeping",
-          "artists": "Grouper"
+          "id": "3xm0eAgjnLfo9Gbd98zksE",
+          "title": "Until The Day Is Done",
+          "artists": "R.E.M."
         }
       ]
     },
@@ -7216,11 +7370,6 @@
           "artists": "Francis of Delirium"
         },
         {
-          "id": "4r6ZKQ64i2BVf1ZRl4yWRu",
-          "title": "God I Wonder",
-          "artists": "Bassvictim"
-        },
-        {
           "id": "5vhhXkI12GJCmhA0vvQwFr",
           "title": "Girl Wars",
           "artists": "Bassvictim"
@@ -7309,6 +7458,96 @@
           "id": "3FxQbxKpiBTfTMO2MFrwbg",
           "title": "Now I’m",
           "artists": "Grace Ives"
+        },
+        {
+          "id": "5jPEZ4PLNd1NxXEBLfsYjm",
+          "title": "I could",
+          "artists": "Fine"
+        },
+        {
+          "id": "2IXBov2s1TxPfLS16l87uk",
+          "title": "I'm Not In Pain",
+          "artists": "@"
+        },
+        {
+          "id": "3l5hwYMk2tR4p50D4QyvZI",
+          "title": "Hellbent",
+          "artists": "Naomi Scott"
+        },
+        {
+          "id": "15RhivSFgiIWYugV2FqV5I",
+          "title": "Bizarre",
+          "artists": "Madonna, Martin Garrix"
+        },
+        {
+          "id": "7yF9lVGIUbSOLKIaERqsn3",
+          "title": "Molly In The Club",
+          "artists": "Sophia Stel"
+        },
+        {
+          "id": "7MnPMeFJMUoto0JuABSdtd",
+          "title": "At Dawn",
+          "artists": "Roy Montgomery, Martha Skye Murphy"
+        },
+        {
+          "id": "2ZhuNnnt2GzFD9KvTu4Zus",
+          "title": "The Play of Light and Dark",
+          "artists": "Roy Montgomery, Martha Skye Murphy"
+        },
+        {
+          "id": "1ku9ecWVgxIE9Zs93A9j6Q",
+          "title": "As It Was Before This",
+          "artists": "Hana Stretton"
+        },
+        {
+          "id": "7vMxPKp4xh7Ii6lQqL6BOS",
+          "title": "Stupid Bitches",
+          "artists": "Grace Ives"
+        },
+        {
+          "id": "3a49TEtsbeAgzZAQH9WiDZ",
+          "title": "Danceteria",
+          "artists": "Madonna"
+        },
+        {
+          "id": "7eidNIYy4hPOlGioM7jBwx",
+          "title": "One Step Away",
+          "artists": "Madonna"
+        },
+        {
+          "id": "2QOTLNlbpsTJq074uw3yLY",
+          "title": "Blackberry Marmalade",
+          "artists": "Vince Staples"
+        },
+        {
+          "id": "7Ei6t0vqP6QsuEEok9oxZJ",
+          "title": "Berlin",
+          "artists": "Quiet Light"
+        },
+        {
+          "id": "3XmwAZpIMNpTJy8faw3ajD",
+          "title": "expectations (feat. Chappell Roan)",
+          "artists": "Olivia Rodrigo, Chappell Roan"
+        },
+        {
+          "id": "0wjb5CtmUSKxU4m4SOmqnR",
+          "title": "Self Tape",
+          "artists": "Quiet Light"
+        },
+        {
+          "id": "1O1Qmb9eZYK6lAU9EWpTpQ",
+          "title": "Keepsake",
+          "artists": "Ana Roxanne"
+        },
+        {
+          "id": "171rxWDjFvjPeFjSHF4WS5",
+          "title": "Starting From Zero (feat. Michael McDonald)",
+          "artists": "Justice, Michael McDonald"
+        },
+        {
+          "id": "7g8NvGPy7TfdLnZIXAFYXR",
+          "title": "The Lake",
+          "artists": "Fever Ray"
         }
       ]
     }

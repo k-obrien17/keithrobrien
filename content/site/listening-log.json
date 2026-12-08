@@ -26,11 +26,6 @@
       "artists": "Fine"
     },
     {
-      "id": "5cVPVZJK7Kl1h3zoezocx0",
-      "title": "Spit",
-      "artists": "Gelli Haha"
-    },
-    {
       "id": "4z3ta7NIjD4GHBipQZhbsN",
       "title": "borderline",
       "artists": "L'Rain"
@@ -49,6 +44,11 @@
       "id": "418IM6oc3VOqWCYpPnp4uJ",
       "title": "Two Face",
       "artists": "L'Rain"
+    },
+    {
+      "id": "171rxWDjFvjPeFjSHF4WS5",
+      "title": "Starting From Zero (feat. Michael McDonald)",
+      "artists": "Justice, Michael McDonald"
     },
     {
       "id": "1vmLYO46fRL0gXHb7SuWVs",
@@ -127,6 +127,18 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "title": "Starting From Zero (feat. Michael McDonald)",
+      "artists": "Justice, Michael McDonald"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "removed",
+      "title": "Spit",
+      "artists": "Gelli Haha"
+    },
     {
       "date": "2026-12-01",
       "type": "added",

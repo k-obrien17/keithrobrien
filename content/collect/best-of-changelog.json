@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "date": "2026-12-21",
+      "type": "added",
+      "title": "Little Bit",
+      "artists": "Erika de Casier",
+      "year": 2019
+    },
+    {
+      "date": "2026-12-21",
+      "type": "removed",
+      "title": "Ill Wind",
+      "artists": "Radiohead",
+      "year": 2019
+    },
+    {
       "date": "2026-12-17",
       "type": "added",
       "title": "HALCYON + ON + ON",
@@ -6334,11 +6348,6 @@
           "artists": "FKA twigs"
         },
         {
-          "id": "7vuVUQV0dDnjXUyLPzJLPi",
-          "title": "Ill Wind",
-          "artists": "Radiohead"
-        },
-        {
           "id": "30TCAxiC8zVb5NVdUoUuCS",
           "title": "Something to Believe",
           "artists": "Weyes Blood"
@@ -6352,6 +6361,11 @@
           "id": "3p0YazIk9m0WS11ZtpPa7I",
           "title": "No One's Easy to Love",
           "artists": "Sharon Van Etten"
+        },
+        {
+          "id": "0spXmYRCgO10zVvQwkj4hZ",
+          "title": "Little Bit",
+          "artists": "Erika de Casier"
         }
       ]
     },

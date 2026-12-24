@@ -1,6 +1,41 @@
 {
   "changes": [
     {
+      "date": "2026-12-24",
+      "type": "removed",
+      "title": "Circles",
+      "artists": "Dag Nasty",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-24",
+      "type": "removed",
+      "title": "Hold Me Now",
+      "artists": "Thompson Twins",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-24",
+      "type": "removed",
+      "title": "My War",
+      "artists": "Black Flag",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-24",
+      "type": "removed",
+      "title": "Smalltown Boy",
+      "artists": "Bronski Beat",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-24",
+      "type": "removed",
+      "title": "She Drives Me Crazy",
+      "artists": "Fine Young Cannibals",
+      "year": 1984
+    },
+    {
       "date": "2026-12-21",
       "type": "added",
       "title": "Little Bit",
@@ -1678,39 +1713,9 @@
       "playlistId": "79nHgyfuhNvE8IwP42LZw1",
       "tracks": [
         {
-          "id": "0cOf4csnt4DeXSkFmBjULw",
-          "title": "The Killing Moon",
-          "artists": "Echo & the Bunnymen"
-        },
-        {
-          "id": "1zwCCOoWdeS3d4ITQe8kWT",
-          "title": "So. Central Rain",
-          "artists": "R.E.M."
-        },
-        {
-          "id": "6fBwVe6udYdnRqwqo06if8",
-          "title": "I Would Die 4 U",
-          "artists": "Prince"
-        },
-        {
-          "id": "2JZu2ny6Et9wFic99sMF7x",
-          "title": "Hand in Glove - 2011 Remaster",
-          "artists": "The Smiths"
-        },
-        {
-          "id": "3PzsbWSQdLCKDLxn7YZfkM",
-          "title": "I'm On Fire",
-          "artists": "Bruce Springsteen"
-        },
-        {
-          "id": "77EwrXeCpbMMlWHqhdeFxJ",
-          "title": "I Will Dare",
-          "artists": "The Replacements"
-        },
-        {
-          "id": "6JLYifKMF5DbeyxsVvGubh",
-          "title": "Circles",
-          "artists": "Dag Nasty"
+          "id": "1MwGbyzRmPXWABLIdW8tzG",
+          "title": "Lorelei",
+          "artists": "Cocteau Twins"
         },
         {
           "id": "0PhU6i6Kei6x0CH3jocvA3",
@@ -1718,19 +1723,24 @@
           "artists": "Wham!"
         },
         {
-          "id": "3Utqk7miIHD0sxaeYmLbeL",
-          "title": "Oh, Me",
-          "artists": "Meat Puppets"
+          "id": "2JZu2ny6Et9wFic99sMF7x",
+          "title": "Hand in Glove - 2011 Remaster",
+          "artists": "The Smiths"
         },
         {
-          "id": "4jhsuQCUCJKA5f0bXb6XdJ",
-          "title": "It's My Life - 1997 Remaster",
-          "artists": "Talk Talk"
+          "id": "6fBwVe6udYdnRqwqo06if8",
+          "title": "I Would Die 4 U",
+          "artists": "Prince"
         },
         {
-          "id": "1MwGbyzRmPXWABLIdW8tzG",
-          "title": "Lorelei",
-          "artists": "Cocteau Twins"
+          "id": "42l1eOB0qSkTxHdEZEhqem",
+          "title": "Dancing with Tears in My Eyes",
+          "artists": "Ultravox"
+        },
+        {
+          "id": "3N7GqZMpZJW69Te1bfUTc3",
+          "title": "Obsession",
+          "artists": "Animotion"
         },
         {
           "id": "665Jxlgi1HamPKbW1vwzx4",
@@ -1738,9 +1748,34 @@
           "artists": "Pat Benatar"
         },
         {
-          "id": "3N7GqZMpZJW69Te1bfUTc3",
-          "title": "Obsession",
-          "artists": "Animotion"
+          "id": "77EwrXeCpbMMlWHqhdeFxJ",
+          "title": "I Will Dare",
+          "artists": "The Replacements"
+        },
+        {
+          "id": "0cOf4csnt4DeXSkFmBjULw",
+          "title": "The Killing Moon",
+          "artists": "Echo & the Bunnymen"
+        },
+        {
+          "id": "3Utqk7miIHD0sxaeYmLbeL",
+          "title": "Oh, Me",
+          "artists": "Meat Puppets"
+        },
+        {
+          "id": "1zwCCOoWdeS3d4ITQe8kWT",
+          "title": "So. Central Rain",
+          "artists": "R.E.M."
+        },
+        {
+          "id": "3PzsbWSQdLCKDLxn7YZfkM",
+          "title": "I'm On Fire",
+          "artists": "Bruce Springsteen"
+        },
+        {
+          "id": "4jhsuQCUCJKA5f0bXb6XdJ",
+          "title": "It's My Life - 1997 Remaster",
+          "artists": "Talk Talk"
         },
         {
           "id": "2JvPJ8ydPuN2NhpH4oti6I",
@@ -1758,11 +1793,6 @@
           "artists": "Chaka Khan"
         },
         {
-          "id": "1B1Y52ftMyCmgjPsEMQDqq",
-          "title": "Hold Me Now",
-          "artists": "Thompson Twins"
-        },
-        {
           "id": "3dh2LlmeMqKJbzn2WUgt3d",
           "title": "Pride (In The Name Of Love) - Remastered 2009",
           "artists": "U2"
@@ -1773,39 +1803,14 @@
           "artists": "Siouxsie and the Banshees"
         },
         {
-          "id": "42l1eOB0qSkTxHdEZEhqem",
-          "title": "Dancing with Tears in My Eyes",
-          "artists": "Ultravox"
-        },
-        {
           "id": "7m8tMtlOOn57HN1m8XwzeC",
           "title": "Human Fly",
           "artists": "The Cramps"
         },
         {
-          "id": "4rrbptVnZifk4wC5mvNDPm",
-          "title": "My War",
-          "artists": "Black Flag"
-        },
-        {
-          "id": "2J6QnTjHIWwXErNWyF0RUC",
-          "title": "It's Like That",
-          "artists": "Run–D.M.C."
-        },
-        {
           "id": "51YZAJhOwIC5Gg3jMbAmhZ",
           "title": "For Whom The Bell Tolls (Remastered)",
           "artists": "Metallica"
-        },
-        {
-          "id": "5vmRQ3zELMLUQPo2FLQ76x",
-          "title": "Smalltown Boy",
-          "artists": "Bronski Beat"
-        },
-        {
-          "id": "4d6eqRtpDX7tydHJGDZUBQ",
-          "title": "She Drives Me Crazy",
-          "artists": "Fine Young Cannibals"
         },
         {
           "id": "58E1XVmZTODC67YNjneuXM",
@@ -1821,6 +1826,11 @@
           "id": "2IJftBfq7pJ43tfnOR0RB3",
           "title": "99 Luftballons",
           "artists": "Nena"
+        },
+        {
+          "id": "2J6QnTjHIWwXErNWyF0RUC",
+          "title": "It's Like That",
+          "artists": "Run–D.M.C."
         },
         {
           "id": "6lNdJVx5QloSub5FcX9Pmm",

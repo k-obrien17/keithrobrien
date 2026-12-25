@@ -22,8 +22,6 @@ jobs:
         with:
           node-version: 20
 
-      - run: npm ci
-
       - name: Send digest
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}

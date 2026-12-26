@@ -5,11 +5,11 @@
 // nothing on a quiet day, matching the house pattern in
 // world-cup-price-tracker-archive/src/notify.ts: silence over noise.
 import { readFileSync, writeFileSync } from "node:fs";
-import { Resend } from "resend";
 
 const WATCHING_LOG_PATH = new URL("../content/collect/watching-changelog.json", import.meta.url);
 const BEST_OF_LOG_PATH = new URL("../content/collect/best-of-changelog.json", import.meta.url);
 const STATE_PATH = new URL("../content/collect/digest-state.json", import.meta.url);
+const RESEND_URL = `${process.env.RESEND_BASE_URL || "https://api.resend.com"}/emails`;
 
 function readJSON(path) {
   return JSON.parse(readFileSync(path, "utf-8"));
@@ -103,10 +103,15 @@ async function main() {
     return;
   }
 
-  const resend = new Resend(apiKey);
-  const { error } = await resend.emails.send({ from, to, subject, text });
-  if (error) {
-    console.error("Resend send failed:", error);
+  // Plain HTTP instead of the resend SDK, so the workflow needs no npm install.
+  const res = await fetch(RESEND_URL, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ from, to, subject, text }),
+    signal: AbortSignal.timeout(30_000),
+  });
+  if (!res.ok) {
+    console.error("Resend send failed:", res.status, await res.text());
     process.exitCode = 1;
     return;
   }

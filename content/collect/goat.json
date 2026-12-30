@@ -1,0 +1,26 @@
+{
+  "note": "Hand-edited. The greatest-of-all-time pick for each Collect category, shown across the top of /collect. These are picks, not computed from scores, so a data refresh never changes them. Set a category to null to leave it off the page.",
+  "album": {
+    "title": "Things We Lost in the Fire",
+    "by": "Low",
+    "year": 2001,
+    "url": "https://musicbrainz.org/release-group/71a852c2-60b8-3bea-9e4c-373b1069be28",
+    "image_url": "https://coverartarchive.org/release-group/71a852c2-60b8-3bea-9e4c-373b1069be28/front-500"
+  },
+  "film": {
+    "title": "2001: A Space Odyssey",
+    "by": null,
+    "year": 1968,
+    "url": null,
+    "image_url": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg"
+  },
+  "show": {
+    "title": "The Wire",
+    "by": null,
+    "year": 2002,
+    "url": "https://www.themoviedb.org/tv/1438",
+    "image_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
+  },
+  "song": null,
+  "book": null
+}

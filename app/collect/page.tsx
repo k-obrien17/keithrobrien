@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/container";
 import { CollectHeader } from "@/components/collect-header";
+import { GoatRow } from "@/components/goat-row";
 import { getYears } from "@/lib/collect";
 
 export const metadata: Metadata = {
@@ -104,6 +105,12 @@ export default function CollectPage() {
           a feed: the handful worth pointing at, kept up to date by hand.
         </p>
       </CollectHeader>
+
+      <div className="border-t border-[var(--color-border)]">
+        <Container className="py-10">
+          <GoatRow />
+        </Container>
+      </div>
 
       <nav aria-label="Collect sections" className="border-t border-[var(--color-border)]">
         {LANES.map((lane, i) => (

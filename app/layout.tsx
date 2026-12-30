@@ -1,28 +1,22 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import { Archivo } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
 
-// IBM Plex Mono — the whole site is mono by default (structure, headings,
-// chrome). Plex Sans is the sibling cut used only for long-form article bodies
-// (see .prose in globals.css). next/font self-hosts + subsets both, so there's
-// no Google Fonts <link>.
-const plexMono = IBM_Plex_Mono({
-  variable: "--font-plex-mono",
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+// Archivo is the one typeface for the whole site (the Night look). next/font
+// self-hosts and subsets it, so there's no Google Fonts <link>.
+const archivo = Archivo({
+  variable: "--font-archivo",
   subsets: ["latin"],
   display: "swap",
 });
 
-const plexSans = IBM_Plex_Sans({
-  variable: "--font-plex-sans",
-  weight: ["400", "500", "600"],
-  subsets: ["latin"],
-  display: "swap",
-});
+// Runs before first paint: applies a returning reader's saved light-background
+// choice so essays never load dark and then flip (see reading-surface.tsx).
+const READING_SCRIPT =
+  'try{if(localStorage.getItem("reading-surface")==="paper")document.documentElement.dataset.reading="paper"}catch(e){}';
 
 const SITE_URL = "https://www.keithrobrien.com";
 
@@ -149,10 +143,10 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${plexMono.variable} ${plexSans.variable}`}
-    >
+    <html lang="en" className={archivo.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: READING_SCRIPT }} />
+      </head>
       <body className="antialiased min-h-screen flex flex-col">
         <script type="application/ld+json">
           {JSON.stringify(jsonLd)}

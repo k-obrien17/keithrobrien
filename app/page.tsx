@@ -53,56 +53,62 @@ export default function Home() {
 
   return (
     <>
-      {/* Hero */}
-      <Container className="pt-[88px] pb-[88px]">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_360px] md:gap-14 md:items-start">
-          <h1 className="text-[46px] sm:text-[58px] md:text-[44px] leading-[1.05] font-medium tracking-[-0.02em] text-[var(--color-fg)]">
-            Write things.
+      {/* Hero: the name set large, the pitch in a ruled side column */}
+      <Container className="pt-16 pb-0 md:pt-24">
+        <div className="grid grid-cols-1 md:grid-cols-12">
+          <h1 className="md:col-span-8 self-end pb-8 text-[clamp(64px,17vw,132px)] font-bold leading-[0.86] tracking-[-0.055em] text-[var(--color-fg)]">
+            Keith
             <br />
-            Build things.
-            <br />
-            <span className="text-[var(--color-accent)]">Notice things.</span>
+            O&apos;Brien
           </h1>
-
-          <div className="border-t-4 border-[var(--color-accent)] pt-6">
-            <p className="text-[12.5px] text-[var(--color-muted)] tracking-[0.04em] mb-4">
-              {`// ${home.name}`}
+          <div className="md:col-span-4 flex flex-col justify-between gap-10 border-t border-[var(--color-border)] py-6 md:border-t-0 md:border-l md:py-2 md:pl-6 md:pb-9">
+            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+              Write / Build / Notice
             </p>
-            <p className="text-[13.5px] leading-[1.9] text-[var(--color-body)]">
-              {home.introPrefix}
-              <span className="text-[var(--color-accent)]">{home.introHighlight}</span>
-              {home.introSuffix}
-            </p>
-            <p className="mt-[14px] text-[12.5px] leading-[1.85] text-[var(--color-muted)]">
-              {home.secondary}
-            </p>
+            <div>
+              <p className="text-[17px] leading-[1.45] text-[var(--color-fg)]">
+                {home.introPrefix}
+                <span className="text-[var(--color-accent)]">{home.introHighlight}</span>
+                {home.introSuffix}
+              </p>
+              <p className="mt-4 text-[14px] leading-[1.55] text-[var(--color-muted)]">
+                {home.secondary}
+              </p>
+            </div>
           </div>
         </div>
       </Container>
 
-      {/* Explore / facets */}
-      <Section label="Explore">
-        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2">
-          {home.facets.map((f) => (
-            <Link
-              key={f.href}
-              href={f.href}
-              {...(f.external
-                ? { target: "_blank", rel: "noopener noreferrer" }
-                : {})}
-              className="group block"
-            >
-              <h3 className="text-[14px] font-medium text-[var(--color-fg)] transition-opacity group-hover:opacity-55">
-                {f.label}{" "}
-                <span className="text-[var(--color-accent)]">&rarr;</span>
-              </h3>
-              <p className="mt-[8px] text-[12.5px] leading-[1.8] text-[var(--color-muted)]">
+      {/* Index: the six ways in, as numbered rows */}
+      <nav aria-label="Sections" className="border-t border-[var(--color-border)]">
+        {home.facets.map((f, i) => (
+          <Link
+            key={f.href}
+            href={f.href}
+            {...(f.external
+              ? { target: "_blank", rel: "noopener noreferrer" }
+              : {})}
+            className="group block border-b border-[var(--color-border)] last:border-b-0 transition-colors hover:bg-[var(--color-bg-alt)]"
+          >
+            <span className="max-w-[940px] mx-auto px-8 grid min-h-[60px] grid-cols-12 items-baseline gap-x-4 py-3">
+              <span className="col-span-2 md:col-span-1 text-[13px] tracking-[0.1em] text-[var(--color-muted)]">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <span className="col-span-10 md:col-span-5 text-[28px] font-bold leading-[1.1] tracking-[-0.03em] text-[var(--color-fg)] group-hover:text-[var(--color-accent)]">
+                {f.label}
+                {f.external ? (
+                  <span aria-hidden="true" className="ml-2 text-[18px] text-[var(--color-muted)]">
+                    ↗
+                  </span>
+                ) : null}
+              </span>
+              <span className="col-span-10 col-start-3 md:col-span-6 md:col-start-auto text-[15px] text-[var(--color-muted)]">
                 {f.desc}
-              </p>
-            </Link>
-          ))}
-        </div>
-      </Section>
+              </span>
+            </span>
+          </Link>
+        ))}
+      </nav>
 
       {/* 01 Writing */}
       <Section

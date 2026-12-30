@@ -4,17 +4,60 @@
 /* ==========================================================================
    Total Emphasis design system — keithrobrien.com
    Core tokens live in te-tokens.css (synced from portfolio/design-system).
-   This file adds the legacy aliases, the Tailwind v4 @theme mapping, the base
-   typography (mono everywhere), and the long-form .prose treatment.
+   This file overrides those tokens with the site's own Night look, adds the
+   Paper reading surface, the Tailwind v4 @theme mapping, base typography and
+   the long-form .prose treatment.
    ========================================================================== */
 
 :root {
-  /* Legacy aliases so existing var(--color-*) / font-serif usages keep working.
-     --font-serif is repointed to mono so any leftover heading classes render
-     mono and the type system reads as one family. */
+  /* ------------------------------------------------------------------------
+     NIGHT — the site's own look. These override the shared Total Emphasis
+     tokens in te-tokens.css (a generated file; overrides belong here).
+     One sans typeface, near-black page, pale type, yellow for the active
+     thing, and one four-colour line per page (.spectrum).
+     ---------------------------------------------------------------------- */
+  --color-bg: #0f0f10;
+  --color-bg-alt: #19191a;
+  --color-fg: #f2f0ea;
+  --color-body: #c9c6bd;
+  --color-muted: #a3a199;
+  --color-faint: #9a988f;
+  --color-faint-2: #9a988f;
+  --color-byline: #dedbd2;
+  --color-fg-muted: var(--color-muted);
+
+  --color-accent: #f2d800;
+  --color-accent-hover: #ffe94d;
+  --color-accent-light: #4a4300;
+  --color-on-accent: #0f0f10;
+
+  --color-border: #2e2e2e;
+  --color-border-row: #262626;
+  --color-rule-strong: #f2f0ea;
+  --color-border-btn: #4a4a4a;
+
+  --color-dark-bg: #19191a;
+  --color-dark-fg: #f2f0ea;
+  --color-dark-accent: #f2d800;
+  --color-dark-muted: #a3a199;
+  --color-dark-faint: #a3a199;
+  --color-dark-rule: #2e2e2e;
+
+  --spectrum-red: #e2331c;
+  --spectrum-yellow: #f2d800;
+  --spectrum-green: #2f9e55;
+  --spectrum-blue: #2a5bd7;
+
+  /* One family. --font-mono and --font-serif are kept as names because
+     components reference them, but both now resolve to the sans. Real code
+     samples use --font-code. */
+  --font-sans: var(--font-archivo), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-sans);
+  --font-serif: var(--font-sans);
+  --font-code: ui-monospace, SFMono-Regular, Menlo, monospace;
+
   --color-background: var(--color-bg);
   --color-foreground: var(--color-fg);
-  --font-serif: var(--font-plex-mono), ui-monospace, monospace;
 
   /* Spacing (4px base) — retained for any legacy spacing utilities */
   --space-1: 0.25rem;
@@ -32,14 +75,46 @@
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
   --transition-slow: 400ms ease;
+}
 
-  /* Contrast overrides (app-specific; the generated te-tokens values fail
-     WCAG AA at the small mono sizes we render meta/label/table-header text).
-     Darkened to clear 4.5:1 on the white bg while keeping the warm hue.
-     Fix belongs here per te-tokens.css header, not in the generated file. */
-  --color-muted: #6c6a60;   /* meta text — was #7a786e (~4.47:1) */
-  --color-faint: #6a685c;   /* section labels — was #82806e (~4.0:1) */
-  --color-faint-2: #6f6c5e; /* table header — was #918f83 (~3.2:1) */
+/* PAPER — the light reading surface a visitor can switch an individual piece
+   to (see components/reading-surface.tsx). Same tokens, light values. Keyed
+   off <html data-reading="paper">, which an inline script in app/layout.tsx
+   sets before first paint. */
+html[data-reading="paper"] .reading-dot {
+  background: var(--color-fg);
+}
+html[data-reading="paper"] .reading-surface {
+  --color-bg: #f1efea;
+  --color-bg-alt: #e7e4dc;
+  --color-fg: #121212;
+  --color-body: #2e2d2a;
+  --color-muted: #55534d;
+  --color-faint: #5c5a53;
+  --color-faint-2: #5c5a53;
+  --color-byline: #2e2d2a;
+  --color-accent: #b9260f;
+  --color-accent-hover: #96200d;
+  --color-accent-light: #f3c9c1;
+  --color-on-accent: #ffffff;
+  --color-border: #d6d3ca;
+  --color-border-row: #dedbd2;
+  --color-rule-strong: #121212;
+  --color-border-btn: #b9b6ac;
+  background: var(--color-bg);
+  color: var(--color-body);
+}
+
+/* The four-colour line. Used once per page, under the menu. */
+.spectrum {
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--spectrum-red) 0 25%,
+    var(--spectrum-yellow) 25% 50%,
+    var(--spectrum-green) 50% 75%,
+    var(--spectrum-blue) 75% 100%
+  );
 }
 
 @theme inline {
@@ -75,12 +150,10 @@ html {
 body {
   background: var(--color-bg);
   color: var(--color-body);
-  /* Mono everywhere by default; long-form .prose bodies opt into Plex Sans. */
-  font-family: var(--font-mono);
-  /* Mono reads ~1px larger than proportional at the same px, so the base is
-     dropped to keep the minimal, text-first scale on size. */
-  font-size: 0.875rem;
-  line-height: 1.6;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -104,38 +177,34 @@ h1, h2, h3, h4, h5, h6 {
 
 /* ==========================================================================
    Prose (MDX long-form: writing bodies, about sections)
-   Long-form bodies are the ONE exception to mono-everywhere: the body relaxes
-   into IBM Plex Sans for comfortable reading, while headings stay mono so the
-   page never stops feeling like the site.
+   Long-form bodies run a little larger and looser than the rest of the site
+   so essays stay comfortable on the dark page.
    ========================================================================== */
 
 .prose {
   font-family: var(--font-sans);
-  font-size: 1.0625rem;
-  max-width: 68ch;
+  font-size: 1.125rem;
+  max-width: 66ch;
   line-height: 1.75;
   color: var(--color-body);
 }
 .prose h1 {
-  font-family: var(--font-mono);
   font-size: 1.75rem;
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: -0.015em;
   margin-bottom: 1rem;
   line-height: 1.25;
 }
 .prose h2 {
-  font-family: var(--font-mono);
-  font-size: 1.3rem;
-  font-weight: 500;
+  font-size: 1.4rem;
+  font-weight: 700;
   letter-spacing: -0.01em;
   margin-top: 2.25rem;
   margin-bottom: 0.75rem;
   line-height: 1.3;
 }
 .prose h3 {
-  font-family: var(--font-mono);
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   font-weight: 600;
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
@@ -165,11 +234,12 @@ h1, h2, h3, h4, h5, h6 {
   padding: 0.125rem 0.375rem;
   border-radius: 0;
   font-size: 0.875rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-code);
 }
 .prose pre {
-  background: var(--color-dark-bg);
-  color: var(--color-dark-fg);
+  background: var(--color-bg-alt);
+  color: var(--color-fg);
+  font-family: var(--font-code);
   padding: 1rem;
   border-radius: 0;
   overflow-x: auto;

@@ -60,8 +60,8 @@ function describeEntry(entry: ChangelogEntry): string {
 
 function EntryRow({ entry }: { entry: ChangelogEntry }) {
   return (
-    <li className="flex items-baseline gap-3 text-[12.5px] border-b border-[var(--color-border)] pb-3 last:border-b-0">
-      <span className="text-[11px] uppercase tracking-[0.06em] text-[var(--color-faint)] w-[110px] shrink-0">
+    <li className="flex items-baseline gap-3 text-[14px] border-b border-[var(--color-border)] pb-3 last:border-b-0">
+      <span className="text-[12px] uppercase tracking-[0.06em] text-[var(--color-faint)] w-[110px] shrink-0">
         {domainLabel(entry)}
       </span>
       <span className="flex-1 text-[var(--color-muted)]">{describeEntry(entry)}</span>
@@ -99,7 +99,7 @@ export default function ChangelogPage() {
             ))}
           </ul>
         ) : (
-          <p className="text-[13px] text-[var(--color-muted)]">
+          <p className="text-[14px] text-[var(--color-muted)]">
             Nothing logged yet. Check back after the next update.
           </p>
         )}

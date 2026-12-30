@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/container";
-import { Section } from "@/components/section";
+import { CollectHeader } from "@/components/collect-header";
 import { getYears } from "@/lib/collect";
 
 export const metadata: Metadata = {
@@ -52,42 +52,32 @@ const LANES: Lane[] = [
   {
     label: "reading",
     href: "/collect/reading",
-    blurb: "Books and pieces worth keeping. Coming soon.",
+    blurb: "Books and pieces worth keeping.",
   },
 ];
 
-function LaneRow({ lane }: { lane: Lane }) {
+function LaneRow({ lane, n }: { lane: Lane; n: number }) {
   const inner = (
-    <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-4">
-      <span className="text-[15px] text-[var(--color-fg)] w-24 shrink-0">
+    <span className="max-w-[940px] mx-auto px-8 grid min-h-[60px] grid-cols-12 items-baseline gap-x-4 py-3">
+      <span className="col-span-2 md:col-span-1 text-[13px] tracking-[0.1em] text-[var(--color-muted)]">
+        {String(n).padStart(2, "0")}
+      </span>
+      <span className="col-span-10 md:col-span-4 text-[28px] font-bold capitalize leading-[1.1] tracking-[-0.03em] text-[var(--color-fg)] group-hover:text-[var(--color-accent)]">
         {lane.label}
       </span>
-      <span className="text-[13px] text-[var(--color-muted)] mt-1 sm:mt-0">
+      <span className="col-span-10 col-start-3 md:col-span-7 md:col-start-auto text-[15px] text-[var(--color-muted)]">
         {lane.blurb}
       </span>
-    </div>
+    </span>
   );
-  if (!lane.href) {
-    return (
-      <div className="border-b border-[var(--color-border)] pb-3 last:border-b-0 opacity-70">
-        {inner}
-      </div>
-    );
-  }
-  return (
-    <Link
-      href={lane.href}
-      className="block border-b border-[var(--color-border)] pb-3 last:border-b-0 group"
-    >
-      <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-4">
-        <span className="text-[15px] text-[var(--color-fg)] group-hover:text-[var(--color-accent)] transition-colors w-24 shrink-0">
-          {lane.label}
-        </span>
-        <span className="text-[13px] text-[var(--color-muted)] mt-1 sm:mt-0">
-          {lane.blurb}
-        </span>
-      </div>
+  const cls =
+    "group block border-b border-[var(--color-border)] transition-colors hover:bg-[var(--color-bg-alt)]";
+  return lane.href ? (
+    <Link href={lane.href} className={cls}>
+      {inner}
     </Link>
+  ) : (
+    <div className={cls}>{inner}</div>
   );
 }
 
@@ -108,52 +98,45 @@ export default function CollectPage() {
   return (
     <>
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
-      <Container className="pt-[104px] pb-[64px]">
-        <p className="text-[12.5px] text-[var(--color-accent)] tracking-[0.04em] mb-7">
-          {"// collect"}
+      <CollectHeader crumb="// collect" title="Collect">
+        <p>
+          What I&apos;m watching, listening to, and reading. Curated picks, not
+          a feed: the handful worth pointing at, kept up to date by hand.
         </p>
-        <h1 className="text-[34px] leading-[1.42] font-medium tracking-[-0.015em] max-w-[760px] text-[var(--color-fg)]">
-          Collect
-        </h1>
-        <div className="prose mt-[34px]">
-          <p>
-            What I&apos;m watching, listening to, and reading. Curated picks, not
-            a feed: the handful worth pointing at, kept up to date by hand.
-          </p>
-        </div>
-      </Container>
+      </CollectHeader>
 
-      <Section label="Lanes">
-        <div className="space-y-3">
-          {LANES.map((lane) => (
-            <LaneRow key={lane.label} lane={lane} />
-          ))}
-        </div>
-        <Link
-          href="/collect/changelog"
-          className="inline-block mt-6 text-[12.5px] text-[var(--color-muted)] hover:text-[var(--color-accent)] transition-colors"
-        >
-          Changelog &rarr;
-        </Link>
-      </Section>
+      <nav aria-label="Collect sections" className="border-t border-[var(--color-border)]">
+        {LANES.map((lane, i) => (
+          <LaneRow key={lane.label} lane={lane} n={i + 1} />
+        ))}
+      </nav>
 
-      <Section label="By year">
-        <p className="text-[12px] text-[var(--color-muted)] mb-4">
+      <Container className="py-12">
+        <h2 className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+          By year
+        </h2>
+        <p className="mt-2 text-[15px] text-[var(--color-muted)]">
           Everything I loved in a given year, gathered on one page.
         </p>
-        <ul className="flex flex-wrap gap-x-5 gap-y-3">
+        <ul className="mt-6 grid grid-cols-4 gap-2 sm:grid-cols-6 md:grid-cols-8">
           {getYears().map((y) => (
             <li key={y}>
               <Link
                 href={`/collect/${y}`}
-                className="text-[15px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors tabular-nums"
+                className="flex min-h-[48px] items-center justify-center border border-[var(--color-border)] text-[16px] font-bold tracking-[-0.02em] text-[var(--color-fg)] transition-colors hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
               >
                 {y}
               </Link>
             </li>
           ))}
         </ul>
-      </Section>
+        <Link
+          href="/collect/changelog"
+          className="mt-6 inline-flex min-h-[44px] items-center text-[14px] text-[var(--color-muted)] hover:text-[var(--color-accent)] transition-colors"
+        >
+          Changelog &rarr;
+        </Link>
+      </Container>
     </>
   );
 }

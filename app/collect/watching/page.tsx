@@ -45,14 +45,14 @@ function TitleCell({ entry }: { entry: Entry }) {
     </>
   );
   if (!entry.tmdb_url) {
-    return <span className="text-[14px] text-[var(--color-fg)]">{label}</span>;
+    return <span className="text-[15px] text-[var(--color-fg)]">{label}</span>;
   }
   return (
     <a
       href={entry.tmdb_url}
       target="_blank"
       rel="noopener noreferrer"
-      className="text-[14px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
+      className="text-[15px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
     >
       {label}
     </a>
@@ -61,7 +61,7 @@ function TitleCell({ entry }: { entry: Entry }) {
 
 function Meta({ children }: { children: React.ReactNode }) {
   return (
-    <span className="text-[12px] text-[var(--color-muted)] whitespace-nowrap tabular-nums mt-1 sm:mt-0">
+    <span className="text-[13px] text-[var(--color-muted)] whitespace-nowrap tabular-nums mt-1 sm:mt-0">
       {children}
     </span>
   );
@@ -89,14 +89,14 @@ export default function WatchingPage() {
   return (
     <>
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
-      <Container className="pt-[104px] pb-[64px]">
-        <p className="text-[12.5px] text-[var(--color-accent)] tracking-[0.04em] mb-7">
-          {"// collect · watching"}
+      <Container className="pt-12 md:pt-16 pb-12">
+        <p className="mb-5 text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+          Collect / Watching
         </p>
-        <h1 className="text-[34px] leading-[1.42] font-medium tracking-[-0.015em] max-w-[760px] text-[var(--color-fg)]">
+        <h1 className="text-[clamp(56px,13vw,112px)] font-bold leading-[0.86] tracking-[-0.055em] text-[var(--color-fg)]">
           Watching
         </h1>
-        <div className="prose mt-[34px]">
+        <div className="prose mt-8">
           <p>
             Movies and TV, pulled from a self-hosted media library I keep. Scores
             are my own, out of 10. Links go to TMDB. Not a review site, just what
@@ -113,7 +113,7 @@ export default function WatchingPage() {
               className="border-b border-[var(--color-border)] pb-3 last:border-b-0"
             >
               <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-4">
-                <span className="text-[12px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
+                <span className="text-[13px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
                   {idx + 1}
                 </span>
                 <span className="flex-1">
@@ -134,7 +134,7 @@ export default function WatchingPage() {
               className="border-b border-[var(--color-border)] pb-3 last:border-b-0"
             >
               <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-4">
-                <span className="text-[12px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
+                <span className="text-[13px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
                   {idx + 1}
                 </span>
                 <span className="flex-1">
@@ -148,7 +148,7 @@ export default function WatchingPage() {
       </Section>
 
       <Section label="By year">
-        <p className="text-[12px] text-[var(--color-muted)] mb-4">
+        <p className="text-[13px] text-[var(--color-muted)] mb-4">
           Favorite films by release year, ranked by score.
         </p>
         <ul className="flex flex-wrap gap-x-5 gap-y-3">
@@ -166,7 +166,7 @@ export default function WatchingPage() {
       </Section>
 
       <Section label="Recently rated">
-        <p className="text-[12px] text-[var(--color-muted)] mb-4">
+        <p className="text-[13px] text-[var(--color-muted)] mb-4">
           The last {recent.length} I rated, newest first
         </p>
         <ul className="space-y-3">
@@ -179,7 +179,7 @@ export default function WatchingPage() {
                 <span className="flex-1">
                   <TitleCell entry={entry} />
                   {entry.type === "tv" ? (
-                    <span className="text-[11px] text-[var(--color-muted)] ml-2 uppercase tracking-[0.06em]">
+                    <span className="text-[12px] text-[var(--color-muted)] ml-2 uppercase tracking-[0.06em]">
                       tv
                     </span>
                   ) : null}
@@ -192,7 +192,7 @@ export default function WatchingPage() {
       </Section>
 
       <Section label="Recently rated TV">
-        <p className="text-[12px] text-[var(--color-muted)] mb-4">
+        <p className="text-[13px] text-[var(--color-muted)] mb-4">
           The last {recentTv.length} TV shows I rated, newest first
         </p>
         <ul className="space-y-3">
@@ -215,7 +215,7 @@ export default function WatchingPage() {
       <Section label="Changelog">
         <Link
           href="/collect/changelog"
-          className="text-[13px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
+          className="text-[14px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
         >
           Full changelog &rarr;
         </Link>

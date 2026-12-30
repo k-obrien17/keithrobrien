@@ -65,6 +65,11 @@ export default async function YearPage({
   const film = getTopFilm(y);
   const show = getTopShow(y);
   const tracks = data.music?.tracks ?? [];
+  // Credit only the image sources this page actually shows.
+  const credits = [
+    film?.poster_url || show?.poster_url ? "Film and TV images from TMDB." : null,
+    album?.cover_url ? "Album covers from the Cover Art Archive." : null,
+  ].filter((c): c is string => Boolean(c));
   const stepClass =
     "inline-flex min-h-[44px] min-w-[44px] items-center justify-center border border-[var(--color-border-btn)] px-4 text-[13px] font-medium tracking-[0.1em] text-[var(--color-fg)] transition-colors hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]";
 
@@ -171,11 +176,9 @@ export default async function YearPage({
         </Section>
       ) : null}
 
-      {film?.poster_url || show?.poster_url ? (
+      {credits.length ? (
         <Container className="pb-10">
-          <p className="text-[13px] text-[var(--color-muted)]">
-            Film and TV images from TMDB. Album covers from the Cover Art Archive.
-          </p>
+          <p className="text-[13px] text-[var(--color-muted)]">{credits.join(" ")}</p>
         </Container>
       ) : null}
     </>

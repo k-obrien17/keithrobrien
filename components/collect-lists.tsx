@@ -10,7 +10,7 @@ function Meta({
 }) {
   return (
     <span
-      className={`text-[12px] text-[var(--color-muted)] mt-1 sm:mt-0 sm:text-right tabular-nums ${
+      className={`text-[13px] text-[var(--color-muted)] mt-1 sm:mt-0 sm:text-right tabular-nums ${
         italic ? "italic" : "whitespace-nowrap"
       }`}
     >
@@ -29,7 +29,7 @@ function Row({
   return (
     <li className="border-b border-[var(--color-border)] pb-3 last:border-b-0">
       <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-4">
-        <span className="text-[12px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
+        <span className="text-[13px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
           {rank === null ? "·" : rank}
         </span>
         {children}
@@ -44,8 +44,8 @@ export function MusicList({ tracks, ranked = true }: { tracks: Track[]; ranked?:
       {tracks.map((t, i) => (
         <Row key={i} rank={ranked ? i + 1 : null}>
           <span className="flex-1">
-            <span className="text-[14px] text-[var(--color-fg)]">{t.track}</span>
-            <span className="text-[14px] text-[var(--color-muted)]"> · {t.artist}</span>
+            <span className="text-[15px] text-[var(--color-fg)]">{t.track}</span>
+            <span className="text-[15px] text-[var(--color-muted)]"> · {t.artist}</span>
           </span>
           <Meta italic>
             <span className="sm:max-w-[220px] inline-block">{t.album}</span>
@@ -79,12 +79,12 @@ export function FilmList({ films }: { films: Film[] }) {
                   href={f.tmdb_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[14px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
+                  className="text-[15px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
                 >
                   {label}
                 </a>
               ) : (
-                <span className="text-[14px] text-[var(--color-fg)]">{label}</span>
+                <span className="text-[15px] text-[var(--color-fg)]">{label}</span>
               )}
             </span>
             <Meta>{f.score.toFixed(1)}</Meta>
@@ -106,14 +106,14 @@ export function BookList({ books }: { books: Book[] }) {
                 href={b.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[14px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
+                className="text-[15px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
               >
                 {b.title}
               </a>
             ) : (
-              <span className="text-[14px] text-[var(--color-fg)]">{b.title}</span>
+              <span className="text-[15px] text-[var(--color-fg)]">{b.title}</span>
             )}
-            <span className="text-[14px] text-[var(--color-muted)]"> · {b.author}</span>
+            <span className="text-[15px] text-[var(--color-muted)]"> · {b.author}</span>
           </span>
           {b.note ? <Meta italic>{b.note}</Meta> : null}
         </Row>
@@ -129,7 +129,7 @@ export function SpotifyLink({ url }: { url: string }) {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="text-[13px] text-[var(--color-accent)] hover:underline underline-offset-4"
+      className="inline-flex min-h-[44px] items-center text-[14px] text-[var(--color-accent)] hover:underline underline-offset-4"
     >
       Listen on Spotify →
     </a>
@@ -138,8 +138,8 @@ export function SpotifyLink({ url }: { url: string }) {
 
 export function ComingSoon({ children }: { children?: React.ReactNode }) {
   return (
-    <p className="text-[13px] text-[var(--color-muted)]">
-      {children ?? "Coming soon."}
+    <p className="text-[15px] text-[var(--color-muted)]">
+      {children ?? "Nothing here yet."}
     </p>
   );
 }

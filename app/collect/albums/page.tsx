@@ -44,14 +44,14 @@ function TitleCell({ entry }: { entry: Entry }) {
     </>
   );
   if (!entry.mb_url) {
-    return <span className="text-[14px] text-[var(--color-fg)]">{label}</span>;
+    return <span className="text-[15px] text-[var(--color-fg)]">{label}</span>;
   }
   return (
     <a
       href={entry.mb_url}
       target="_blank"
       rel="noopener noreferrer"
-      className="text-[14px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
+      className="text-[15px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
     >
       {label}
     </a>
@@ -60,7 +60,7 @@ function TitleCell({ entry }: { entry: Entry }) {
 
 function Meta({ children }: { children: React.ReactNode }) {
   return (
-    <span className="text-[12px] text-[var(--color-muted)] whitespace-nowrap tabular-nums mt-1 sm:mt-0">
+    <span className="text-[13px] text-[var(--color-muted)] whitespace-nowrap tabular-nums mt-1 sm:mt-0">
       {children}
     </span>
   );
@@ -85,14 +85,14 @@ export default function AlbumsPage() {
   return (
     <>
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
-      <Container className="pt-[104px] pb-[64px]">
-        <p className="text-[12.5px] text-[var(--color-accent)] tracking-[0.04em] mb-7">
-          {"// collect · albums"}
+      <Container className="pt-12 md:pt-16 pb-12">
+        <p className="mb-5 text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+          Collect / Albums
         </p>
-        <h1 className="text-[34px] leading-[1.42] font-medium tracking-[-0.015em] max-w-[760px] text-[var(--color-fg)]">
+        <h1 className="text-[clamp(56px,13vw,112px)] font-bold leading-[0.86] tracking-[-0.055em] text-[var(--color-fg)]">
           Albums
         </h1>
-        <div className="prose mt-[34px]">
+        <div className="prose mt-8">
           <p>
             My top-ranked albums, pulled from a personal album-ranking app I
             built. Every position comes from a direct comparison against its
@@ -112,7 +112,7 @@ export default function AlbumsPage() {
                 className="border-b border-[var(--color-border)] pb-3 last:border-b-0"
               >
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-4">
-                  <span className="text-[12px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
+                  <span className="text-[13px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
                     {idx + 1}
                   </span>
                   <span className="flex-1">

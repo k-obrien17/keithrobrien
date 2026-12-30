@@ -2,15 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Section } from "@/components/section";
-import { CollectHeader } from "@/components/collect-header";
+import { Container } from "@/components/container";
+import { AlbumCover } from "@/components/album-cover";
 import { YearHighlights } from "@/components/year-highlights";
-import {
-  MusicList,
-  FilmList,
-  BookList,
-  SpotifyLink,
-  ComingSoon,
-} from "@/components/collect-lists";
+import { FilmList, BookList } from "@/components/collect-lists";
 import { getYears, getYearData, getTopFilm, getTopShow } from "@/lib/collect";
 import { getAlbumOfYear } from "@/lib/album-of-year";
 
@@ -67,85 +62,145 @@ export default async function YearPage({
   const prev = years[idx + 1]; // older
   const next = years[idx - 1]; // newer
 
+  const album = getAlbumOfYear(y);
+  const film = getTopFilm(y);
+  const show = getTopShow(y);
+  const tracks = data.music?.tracks ?? [];
+  const stepClass =
+    "inline-flex min-h-[44px] min-w-[44px] items-center justify-center border border-[var(--color-border-btn)] px-4 text-[13px] font-medium tracking-[0.1em] text-[var(--color-fg)] transition-colors hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]";
+
   return (
     <>
-      <CollectHeader crumb={`// collect · ${y}`} title={`Best of ${y}`}>
-        <p>
-          Everything I loved in {y}, gathered in one place: songs, films, and
-          more. Music is hand-picked; films are pulled from a media library I
-          keep, ranked by my own score out of 10. Curated, not a feed.
-        </p>
-        <p className="text-[13px] text-[var(--color-muted)]">
-          {next ? (
-            <Link href={`/collect/${next}`} className="hover:text-[var(--color-accent)] transition-colors">
-              ← {next}
-            </Link>
-          ) : (
-            <span className="opacity-40">← {y + 1}</span>
-          )}
-          <span className="mx-2 text-[var(--color-faint)]">/</span>
-          {prev ? (
-            <Link href={`/collect/${prev}`} className="hover:text-[var(--color-accent)] transition-colors">
-              {prev} →
-            </Link>
-          ) : (
-            <span className="opacity-40">{y - 1} →</span>
-          )}
-        </p>
-      </CollectHeader>
+      {/* Hero: the year as a giant numeral, the album of the year beside it */}
+      <Container className="pt-12 md:pt-16">
+        <div className="grid grid-cols-1 gap-y-8 md:grid-cols-12">
+          <div className="md:col-span-8 flex flex-col justify-between gap-8 pb-8">
+            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+              <Link
+                href="/collect"
+                className="inline-flex min-h-[44px] items-center hover:text-[var(--color-accent)] transition-colors"
+              >
+                Collect
+              </Link>
+              <span className="mx-2">/</span>Best of
+            </p>
+            <h1 className="text-[clamp(96px,27vw,220px)] font-bold leading-[0.8] tracking-[-0.06em] text-[var(--color-fg)]">
+              <span className="sr-only">Best of </span>
+              {y}
+            </h1>
+            <div className="flex items-center gap-3">
+              {prev ? (
+                <Link href={`/collect/${prev}`} className={stepClass}>
+                  ← {prev}
+                </Link>
+              ) : null}
+              {next ? (
+                <Link href={`/collect/${next}`} className={stepClass}>
+                  {next} →
+                </Link>
+              ) : null}
+            </div>
+          </div>
 
-      <Section label="At a glance">
-        <YearHighlights album={getAlbumOfYear(y)} film={getTopFilm(y)} show={getTopShow(y)} />
-      </Section>
+          {album ? (
+            <a
+              href={album.mb_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group md:col-span-4 block border-t border-[var(--color-border)] pt-6 pb-8 md:border-t-0 md:border-l md:pt-0 md:pl-6"
+            >
+              <span className="mb-3 block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+                Album of the year
+              </span>
+              <span className="block max-w-[320px]">
+                <AlbumCover src={album.cover_url} title={album.title} artist={album.artist} />
+              </span>
+              <span className="mt-4 block text-[22px] font-bold leading-[1.1] tracking-[-0.03em] text-[var(--color-fg)] group-hover:text-[var(--color-accent)]">
+                {album.title}
+              </span>
+              <span className="mt-1 block text-[15px] text-[var(--color-muted)]">
+                {album.artist} &middot;{" "}
+                <span className="font-bold text-[var(--color-accent)]">
+                  {album.score.toFixed(1)}
+                </span>
+              </span>
+            </a>
+          ) : null}
+        </div>
+      </Container>
 
-      <Section label="Music">
-        {data.music ? (
-          <>
+      {film || show ? (
+        <div className="border-t border-[var(--color-border)]">
+          <Container className="py-8">
+            <YearHighlights film={film} show={show} />
+          </Container>
+        </div>
+      ) : null}
+
+      {data.film.length ? (
+        <Section label="Film">
+          <FilmList films={data.film} />
+          <p className="mt-5 text-[14px]">
+            <Link
+              href={`/collect/watching/${y}`}
+              className="inline-flex min-h-[44px] items-center text-[var(--color-accent)] hover:underline underline-offset-4"
+            >
+              Films of {y} →
+            </Link>
+          </p>
+        </Section>
+      ) : null}
+
+      {data.tv.length ? (
+        <Section label="TV">
+          <FilmList films={data.tv} />
+        </Section>
+      ) : null}
+
+      {data.music && tracks.length ? (
+        <Section label={`Songs (${tracks.length})`}>
+          <ol className="gap-x-10 sm:columns-2">
+            {tracks.map((t, i) => (
+              <li
+                key={i}
+                className="break-inside-avoid border-b border-[var(--color-border-row)] py-2 text-[14px] leading-[1.4]"
+              >
+                {data.music?.ranked ? (
+                  <span className="mr-3 text-[12px] text-[var(--color-muted)]">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                ) : null}
+                <span className="text-[var(--color-fg)]">{t.track}</span>
+                <span className="text-[var(--color-muted)]"> &middot; {t.artist}</span>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-5 flex flex-wrap gap-x-8 text-[14px]">
             {data.music.spotify_url ? (
-              <p className="mb-6">
-                <SpotifyLink url={data.music.spotify_url} />
-              </p>
+              <a
+                href={data.music.spotify_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center text-[var(--color-accent)] hover:underline underline-offset-4"
+              >
+                Listen on Spotify →
+              </a>
             ) : null}
-            <MusicList tracks={data.music.tracks} ranked={data.music.ranked} />
-            <p className="mt-5 text-[13px]">
-              <Link
-                href={`/collect/music/${y}`}
-                className="text-[var(--color-accent)] hover:underline underline-offset-4"
-              >
-                Songs of {y} →
-              </Link>
-            </p>
-          </>
-        ) : (
-          <ComingSoon />
-        )}
-      </Section>
+            <Link
+              href={`/collect/music/${y}`}
+              className="inline-flex min-h-[44px] items-center text-[var(--color-accent)] hover:underline underline-offset-4"
+            >
+              Songs of {y}, with albums →
+            </Link>
+          </p>
+        </Section>
+      ) : null}
 
-      <Section label="Film">
-        {data.film.length ? (
-          <>
-            <FilmList films={data.film} />
-            <p className="mt-5 text-[13px]">
-              <Link
-                href={`/collect/watching/${y}`}
-                className="text-[var(--color-accent)] hover:underline underline-offset-4"
-              >
-                Films of {y} →
-              </Link>
-            </p>
-          </>
-        ) : (
-          <ComingSoon />
-        )}
-      </Section>
-
-      <Section label="TV">
-        {data.tv.length ? <FilmList films={data.tv} /> : <ComingSoon />}
-      </Section>
-
-      <Section label="Reading">
-        {data.reading.length ? <BookList books={data.reading} /> : <ComingSoon />}
-      </Section>
+      {data.reading.length ? (
+        <Section label="Reading">
+          <BookList books={data.reading} />
+        </Section>
+      ) : null}
     </>
   );
 }

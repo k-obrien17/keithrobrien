@@ -1,124 +1,48 @@
 import type { Film } from "@/lib/collect";
-import type { AlbumOfYear } from "@/lib/album-of-year";
 
-// Compact lede for /collect/[year]: Album/Film/Show of the year are real
-// data; Song stays TBD until a music-ranking pass exists.
-function Tile({
-  label,
-  children,
-}: {
-  label: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <div className="border border-[var(--color-border)] p-5">
-      <p className="text-[11px] uppercase tracking-[0.08em] text-[var(--color-faint)] mb-3">
-        {label}
-      </p>
-      {children}
-    </div>
-  );
-}
-
-function Tbd() {
-  return <p className="text-[13px] text-[var(--color-muted)]">TBD</p>;
-}
-
-function ShowPick({ show }: { show: Film }) {
+// The film and show of the year for /collect/[year], set as ruled columns
+// under the hero (the album of the year sits in the hero with its cover).
+// A pick that does not exist yet is left out, so no column ever says "TBD".
+function Pick({ label, pick }: { label: string; pick: Film }) {
   const body = (
     <>
-      <span className="block text-[14px] font-medium text-[var(--color-fg)]">
-        {show.title}
+      <span className="block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+        {label}
       </span>
-      <span className="block mt-1 text-[12.5px] text-[var(--color-muted)]">
-        {show.season ? <>Season {show.season} &middot; </> : null}
-        {show.score.toFixed(1)}
+      <span className="mt-3 block text-[28px] font-bold leading-[1.1] tracking-[-0.03em] text-[var(--color-fg)] group-hover:text-[var(--color-accent)]">
+        {pick.title}
+      </span>
+      <span className="mt-2 block text-[15px] text-[var(--color-muted)]">
+        {pick.season ? <>Season {pick.season} &middot; </> : null}
+        <span className="font-bold text-[var(--color-accent)]">
+          {pick.score.toFixed(1)}
+        </span>
       </span>
     </>
   );
-  return show.tmdb_url ? (
-    <a
-      href={show.tmdb_url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="block hover:text-[var(--color-accent)] transition-colors"
-    >
+  const cls =
+    "group block border-t border-[var(--color-border)] py-6 md:border-t-0 md:border-l md:py-2 md:pl-6 md:first:border-l-0 md:first:pl-0";
+  return pick.tmdb_url ? (
+    <a href={pick.tmdb_url} target="_blank" rel="noopener noreferrer" className={cls}>
       {body}
     </a>
   ) : (
-    <div>{body}</div>
+    <div className={cls}>{body}</div>
   );
 }
 
 export function YearHighlights({
-  album,
   film,
   show,
 }: {
-  album: AlbumOfYear | null;
   film: Film | null;
   show: Film | null;
 }) {
+  if (!film && !show) return null;
   return (
-    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      <Tile label="Album">
-        {album ? (
-          <a
-            href={album.mb_url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="block hover:text-[var(--color-accent)] transition-colors"
-          >
-            <span className="block text-[14px] font-medium text-[var(--color-fg)]">
-              {album.title}
-            </span>
-            <span className="block mt-1 text-[12.5px] text-[var(--color-muted)]">
-              {album.artist} &middot; {album.score.toFixed(1)}
-            </span>
-          </a>
-        ) : (
-          <Tbd />
-        )}
-      </Tile>
-
-      <Tile label="Film">
-        {film ? (
-          film.tmdb_url ? (
-            <a
-              href={film.tmdb_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block hover:text-[var(--color-accent)] transition-colors"
-            >
-              <span className="block text-[14px] font-medium text-[var(--color-fg)]">
-                {film.title}
-              </span>
-              <span className="block mt-1 text-[12.5px] text-[var(--color-muted)]">
-                {film.score.toFixed(1)}
-              </span>
-            </a>
-          ) : (
-            <div>
-              <span className="block text-[14px] font-medium text-[var(--color-fg)]">
-                {film.title}
-              </span>
-              <span className="block mt-1 text-[12.5px] text-[var(--color-muted)]">
-                {film.score.toFixed(1)}
-              </span>
-            </div>
-          )
-        ) : (
-          <Tbd />
-        )}
-      </Tile>
-
-      <Tile label="Show">
-        {show ? <ShowPick show={show} /> : <Tbd />}
-      </Tile>
-
-      <Tile label="Song">
-        <Tbd />
-      </Tile>
+    <div className="grid grid-cols-1 md:grid-cols-2">
+      {film ? <Pick label="Film of the year" pick={film} /> : null}
+      {show ? <Pick label="Show of the year" pick={show} /> : null}
     </div>
   );
 }

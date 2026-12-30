@@ -11,7 +11,7 @@ import {
   SpotifyLink,
   ComingSoon,
 } from "@/components/collect-lists";
-import { getYears, getYearData, getTopFilm } from "@/lib/collect";
+import { getYears, getYearData, getTopFilm, getTopShow } from "@/lib/collect";
 import { getAlbumOfYear } from "@/lib/album-of-year";
 
 export function generateStaticParams() {
@@ -95,7 +95,7 @@ export default async function YearPage({
       </CollectHeader>
 
       <Section label="At a glance">
-        <YearHighlights album={getAlbumOfYear(y)} film={getTopFilm(y)} />
+        <YearHighlights album={getAlbumOfYear(y)} film={getTopFilm(y)} show={getTopShow(y)} />
       </Section>
 
       <Section label="Music">

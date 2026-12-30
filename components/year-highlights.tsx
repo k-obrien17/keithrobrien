@@ -1,8 +1,8 @@
 import type { Film } from "@/lib/collect";
 import type { AlbumOfYear } from "@/lib/album-of-year";
 
-// Compact lede for /collect/[year]: Album/Film of the year are real data;
-// Show/Song stay TBD until TV rankings and a music-ranking pass exist.
+// Compact lede for /collect/[year]: Album/Film/Show of the year are real
+// data; Song stays TBD until a music-ranking pass exists.
 function Tile({
   label,
   children,
@@ -24,12 +24,40 @@ function Tbd() {
   return <p className="text-[13px] text-[var(--color-muted)]">TBD</p>;
 }
 
+function ShowPick({ show }: { show: Film }) {
+  const body = (
+    <>
+      <span className="block text-[14px] font-medium text-[var(--color-fg)]">
+        {show.title}
+      </span>
+      <span className="block mt-1 text-[12.5px] text-[var(--color-muted)]">
+        {show.season ? <>Season {show.season} &middot; </> : null}
+        {show.score.toFixed(1)}
+      </span>
+    </>
+  );
+  return show.tmdb_url ? (
+    <a
+      href={show.tmdb_url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="block hover:text-[var(--color-accent)] transition-colors"
+    >
+      {body}
+    </a>
+  ) : (
+    <div>{body}</div>
+  );
+}
+
 export function YearHighlights({
   album,
   film,
+  show,
 }: {
   album: AlbumOfYear | null;
   film: Film | null;
+  show: Film | null;
 }) {
   return (
     <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -85,7 +113,7 @@ export function YearHighlights({
       </Tile>
 
       <Tile label="Show">
-        <Tbd />
+        {show ? <ShowPick show={show} /> : <Tbd />}
       </Tile>
 
       <Tile label="Song">

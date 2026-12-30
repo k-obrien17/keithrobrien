@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import annual from "@/content/collect/watching-annual.json";
+import showOrder from "@/content/collect/show-order.json";
 
 export type Film = {
   title: string;
@@ -8,6 +9,8 @@ export type Film = {
   score: number;
   type: string;
   tmdb_url: string | null;
+  /** TV entries only: the season this score is for. */
+  season?: number;
 };
 
 export type Track = {
@@ -38,6 +41,33 @@ const annualYears = annual.years as Record<string, { film: Film[]; tv: Film[] }>
 
 type HandYear = { music?: YearMusic; reading?: Book[] };
 
+type ShowPin = { title: string; season?: number };
+const showPins = showOrder.years as Record<string, ShowPin[]>;
+
+/**
+ * The export sorts shows by score and leaves ties in arbitrary order.
+ * content/collect/show-order.json holds the owner's tie-breaks: among shows
+ * with the same score, pinned ones go first in the order listed. A pin never
+ * lifts a show above a higher score.
+ */
+function pinIndex(year: number, show: Film): number {
+  const pins = showPins[String(year)] ?? [];
+  return pins.findIndex(
+    (p) => p.title === show.title && (p.season === undefined || p.season === show.season),
+  );
+}
+
+function orderShows(year: number, shows: Film[]): Film[] {
+  const rank = (s: Film) => {
+    const i = pinIndex(year, s);
+    return i === -1 ? Number.MAX_SAFE_INTEGER : i;
+  };
+  return shows
+    .map((show, i) => ({ show, i }))
+    .sort((a, b) => b.show.score - a.show.score || rank(a.show) - rank(b.show) || a.i - b.i)
+    .map(({ show }) => show);
+}
+
 function readHandYear(year: number): HandYear {
   const p = path.join(YEAR_DIR, `${year}.json`);
   if (!fs.existsSync(p)) return {};
@@ -65,7 +95,7 @@ export function getYearData(year: number): YearData {
     year,
     music,
     film: a.film ?? [],
-    tv: a.tv ?? [],
+    tv: orderShows(year, a.tv ?? []),
     reading: hand.reading ?? [],
   };
 }
@@ -75,6 +105,17 @@ export function getTopFilm(year: number): Film | null {
   const films = getYearData(year).film;
   if (films.length === 0) return null;
   return films.reduce((best, f) => (f.score > best.score ? f : best));
+}
+
+/**
+ * The owner's number-one show for a year. Null when no shows are scored yet,
+ * or when the top score is tied and show-order.json has no pick to settle it.
+ */
+export function getTopShow(year: number): Film | null {
+  const [first, second] = getYearData(year).tv;
+  if (!first) return null;
+  if (second && second.score === first.score && pinIndex(year, first) === -1) return null;
+  return first;
 }
 
 /** Years that have a songs-of-the-year list, newest first. */

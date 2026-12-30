@@ -63,6 +63,9 @@ export function FilmList({ films }: { films: Film[] }) {
         const label = (
           <>
             {f.title}
+            {f.season ? (
+              <span className="text-[var(--color-muted)]"> · Season {f.season}</span>
+            ) : null}
             {f.year ? (
               <span className="text-[var(--color-muted)]"> ({f.year})</span>
             ) : null}

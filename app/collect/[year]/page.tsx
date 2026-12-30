@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
-import { AlbumCover } from "@/components/album-cover";
 import { YearHighlights } from "@/components/year-highlights";
 import { FilmList, BookList } from "@/components/collect-lists";
 import { getYears, getYearData, getTopFilm, getTopShow } from "@/lib/collect";
@@ -71,71 +70,41 @@ export default async function YearPage({
 
   return (
     <>
-      {/* Hero: the year as a giant numeral, the album of the year beside it */}
-      <Container className="pt-12 md:pt-16">
-        <div className="grid grid-cols-1 gap-y-8 md:grid-cols-12">
-          <div className="md:col-span-8 flex flex-col justify-between gap-8 pb-8">
-            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
-              <Link
-                href="/collect"
-                className="inline-flex min-h-[44px] items-center hover:text-[var(--color-accent)] transition-colors"
-              >
-                Collect
+      {/* Top of the page: the year, then the picks of the year as artwork */}
+      <Container className="pt-10 md:pt-14 pb-12">
+        <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+          <Link
+            href="/collect"
+            className="inline-flex min-h-[44px] items-center hover:text-[var(--color-accent)] transition-colors"
+          >
+            Collect
+          </Link>
+          <span className="mx-2">/</span>Best of
+        </p>
+        <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-6">
+          <h1 className="text-[clamp(88px,22vw,168px)] font-bold leading-[0.8] tracking-[-0.06em] text-[var(--color-fg)]">
+            <span className="sr-only">Best of </span>
+            {y}
+          </h1>
+          <div className="flex items-center gap-3">
+            {prev ? (
+              <Link href={`/collect/${prev}`} className={stepClass}>
+                ← {prev}
               </Link>
-              <span className="mx-2">/</span>Best of
-            </p>
-            <h1 className="text-[clamp(96px,27vw,220px)] font-bold leading-[0.8] tracking-[-0.06em] text-[var(--color-fg)]">
-              <span className="sr-only">Best of </span>
-              {y}
-            </h1>
-            <div className="flex items-center gap-3">
-              {prev ? (
-                <Link href={`/collect/${prev}`} className={stepClass}>
-                  ← {prev}
-                </Link>
-              ) : null}
-              {next ? (
-                <Link href={`/collect/${next}`} className={stepClass}>
-                  {next} →
-                </Link>
-              ) : null}
-            </div>
+            ) : null}
+            {next ? (
+              <Link href={`/collect/${next}`} className={stepClass}>
+                {next} →
+              </Link>
+            ) : null}
           </div>
-
-          {album ? (
-            <a
-              href={album.mb_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group md:col-span-4 block border-t border-[var(--color-border)] pt-6 pb-8 md:border-t-0 md:border-l md:pt-0 md:pl-6"
-            >
-              <span className="mb-3 block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
-                Album of the year
-              </span>
-              <span className="block max-w-[320px]">
-                <AlbumCover src={album.cover_url} title={album.title} artist={album.artist} />
-              </span>
-              <span className="mt-4 block text-[22px] font-bold leading-[1.1] tracking-[-0.03em] text-[var(--color-fg)] group-hover:text-[var(--color-accent)]">
-                {album.title}
-              </span>
-              <span className="mt-1 block text-[15px] text-[var(--color-muted)]">
-                {album.artist} &middot;{" "}
-                <span className="font-bold text-[var(--color-accent)]">
-                  {album.score.toFixed(1)}
-                </span>
-              </span>
-            </a>
-          ) : null}
         </div>
+        {album || film || show ? (
+          <div className="mt-10 border-t border-[var(--color-border)] pt-8">
+            <YearHighlights album={album} film={film} show={show} />
+          </div>
+        ) : null}
       </Container>
-
-      {film || show ? (
-        <div className="border-t border-[var(--color-border)]">
-          <Container className="py-8">
-            <YearHighlights film={film} show={show} />
-          </Container>
-        </div>
-      ) : null}
 
       {data.film.length ? (
         <Section label="Film">
@@ -200,6 +169,14 @@ export default async function YearPage({
         <Section label="Reading">
           <BookList books={data.reading} />
         </Section>
+      ) : null}
+
+      {film?.poster_url || show?.poster_url ? (
+        <Container className="pb-10">
+          <p className="text-[13px] text-[var(--color-muted)]">
+            Film and TV images from TMDB. Album covers from the Cover Art Archive.
+          </p>
+        </Container>
       ) : null}
     </>
   );

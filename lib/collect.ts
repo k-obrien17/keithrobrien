@@ -9,6 +9,8 @@ export type Film = {
   score: number;
   type: string;
   tmdb_url: string | null;
+  /** Poster image link; TV rows carry the show poster, not a per-season one. */
+  poster_url?: string | null;
   /** TV entries only: the season this score is for. */
   season?: number;
 };

@@ -1,29 +1,44 @@
+import type { ReactNode } from "react";
 import type { Film } from "@/lib/collect";
+import type { AlbumOfYear } from "@/lib/album-of-year";
+import { Artwork } from "@/components/album-cover";
 
-// The film and show of the year for /collect/[year], set as ruled columns
-// under the hero (the album of the year sits in the hero with its cover).
-// A pick that does not exist yet is left out, so no column ever says "TBD".
-function Pick({ label, pick }: { label: string; pick: Film }) {
+// The picks of the year for /collect/[year], shown as artwork across the top
+// of the page: album cover, film poster, show poster. A pick that does not
+// exist yet is left out, so nothing ever says "TBD".
+function Pick({
+  label,
+  href,
+  art,
+  title,
+  meta,
+  score,
+}: {
+  label: string;
+  href?: string | null;
+  art: ReactNode;
+  title: string;
+  meta?: ReactNode;
+  score: number;
+}) {
   const body = (
     <>
-      <span className="block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+      <span className="block h-[200px] sm:h-[280px]">{art}</span>
+      <span className="mt-4 block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
         {label}
       </span>
-      <span className="mt-3 block text-[28px] font-bold leading-[1.1] tracking-[-0.03em] text-[var(--color-fg)] group-hover:text-[var(--color-accent)]">
-        {pick.title}
+      <span className="mt-1 block text-[20px] font-bold leading-[1.1] tracking-[-0.03em] text-[var(--color-fg)] group-hover:text-[var(--color-accent)]">
+        {title}
       </span>
-      <span className="mt-2 block text-[15px] text-[var(--color-muted)]">
-        {pick.season ? <>Season {pick.season} &middot; </> : null}
-        <span className="font-bold text-[var(--color-accent)]">
-          {pick.score.toFixed(1)}
-        </span>
+      <span className="mt-1 block text-[15px] text-[var(--color-muted)]">
+        {meta}
+        <span className="font-bold text-[var(--color-accent)]">{score.toFixed(1)}</span>
       </span>
     </>
   );
-  const cls =
-    "group block border-t border-[var(--color-border)] py-6 md:border-t-0 md:border-l md:py-2 md:pl-6 md:first:border-l-0 md:first:pl-0";
-  return pick.tmdb_url ? (
-    <a href={pick.tmdb_url} target="_blank" rel="noopener noreferrer" className={cls}>
+  const cls = "group block max-w-[280px]";
+  return href ? (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={cls}>
       {body}
     </a>
   ) : (
@@ -32,17 +47,66 @@ function Pick({ label, pick }: { label: string; pick: Film }) {
 }
 
 export function YearHighlights({
+  album,
   film,
   show,
 }: {
+  album: AlbumOfYear | null;
   film: Film | null;
   show: Film | null;
 }) {
-  if (!film && !show) return null;
+  if (!album && !film && !show) return null;
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2">
-      {film ? <Pick label="Film of the year" pick={film} /> : null}
-      {show ? <Pick label="Show of the year" pick={show} /> : null}
+    <div className="flex flex-wrap items-start gap-x-8 gap-y-10">
+      {album ? (
+        <Pick
+          label="Album"
+          href={album.mb_url}
+          title={album.title}
+          meta={<>{album.artist} &middot; </>}
+          score={album.score}
+          art={
+            <Artwork
+              src={album.cover_url}
+              title={album.title}
+              alt={`${album.artist}, ${album.title} cover art`}
+            />
+          }
+        />
+      ) : null}
+      {film ? (
+        <Pick
+          label="Film"
+          href={film.tmdb_url}
+          title={film.title}
+          score={film.score}
+          art={
+            <Artwork
+              src={film.poster_url}
+              title={film.title}
+              alt={`${film.title} poster`}
+              shape="poster"
+            />
+          }
+        />
+      ) : null}
+      {show ? (
+        <Pick
+          label="Show"
+          href={show.tmdb_url}
+          title={show.title}
+          meta={show.season ? <>Season {show.season} &middot; </> : null}
+          score={show.score}
+          art={
+            <Artwork
+              src={show.poster_url}
+              title={show.title}
+              alt={`${show.title} poster`}
+              shape="poster"
+            />
+          }
+        />
+      ) : null}
     </div>
   );
 }

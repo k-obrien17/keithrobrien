@@ -107,7 +107,7 @@ ${
 
   const collectBlock = `## Collect
 
-What Keith is watching, listening to, and reading. Curated personal rankings, not algorithmic.
+What Keith is watching and listening to. Curated personal rankings, not algorithmic.
 
 ### Top 10 Films of All Time
 

@@ -13,35 +13,40 @@
           "year": 1982,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1091"
+          "tmdb_url": "https://www.themoviedb.org/movie/1091",
+          "poster_url": "https://image.tmdb.org/t/p/w500/tzGY49kseSE9QAKk47uuDGwnSCu.jpg"
         },
         {
           "title": "Blade Runner",
           "year": 1982,
           "score": 9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg"
         },
         {
           "title": "First Blood",
           "year": 1982,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1368"
+          "tmdb_url": "https://www.themoviedb.org/movie/1368",
+          "poster_url": "https://image.tmdb.org/t/p/w500/dR5fbo0ry5TsC7euEXFUkx2QzVk.jpg"
         },
         {
           "title": "Tron",
           "year": 1982,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/97"
+          "tmdb_url": "https://www.themoviedb.org/movie/97",
+          "poster_url": "https://image.tmdb.org/t/p/w500/jigY9B6TKz4qlfikZcd18qtzTK4.jpg"
         },
         {
           "title": "E.T. the Extra-Terrestrial",
           "year": 1982,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/601"
+          "tmdb_url": "https://www.themoviedb.org/movie/601",
+          "poster_url": "https://image.tmdb.org/t/p/w500/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg"
         }
       ],
       "tv": [],
@@ -55,35 +60,40 @@
           "year": 1983,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/227"
+          "tmdb_url": "https://www.themoviedb.org/movie/227",
+          "poster_url": "https://image.tmdb.org/t/p/w500/l9os0HcXY8BOkvUWAx4rvby3j6L.jpg"
         },
         {
           "title": "WarGames",
           "year": 1983,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/860"
+          "tmdb_url": "https://www.themoviedb.org/movie/860",
+          "poster_url": "https://image.tmdb.org/t/p/w500/zZ1rN4LoPxKNfAp67Xl300WxVeD.jpg"
         },
         {
           "title": "The Right Stuff",
           "year": 1983,
           "score": 8.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9549"
+          "tmdb_url": "https://www.themoviedb.org/movie/9549",
+          "poster_url": "https://image.tmdb.org/t/p/w500/btqTjNRxecYgQ1FGfVlLqSSNjz.jpg"
         },
         {
           "title": "Monty Python's The Meaning of Life",
           "year": 1983,
           "score": 8.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/4543"
+          "tmdb_url": "https://www.themoviedb.org/movie/4543",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9yavZ9WgEZIpWi2EbVW8At9RPdo.jpg"
         },
         {
           "title": "Return of the Jedi",
           "year": 1983,
           "score": 8.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1892"
+          "tmdb_url": "https://www.themoviedb.org/movie/1892",
+          "poster_url": "https://image.tmdb.org/t/p/w500/jQYlydvHm3kUix1f8prMucrplhm.jpg"
         }
       ],
       "tv": [],
@@ -97,35 +107,40 @@
           "year": 1984,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/sP27Qm4THyRZyHjHYMfIDtJP6YE.jpg"
         },
         {
           "title": "Once Upon a Time in America",
           "year": 1984,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg"
         },
         {
           "title": "Indiana Jones and the Temple of Doom",
           "year": 1984,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/87"
+          "tmdb_url": "https://www.themoviedb.org/movie/87",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gpdVNUaa4LhRMLfJOPj1AZdhAZ3.jpg"
         },
         {
           "title": "Amadeus",
           "year": 1984,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/279"
+          "tmdb_url": "https://www.themoviedb.org/movie/279",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gQRfiyfGvr1az0quaYyMram3Aqt.jpg"
         },
         {
           "title": "Ghostbusters",
           "year": 1984,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/620"
+          "tmdb_url": "https://www.themoviedb.org/movie/620",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg"
         }
       ],
       "tv": [],
@@ -139,35 +154,40 @@
           "year": 1985,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/10843"
+          "tmdb_url": "https://www.themoviedb.org/movie/10843",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eamOBurHBu0MIxohTIVcfxmZ6Z7.jpg"
         },
         {
           "title": "To Live and Die in L.A.",
           "year": 1985,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9846"
+          "tmdb_url": "https://www.themoviedb.org/movie/9846",
+          "poster_url": "https://image.tmdb.org/t/p/w500/2iW3pSihBIhXjnBQmUJ0mAiZbB5.jpg"
         },
         {
           "title": "Rocky IV",
           "year": 1985,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1374"
+          "tmdb_url": "https://www.themoviedb.org/movie/1374",
+          "poster_url": "https://image.tmdb.org/t/p/w500/2MHUit4H6OK5adcOjnCN6suCKOl.jpg"
         },
         {
           "title": "Back to the Future",
           "year": 1985,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/105"
+          "tmdb_url": "https://www.themoviedb.org/movie/105",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg"
         },
         {
           "title": "The Breakfast Club",
           "year": 1985,
           "score": 8.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2108"
+          "tmdb_url": "https://www.themoviedb.org/movie/2108",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gp4zlj7wgbiofLMNsTPndMuO3PN.jpg"
         }
       ],
       "tv": [],
@@ -181,35 +201,40 @@
           "year": 1986,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/679"
+          "tmdb_url": "https://www.themoviedb.org/movie/679",
+          "poster_url": "https://image.tmdb.org/t/p/w500/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg"
         },
         {
           "title": "Ferris Bueller's Day Off",
           "year": 1986,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9377"
+          "tmdb_url": "https://www.themoviedb.org/movie/9377",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9LTQNCvoLsKXP0LtaKAaYVtRaQL.jpg"
         },
         {
           "title": "The Color of Money",
           "year": 1986,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/11873"
+          "tmdb_url": "https://www.themoviedb.org/movie/11873",
+          "poster_url": "https://image.tmdb.org/t/p/w500/dVdnHmdQu3JtLAAksjTmTEF76gD.jpg"
         },
         {
           "title": "The Karate Kid Part II",
           "year": 1986,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/8856"
+          "tmdb_url": "https://www.themoviedb.org/movie/8856",
+          "poster_url": "https://image.tmdb.org/t/p/w500/k0OwgRR6PNu7h3SiqpCbRdZWNaG.jpg"
         },
         {
           "title": "Down by Law",
           "year": 1986,
           "score": 8.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1554"
+          "tmdb_url": "https://www.themoviedb.org/movie/1554",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4IyxoUQ7BB5kcSd7gASe2dTyWu7.jpg"
         }
       ],
       "tv": [],
@@ -223,35 +248,40 @@
           "year": 1987,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/378"
+          "tmdb_url": "https://www.themoviedb.org/movie/378",
+          "poster_url": "https://image.tmdb.org/t/p/w500/niKyjOqiB4XVl0BqgKTHIlHOCeF.jpg"
         },
         {
           "title": "RoboCop",
           "year": 1987,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/5548"
+          "tmdb_url": "https://www.themoviedb.org/movie/5548",
+          "poster_url": "https://image.tmdb.org/t/p/w500/esmAU0fCO28FbS6bUBKLAzJrohZ.jpg"
         },
         {
           "title": "Lethal Weapon",
           "year": 1987,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/941"
+          "tmdb_url": "https://www.themoviedb.org/movie/941",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fTq4ThIP3pQTYR9eDepsbDHqdcs.jpg"
         },
         {
           "title": "Full Metal Jacket",
           "year": 1987,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/600"
+          "tmdb_url": "https://www.themoviedb.org/movie/600",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg"
         },
         {
           "title": "Predator",
           "year": 1987,
           "score": 8.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/106"
+          "tmdb_url": "https://www.themoviedb.org/movie/106",
+          "poster_url": "https://image.tmdb.org/t/p/w500/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg"
         }
       ],
       "tv": [],
@@ -265,35 +295,40 @@
           "year": 1988,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/562"
+          "tmdb_url": "https://www.themoviedb.org/movie/562",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg"
         },
         {
           "title": "The Naked Gun: From the Files of Police Squad!",
           "year": 1988,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/37136"
+          "tmdb_url": "https://www.themoviedb.org/movie/37136",
+          "poster_url": "https://image.tmdb.org/t/p/w500/zT0mhZqZQJE1gSY5Eg9qcGP4NYo.jpg"
         },
         {
           "title": "Beetlejuice",
           "year": 1988,
           "score": 8.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/4011"
+          "tmdb_url": "https://www.themoviedb.org/movie/4011",
+          "poster_url": "https://image.tmdb.org/t/p/w500/nnl6OWkyPpuMm595hmAxNW3rZFn.jpg"
         },
         {
           "title": "Big",
           "year": 1988,
           "score": 8.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2280"
+          "tmdb_url": "https://www.themoviedb.org/movie/2280",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eWhCDJiwxvx3YXkAFRiHjimnF0j.jpg"
         },
         {
           "title": "A Fish Called Wanda",
           "year": 1988,
           "score": 8.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/623"
+          "tmdb_url": "https://www.themoviedb.org/movie/623",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hkSGFNVfEEUXFCxRZDITFHVhUlu.jpg"
         }
       ],
       "tv": [],
@@ -307,35 +342,40 @@
           "year": 1989,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/63rmSDPahrH7C1gEFYzRuIBAN9W.jpg"
         },
         {
           "title": "Say Anything...",
           "year": 1989,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2028"
+          "tmdb_url": "https://www.themoviedb.org/movie/2028",
+          "poster_url": "https://image.tmdb.org/t/p/w500/nkucKciFGSRalw6dJtsglWqOXMC.jpg"
         },
         {
           "title": "Heathers",
           "year": 1989,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2640"
+          "tmdb_url": "https://www.themoviedb.org/movie/2640",
+          "poster_url": "https://image.tmdb.org/t/p/w500/dGbVfM4WlM7uvIbyRehfPZUIgp2.jpg"
         },
         {
           "title": "Batman",
           "year": 1989,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/268"
+          "tmdb_url": "https://www.themoviedb.org/movie/268",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg"
         },
         {
           "title": "Born on the Fourth of July",
           "year": 1989,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2604"
+          "tmdb_url": "https://www.themoviedb.org/movie/2604",
+          "poster_url": "https://image.tmdb.org/t/p/w500/c5gSie6ZA90iBs62yNM5MV4y9R7.jpg"
         }
       ],
       "tv": [
@@ -345,7 +385,8 @@
           "year": 1989,
           "score": 9.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/141"
+          "tmdb_url": "https://www.themoviedb.org/tv/141",
+          "poster_url": "https://image.tmdb.org/t/p/w185/nD1ZQBKbgKSmKcrAkWTofohsScj.jpg"
         },
         {
           "title": "The Kids in the Hall",
@@ -353,7 +394,8 @@
           "year": 1989,
           "score": 8.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1551"
+          "tmdb_url": "https://www.themoviedb.org/tv/1551",
+          "poster_url": "https://image.tmdb.org/t/p/w500/2dNiB88EBv64V9rcicXwNGQosJW.jpg"
         },
         {
           "title": "Tales from the Crypt",
@@ -361,7 +403,8 @@
           "year": 1989,
           "score": 8.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2391"
+          "tmdb_url": "https://www.themoviedb.org/tv/2391",
+          "poster_url": "https://image.tmdb.org/t/p/w500/owrglhGpuB5eJVT3nED6U40NzmM.jpg"
         },
         {
           "title": "The Simpsons",
@@ -369,7 +412,8 @@
           "year": 1989,
           "score": 8.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/456"
+          "tmdb_url": "https://www.themoviedb.org/tv/456",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uWpG7GqfKGQqX4YMAo3nv5OrglV.jpg"
         },
         {
           "title": "Seinfeld",
@@ -377,7 +421,8 @@
           "year": 1989,
           "score": 8.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1400"
+          "tmdb_url": "https://www.themoviedb.org/tv/1400",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg"
         }
       ],
       "film_pool": 22,
@@ -390,35 +435,40 @@
           "year": 1990,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/769"
+          "tmdb_url": "https://www.themoviedb.org/movie/769",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg"
         },
         {
           "title": "Miller's Crossing",
           "year": 1990,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/379"
+          "tmdb_url": "https://www.themoviedb.org/movie/379",
+          "poster_url": "https://image.tmdb.org/t/p/w500/i83gYdglRCjCRLSsmCk5nRWRmDM.jpg"
         },
         {
           "title": "Wild at Heart",
           "year": 1990,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/uLUFI5sJIfWrBUWB2Y1dEuyvvVy.jpg"
         },
         {
           "title": "Presumed Innocent",
           "year": 1990,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/11092"
+          "tmdb_url": "https://www.themoviedb.org/movie/11092",
+          "poster_url": "https://image.tmdb.org/t/p/w500/jSPWptOsqU1nxXQe6muSPB0kD3c.jpg"
         },
         {
           "title": "Misery",
           "year": 1990,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1700"
+          "tmdb_url": "https://www.themoviedb.org/movie/1700",
+          "poster_url": "https://image.tmdb.org/t/p/w500/klPO5oh1LOxiPpdDXZo1ADgpKcw.jpg"
         }
       ],
       "tv": [
@@ -428,7 +478,8 @@
           "year": 1990,
           "score": 9.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1920"
+          "tmdb_url": "https://www.themoviedb.org/tv/1920",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg"
         },
         {
           "title": "Twin Peaks",
@@ -436,7 +487,8 @@
           "year": 1990,
           "score": 9.5,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1920"
+          "tmdb_url": "https://www.themoviedb.org/tv/1920",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg"
         },
         {
           "title": "Cheers",
@@ -444,7 +496,8 @@
           "year": 1990,
           "score": 9.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/141"
+          "tmdb_url": "https://www.themoviedb.org/tv/141",
+          "poster_url": "https://image.tmdb.org/t/p/w185/nD1ZQBKbgKSmKcrAkWTofohsScj.jpg"
         },
         {
           "title": "The Fresh Prince of Bel-Air",
@@ -452,7 +505,8 @@
           "year": 1990,
           "score": 6.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1892"
+          "tmdb_url": "https://www.themoviedb.org/tv/1892",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fJXzwxCVr2TEkhhKRKcih9o5DYK.jpg"
         }
       ],
       "film_pool": 23,
@@ -465,35 +519,40 @@
           "year": 1991,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/280"
+          "tmdb_url": "https://www.themoviedb.org/movie/280",
+          "poster_url": "https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg"
         },
         {
           "title": "The Silence of the Lambs",
           "year": 1991,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/274"
+          "tmdb_url": "https://www.themoviedb.org/movie/274",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
         },
         {
           "title": "Boyz n the Hood",
           "year": 1991,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/650"
+          "tmdb_url": "https://www.themoviedb.org/movie/650",
+          "poster_url": "https://image.tmdb.org/t/p/w500/v4ox4aSCNT5vyLXl4Q71JiWwCXW.jpg"
         },
         {
           "title": "Barton Fink",
           "year": 1991,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/290"
+          "tmdb_url": "https://www.themoviedb.org/movie/290",
+          "poster_url": "https://image.tmdb.org/t/p/w500/oDkp5iClJ9WKJGtKHz8BydodHC3.jpg"
         },
         {
           "title": "Reservoir Dogs",
           "year": 1991,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/443129"
+          "tmdb_url": "https://www.themoviedb.org/movie/443129",
+          "poster_url": "https://image.tmdb.org/t/p/w500/oiPx0edR4IoT97KOHDJx4n1dk5U.jpg"
         }
       ],
       "tv": [],
@@ -507,35 +566,40 @@
           "year": 1992,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/mxsGXqetGnirf99qapYd5MMY1VL.jpg"
         },
         {
           "title": "Sneakers",
           "year": 1992,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2322"
+          "tmdb_url": "https://www.themoviedb.org/movie/2322",
+          "poster_url": "https://image.tmdb.org/t/p/w500/l2pIGwCvpZEpBuMb55YBl6A04Jv.jpg"
         },
         {
           "title": "Reservoir Dogs",
           "year": 1992,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/xi8Iu6qyTfyZVDVy60raIOYJJmk.jpg"
         },
         {
           "title": "A Few Good Men",
           "year": 1992,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/881"
+          "tmdb_url": "https://www.themoviedb.org/movie/881",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rLOk4z9zL1tTukIYV56P94aZXKk.jpg"
         },
         {
           "title": "The Last of the Mohicans",
           "year": 1992,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9361"
+          "tmdb_url": "https://www.themoviedb.org/movie/9361",
+          "poster_url": "https://image.tmdb.org/t/p/w500/qzJMPWRtZveBkxXOv3ucWhoJuyj.jpg"
         }
       ],
       "tv": [],
@@ -549,35 +613,40 @@
           "year": 1993,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9800"
+          "tmdb_url": "https://www.themoviedb.org/movie/9800",
+          "poster_url": "https://image.tmdb.org/t/p/w500/tFe5Yoo5zT495okA49bq1vPPkiV.jpg"
         },
         {
           "title": "The Fugitive",
           "year": 1993,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/5503"
+          "tmdb_url": "https://www.themoviedb.org/movie/5503",
+          "poster_url": "https://image.tmdb.org/t/p/w500/b3rEtLKyOnF89mcK75GXDXdmOEf.jpg"
         },
         {
           "title": "Jurassic Park",
           "year": 1993,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/329"
+          "tmdb_url": "https://www.themoviedb.org/movie/329",
+          "poster_url": "https://image.tmdb.org/t/p/w500/maFjKnJ62hDQ9E66dKqDZgbUy0H.jpg"
         },
         {
           "title": "Dazed and Confused",
           "year": 1993,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9571"
+          "tmdb_url": "https://www.themoviedb.org/movie/9571",
+          "poster_url": "https://image.tmdb.org/t/p/w500/msG9awbLhVZwv1Eh9Ge7SofMexW.jpg"
         },
         {
           "title": "Tombstone",
           "year": 1993,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/wGFCvylul8iEQhJOKfwZGGvXMzA.jpg"
         }
       ],
       "tv": [
@@ -587,7 +656,8 @@
           "year": 1993,
           "score": 8.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4087"
+          "tmdb_url": "https://www.themoviedb.org/tv/4087",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rcBx0p8h51LHceyhquYMxbspJQu.jpg"
         },
         {
           "title": "Frasier",
@@ -595,7 +665,8 @@
           "year": 1993,
           "score": 8.1,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/3452"
+          "tmdb_url": "https://www.themoviedb.org/tv/3452",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg"
         },
         {
           "title": "Beavis and Butt-Head",
@@ -603,7 +674,8 @@
           "year": 1993,
           "score": 7.5,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/13943"
+          "tmdb_url": "https://www.themoviedb.org/tv/13943",
+          "poster_url": null
         }
       ],
       "film_pool": 22,
@@ -616,35 +688,40 @@
           "year": 1994,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/680"
+          "tmdb_url": "https://www.themoviedb.org/movie/680",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg"
         },
         {
           "title": "The Hudsucker Proxy",
           "year": 1994,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/11934"
+          "tmdb_url": "https://www.themoviedb.org/movie/11934",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bp5Kg9iT9oSXsECgDkNJVqvIrxX.jpg"
         },
         {
           "title": "Speed",
           "year": 1994,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1637"
+          "tmdb_url": "https://www.themoviedb.org/movie/1637",
+          "poster_url": "https://image.tmdb.org/t/p/w500/82PkCE4R95KhHICUDF7G4Ly2z3l.jpg"
         },
         {
           "title": "Léon: The Professional",
           "year": 1994,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/101"
+          "tmdb_url": "https://www.themoviedb.org/movie/101",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bxB2q91nKYp8JNzqE7t7TWBVupB.jpg"
         },
         {
           "title": "Clerks",
           "year": 1994,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2292"
+          "tmdb_url": "https://www.themoviedb.org/movie/2292",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9IiSgiq4h4siTIS9H3o4nZ3h5L9.jpg"
         }
       ],
       "tv": [
@@ -654,7 +731,8 @@
           "year": 1994,
           "score": 8.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1101"
+          "tmdb_url": "https://www.themoviedb.org/tv/1101",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kuyxEBpuAYdfHqfzip2Y6UYRI2C.jpg"
         },
         {
           "title": "ER",
@@ -662,7 +740,8 @@
           "year": 1994,
           "score": 7.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4588"
+          "tmdb_url": "https://www.themoviedb.org/tv/4588",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fuS63AoFTkprf8PFeL1f8z68zJr.jpg"
         },
         {
           "title": "Friends",
@@ -670,7 +749,8 @@
           "year": 1994,
           "score": 7.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1668"
+          "tmdb_url": "https://www.themoviedb.org/tv/1668",
+          "poster_url": "https://image.tmdb.org/t/p/w500/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg"
         }
       ],
       "film_pool": 22,
@@ -683,35 +763,40 @@
           "year": 1995,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/76"
+          "tmdb_url": "https://www.themoviedb.org/movie/76",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg"
         },
         {
           "title": "Twelve Monkeys",
           "year": 1995,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/63"
+          "tmdb_url": "https://www.themoviedb.org/movie/63",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gt3iyguaCIw8DpQZI1LIN5TohM2.jpg"
         },
         {
           "title": "Strange Days",
           "year": 1995,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/281"
+          "tmdb_url": "https://www.themoviedb.org/movie/281",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rY5BrDRcYAKE0BYmmT66YG6Uy5Q.jpg"
         },
         {
           "title": "Heat",
           "year": 1995,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/949"
+          "tmdb_url": "https://www.themoviedb.org/movie/949",
+          "poster_url": "https://image.tmdb.org/t/p/w500/e09dLw1Ljtccd2P4NsuUvVtS5du.jpg"
         },
         {
           "title": "Se7en",
           "year": 1995,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/807"
+          "tmdb_url": "https://www.themoviedb.org/movie/807",
+          "poster_url": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg"
         }
       ],
       "tv": [],
@@ -725,35 +810,40 @@
           "year": 1996,
           "score": 9.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/275"
+          "tmdb_url": "https://www.themoviedb.org/movie/275",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg"
         },
         {
           "title": "Bottle Rocket",
           "year": 1996,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/13685"
+          "tmdb_url": "https://www.themoviedb.org/movie/13685",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wOPiNYt9V3Cbr9Izeddwj7nU8RT.jpg"
         },
         {
           "title": "The Rock",
           "year": 1996,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9802"
+          "tmdb_url": "https://www.themoviedb.org/movie/9802",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eBcoxveWzzXQrCrwWMGAROcqgpP.jpg"
         },
         {
           "title": "Trainspotting",
           "year": 1996,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/627"
+          "tmdb_url": "https://www.themoviedb.org/movie/627",
+          "poster_url": "https://image.tmdb.org/t/p/w500/y0HmDV0bZDTtXWHqqYYbT9XoshB.jpg"
         },
         {
           "title": "Mission: Impossible",
           "year": 1996,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/954"
+          "tmdb_url": "https://www.themoviedb.org/movie/954",
+          "poster_url": "https://image.tmdb.org/t/p/w500/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg"
         }
       ],
       "tv": [],
@@ -767,35 +857,40 @@
           "year": 1997,
           "score": 9.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2118"
+          "tmdb_url": "https://www.themoviedb.org/movie/2118",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lWCgf5sD5FpMljjpkRhcC8pXcch.jpg"
         },
         {
           "title": "Grosse Pointe Blank",
           "year": 1997,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9434"
+          "tmdb_url": "https://www.themoviedb.org/movie/9434",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7lQ0MSNQqBTYpXTTZL82u1n95Z3.jpg"
         },
         {
           "title": "The Game",
           "year": 1997,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/4UOa079915QjiTA2u5hT2yKVgUu.jpg"
         },
         {
           "title": "Contact",
           "year": 1997,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/686"
+          "tmdb_url": "https://www.themoviedb.org/movie/686",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg"
         },
         {
           "title": "Jackie Brown",
           "year": 1997,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/rOUx7qg4KmEh1juEDwqzbDSL1Nr.jpg"
         }
       ],
       "tv": [
@@ -805,7 +900,8 @@
           "year": 1997,
           "score": 9.1,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/610"
+          "tmdb_url": "https://www.themoviedb.org/tv/610",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rNPF7Zad87aXa7bQt4W4AYmnwL4.jpg"
         },
         {
           "title": "I'm Alan Partridge",
@@ -813,7 +909,8 @@
           "year": 1997,
           "score": 8.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1073"
+          "tmdb_url": "https://www.themoviedb.org/tv/1073",
+          "poster_url": "https://image.tmdb.org/t/p/w500/koh80SEzUnqVt9p7rkyNN4eB7pz.jpg"
         },
         {
           "title": "Oz",
@@ -821,7 +918,8 @@
           "year": 1997,
           "score": 8.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/3322"
+          "tmdb_url": "https://www.themoviedb.org/tv/3322",
+          "poster_url": "https://image.tmdb.org/t/p/w500/oTQ9PUnCgf9CimYeWuDGp8iaT07.jpg"
         },
         {
           "title": "Buffy the Vampire Slayer",
@@ -829,7 +927,8 @@
           "year": 1997,
           "score": 8.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/95"
+          "tmdb_url": "https://www.themoviedb.org/tv/95",
+          "poster_url": "https://image.tmdb.org/t/p/w500/y7fVZkyheCEQHDUEHwNmYENGfT2.jpg"
         }
       ],
       "film_pool": 29,
@@ -842,35 +941,40 @@
           "year": 1998,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/11545"
+          "tmdb_url": "https://www.themoviedb.org/movie/11545",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hSJ6swahAuZ8wM96lHDTwQPXUvZ.jpg"
         },
         {
           "title": "The Big Lebowski",
           "year": 1998,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/115"
+          "tmdb_url": "https://www.themoviedb.org/movie/115",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9mprbw31MGdd66LR0AQKoDMoFRv.jpg"
         },
         {
           "title": "Pi",
           "year": 1998,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/473"
+          "tmdb_url": "https://www.themoviedb.org/movie/473",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fJA22FjlAW8rzrOw9Mwanl6oTc9.jpg"
         },
         {
           "title": "Saving Private Ryan",
           "year": 1998,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/857"
+          "tmdb_url": "https://www.themoviedb.org/movie/857",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg"
         },
         {
           "title": "Ronin",
           "year": 1998,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/8195"
+          "tmdb_url": "https://www.themoviedb.org/movie/8195",
+          "poster_url": "https://image.tmdb.org/t/p/w500/AirrhRJjHwytOV0pdLu7YZ4DEyr.jpg"
         }
       ],
       "tv": [],
@@ -884,35 +988,40 @@
           "year": 1999,
           "score": 9.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1213"
+          "tmdb_url": "https://www.themoviedb.org/movie/1213",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6ojHgqtIR41O2qLKa7LFUVj0cZa.jpg"
         },
         {
           "title": "The Insider",
           "year": 1999,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9008"
+          "tmdb_url": "https://www.themoviedb.org/movie/9008",
+          "poster_url": "https://image.tmdb.org/t/p/w500/jJCyIBPfvk41uETq6K6u4upyGO8.jpg"
         },
         {
           "title": "Magnolia",
           "year": 1999,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/tpfC325Jk6S38VTe5dDWjWtoyxr.jpg"
         },
         {
           "title": "The Matrix",
           "year": 1999,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/603"
+          "tmdb_url": "https://www.themoviedb.org/movie/603",
+          "poster_url": "https://image.tmdb.org/t/p/w500/p96dm7sCMn4VYAStA6siNz30G1r.jpg"
         },
         {
           "title": "The Straight Story",
           "year": 1999,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/tT9cMiVDdtlcdZxOoFy3VRmEoKk.jpg"
         }
       ],
       "tv": [
@@ -922,7 +1031,8 @@
           "year": 1999,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1398"
+          "tmdb_url": "https://www.themoviedb.org/tv/1398",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg"
         },
         {
           "title": "Freaks and Geeks",
@@ -930,7 +1040,8 @@
           "year": 1999,
           "score": 8.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2382"
+          "tmdb_url": "https://www.themoviedb.org/tv/2382",
+          "poster_url": "https://image.tmdb.org/t/p/w500/tPqV63zcW6ZV0Hd48DMGb5UzQIG.jpg"
         },
         {
           "title": "The West Wing",
@@ -938,7 +1049,8 @@
           "year": 1999,
           "score": 8.5,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/688"
+          "tmdb_url": "https://www.themoviedb.org/tv/688",
+          "poster_url": "https://image.tmdb.org/t/p/w500/yqDWr5NAE7m1IWrygYwLyEB6pN0.jpg"
         },
         {
           "title": "Futurama",
@@ -946,7 +1058,8 @@
           "year": 1999,
           "score": 8.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/615"
+          "tmdb_url": "https://www.themoviedb.org/tv/615",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6ZS8SOno6kTmWz4eQ8lX8EBXOMv.jpg"
         }
       ],
       "film_pool": 31,
@@ -959,35 +1072,40 @@
           "year": 2000,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/641"
+          "tmdb_url": "https://www.themoviedb.org/movie/641",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9BTwsLaMVHOGFlmsSlx5QYCaXb.jpg"
         },
         {
           "title": "The Virgin Suicides",
           "year": 2000,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1443"
+          "tmdb_url": "https://www.themoviedb.org/movie/1443",
+          "poster_url": "https://image.tmdb.org/t/p/w500/1NCQtXPQnaHRjOZVmktA9BSM35F.jpg"
         },
         {
           "title": "O Brother, Where Art Thou?",
           "year": 2000,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/134"
+          "tmdb_url": "https://www.themoviedb.org/movie/134",
+          "poster_url": "https://image.tmdb.org/t/p/w500/s9foMAcLg8GEzzQzer04qOGdD1k.jpg"
         },
         {
           "title": "Battle Royale",
           "year": 2000,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/3176"
+          "tmdb_url": "https://www.themoviedb.org/movie/3176",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aLGKAQKgzWpJ6egyWzzC11jXBRJ.jpg"
         },
         {
           "title": "Dancer in the Dark",
           "year": 2000,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/16"
+          "tmdb_url": "https://www.themoviedb.org/movie/16",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pWzOfTJRZHPNO1VNrMnNFqRcJwg.jpg"
         }
       ],
       "tv": [],
@@ -1001,35 +1119,40 @@
           "year": 2001,
           "score": 9.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9428"
+          "tmdb_url": "https://www.themoviedb.org/movie/9428",
+          "poster_url": "https://image.tmdb.org/t/p/w500/nG7hZJn7wQTSDCQT39Gy3s3tbrp.jpg"
         },
         {
           "title": "Mulholland Drive",
           "year": 2001,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/x7A59t6ySylr1L7aubOQEA480vM.jpg"
         },
         {
           "title": "Training Day",
           "year": 2001,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2034"
+          "tmdb_url": "https://www.themoviedb.org/movie/2034",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bUeiwBQdupBLQthMCHKV7zv56uv.jpg"
         },
         {
           "title": "Sexy Beast",
           "year": 2001,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/11826"
+          "tmdb_url": "https://www.themoviedb.org/movie/11826",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xTfCZTzhgHNAR1pf5D49WH4buI5.jpg"
         },
         {
           "title": "Y Tu Mamá También",
           "year": 2001,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1391"
+          "tmdb_url": "https://www.themoviedb.org/movie/1391",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aj3rqjab8jfc2fWmcS3H3c5qbur.jpg"
         }
       ],
       "tv": [
@@ -1039,7 +1162,8 @@
           "year": 2001,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1398"
+          "tmdb_url": "https://www.themoviedb.org/tv/1398",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg"
         },
         {
           "title": "Six Feet Under",
@@ -1047,7 +1171,8 @@
           "year": 2001,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1274"
+          "tmdb_url": "https://www.themoviedb.org/tv/1274",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sCgzLaVlFy8KxtxRPvt1V5MNTDb.jpg"
         },
         {
           "title": "Band of Brothers",
@@ -1055,7 +1180,8 @@
           "year": 2001,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4613"
+          "tmdb_url": "https://www.themoviedb.org/tv/4613",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pGzV187ogXzgJrvPRy2YPi29ofH.jpg"
         },
         {
           "title": "Curb Your Enthusiasm",
@@ -1063,7 +1189,8 @@
           "year": 2001,
           "score": 8.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         },
         {
           "title": "The Office",
@@ -1071,7 +1198,8 @@
           "year": 2001,
           "score": 8.1,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2996"
+          "tmdb_url": "https://www.themoviedb.org/tv/2996",
+          "poster_url": "https://image.tmdb.org/t/p/w500/oX2JKE1RzAONMbYlujHx0hRAJo1.jpg"
         }
       ],
       "film_pool": 27,
@@ -1084,35 +1212,40 @@
           "year": 2002,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/3131"
+          "tmdb_url": "https://www.themoviedb.org/movie/3131",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lemqKtcCuAano5aqrzxYiKC8kkn.jpg"
         },
         {
           "title": "The Pianist",
           "year": 2002,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/423"
+          "tmdb_url": "https://www.themoviedb.org/movie/423",
+          "poster_url": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg"
         },
         {
           "title": "Adaptation.",
           "year": 2002,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/2757"
+          "tmdb_url": "https://www.themoviedb.org/movie/2757",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ffEmHQAiD0m5dEQ6rlsuA9vlllW.jpg"
         },
         {
           "title": "28 Days Later",
           "year": 2002,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/170"
+          "tmdb_url": "https://www.themoviedb.org/movie/170",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sQckQRt17VaWbo39GIu0TMOiszq.jpg"
         },
         {
           "title": "25th Hour",
           "year": 2002,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1429"
+          "tmdb_url": "https://www.themoviedb.org/movie/1429",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg"
         }
       ],
       "tv": [
@@ -1122,7 +1255,8 @@
           "year": 2002,
           "score": 10,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1438"
+          "tmdb_url": "https://www.themoviedb.org/tv/1438",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
         },
         {
           "title": "The Sopranos",
@@ -1130,7 +1264,8 @@
           "year": 2002,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1398"
+          "tmdb_url": "https://www.themoviedb.org/tv/1398",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg"
         },
         {
           "title": "Curb Your Enthusiasm",
@@ -1138,7 +1273,8 @@
           "year": 2002,
           "score": 9.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         },
         {
           "title": "Six Feet Under",
@@ -1146,7 +1282,8 @@
           "year": 2002,
           "score": 9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1274"
+          "tmdb_url": "https://www.themoviedb.org/tv/1274",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sCgzLaVlFy8KxtxRPvt1V5MNTDb.jpg"
         },
         {
           "title": "The Shield",
@@ -1154,7 +1291,8 @@
           "year": 2002,
           "score": 9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1414"
+          "tmdb_url": "https://www.themoviedb.org/tv/1414",
+          "poster_url": "https://image.tmdb.org/t/p/w500/AfdZXqqlFsPUEfi6kWWWthxw7Nz.jpg"
         }
       ],
       "film_pool": 25,
@@ -1167,35 +1305,40 @@
           "year": 2003,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/153"
+          "tmdb_url": "https://www.themoviedb.org/movie/153",
+          "poster_url": "https://image.tmdb.org/t/p/w500/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg"
         },
         {
           "title": "Kill Bill: Vol. 1",
           "year": 2003,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg"
         },
         {
           "title": "Master and Commander: The Far Side of the World",
           "year": 2003,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/8619"
+          "tmdb_url": "https://www.themoviedb.org/movie/8619",
+          "poster_url": "https://image.tmdb.org/t/p/w500/s1cVTQEZYn4nSjZLnFbzLP0j8y2.jpg"
         },
         {
           "title": "X2",
           "year": 2003,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/36658"
+          "tmdb_url": "https://www.themoviedb.org/movie/36658",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bst4alFUXCxISwdRUKSMhhkrX1M.jpg"
         },
         {
           "title": "The Matrix Reloaded",
           "year": 2003,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/604"
+          "tmdb_url": "https://www.themoviedb.org/movie/604",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aA5qHS0FbSXO8PxcxUIHbDrJyuh.jpg"
         }
       ],
       "tv": [
@@ -1205,7 +1348,8 @@
           "year": 2003,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4589"
+          "tmdb_url": "https://www.themoviedb.org/tv/4589",
+          "poster_url": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg"
         },
         {
           "title": "The Wire",
@@ -1213,7 +1357,8 @@
           "year": 2003,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1438"
+          "tmdb_url": "https://www.themoviedb.org/tv/1438",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
         },
         {
           "title": "Six Feet Under",
@@ -1221,7 +1366,8 @@
           "year": 2003,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1274"
+          "tmdb_url": "https://www.themoviedb.org/tv/1274",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sCgzLaVlFy8KxtxRPvt1V5MNTDb.jpg"
         },
         {
           "title": "Peep Show",
@@ -1229,7 +1375,8 @@
           "year": 2003,
           "score": 8.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/815"
+          "tmdb_url": "https://www.themoviedb.org/tv/815",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6rdoQ0cTjsEQLIwEjhBV8U98oUm.jpg"
         },
         {
           "title": "Chappelle's Show",
@@ -1237,7 +1384,8 @@
           "year": 2003,
           "score": 8.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/713"
+          "tmdb_url": "https://www.themoviedb.org/tv/713",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aHpTmNU2wLHokoVpzcnh2VQBJOI.jpg"
         }
       ],
       "film_pool": 21,
@@ -1250,35 +1398,40 @@
           "year": 2004,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/14337"
+          "tmdb_url": "https://www.themoviedb.org/movie/14337",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xEoq2WmDzpzxhkHEsmOYOg6BPg6.jpg"
         },
         {
           "title": "Kill Bill: Vol. 2",
           "year": 2004,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg"
         },
         {
           "title": "Before Sunset",
           "year": 2004,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/80"
+          "tmdb_url": "https://www.themoviedb.org/movie/80",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4sW5XH9ZfYXpvFzev00S1IGAEbg.jpg"
         },
         {
           "title": "The Manchurian Candidate",
           "year": 2004,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/14462"
+          "tmdb_url": "https://www.themoviedb.org/movie/14462",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4xEWtEbKK2EXMZ8UPff8hDCSiVW.jpg"
         },
         {
           "title": "Collateral",
           "year": 2004,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1538"
+          "tmdb_url": "https://www.themoviedb.org/movie/1538",
+          "poster_url": "https://image.tmdb.org/t/p/w500/nV5316WUsVij8sVXLCF1g7TFitg.jpg"
         }
       ],
       "tv": [
@@ -1288,7 +1441,8 @@
           "year": 2004,
           "score": 9.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1438"
+          "tmdb_url": "https://www.themoviedb.org/tv/1438",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
         },
         {
           "title": "The Sopranos",
@@ -1296,7 +1450,8 @@
           "year": 2004,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1398"
+          "tmdb_url": "https://www.themoviedb.org/tv/1398",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg"
         },
         {
           "title": "Arrested Development",
@@ -1304,7 +1459,8 @@
           "year": 2004,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4589"
+          "tmdb_url": "https://www.themoviedb.org/tv/4589",
+          "poster_url": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg"
         },
         {
           "title": "Deadwood",
@@ -1312,7 +1468,8 @@
           "year": 2004,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1406"
+          "tmdb_url": "https://www.themoviedb.org/tv/1406",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg"
         },
         {
           "title": "Curb Your Enthusiasm",
@@ -1320,7 +1477,8 @@
           "year": 2004,
           "score": 9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         }
       ],
       "film_pool": 31,
@@ -1333,35 +1491,40 @@
           "year": 2005,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/59"
+          "tmdb_url": "https://www.themoviedb.org/movie/59",
+          "poster_url": "https://image.tmdb.org/t/p/w500/3qnO72NHmUgs9JZXAmu4aId9QDl.jpg"
         },
         {
           "title": "Kiss Kiss Bang Bang",
           "year": 2005,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/5236"
+          "tmdb_url": "https://www.themoviedb.org/movie/5236",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aWfjIkpENFX6Uw82pET7EQ6jnrd.jpg"
         },
         {
           "title": "Flightplan",
           "year": 2005,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9315"
+          "tmdb_url": "https://www.themoviedb.org/movie/9315",
+          "poster_url": "https://image.tmdb.org/t/p/w500/oNjZFzbe7PfF3TxztNHDkinOPyB.jpg"
         },
         {
           "title": "Batman Begins",
           "year": 2005,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/272"
+          "tmdb_url": "https://www.themoviedb.org/movie/272",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg"
         },
         {
           "title": "The Squid and the Whale",
           "year": 2005,
           "score": 8.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/10707"
+          "tmdb_url": "https://www.themoviedb.org/movie/10707",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9NbXn1NMdfGM491V3EFjZADR9SX.jpg"
         }
       ],
       "tv": [
@@ -1371,7 +1534,8 @@
           "year": 2005,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         },
         {
           "title": "Arrested Development",
@@ -1379,7 +1543,8 @@
           "year": 2005,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4589"
+          "tmdb_url": "https://www.themoviedb.org/tv/4589",
+          "poster_url": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg"
         },
         {
           "title": "Six Feet Under",
@@ -1387,7 +1552,8 @@
           "year": 2005,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1274"
+          "tmdb_url": "https://www.themoviedb.org/tv/1274",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sCgzLaVlFy8KxtxRPvt1V5MNTDb.jpg"
         },
         {
           "title": "The Thick of It",
@@ -1395,7 +1561,8 @@
           "year": 2005,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4507"
+          "tmdb_url": "https://www.themoviedb.org/tv/4507",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xuOz95tUuXclfnlOID7ejtREYqf.jpg"
         },
         {
           "title": "The Thick of It",
@@ -1403,7 +1570,8 @@
           "year": 2005,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4507"
+          "tmdb_url": "https://www.themoviedb.org/tv/4507",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xuOz95tUuXclfnlOID7ejtREYqf.jpg"
         }
       ],
       "film_pool": 22,
@@ -1416,35 +1584,40 @@
           "year": 2006,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9693"
+          "tmdb_url": "https://www.themoviedb.org/movie/9693",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lQcXgb0fFzffnLV5WY0Q0X2WW7E.jpg"
         },
         {
           "title": "The Prestige",
           "year": 2006,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg"
         },
         {
           "title": "Mission: Impossible III",
           "year": 2006,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/956"
+          "tmdb_url": "https://www.themoviedb.org/movie/956",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vKGYCpmQyV9uHybWDzXuII8Los5.jpg"
         },
         {
           "title": "Inside Man",
           "year": 2006,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/388"
+          "tmdb_url": "https://www.themoviedb.org/movie/388",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ffMUgkDZICNiyaws1Jkv8qG8uFW.jpg"
         },
         {
           "title": "Miami Vice",
           "year": 2006,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/82"
+          "tmdb_url": "https://www.themoviedb.org/movie/82",
+          "poster_url": "https://image.tmdb.org/t/p/w500/1KGD2g0wOc7WBfHc5G19reLHQxk.jpg"
         }
       ],
       "tv": [
@@ -1454,7 +1627,8 @@
           "year": 2006,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1438"
+          "tmdb_url": "https://www.themoviedb.org/tv/1438",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
         },
         {
           "title": "The Sopranos",
@@ -1462,7 +1636,8 @@
           "year": 2006,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1398"
+          "tmdb_url": "https://www.themoviedb.org/tv/1398",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg"
         },
         {
           "title": "30 Rock",
@@ -1470,7 +1645,8 @@
           "year": 2006,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4608"
+          "tmdb_url": "https://www.themoviedb.org/tv/4608",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg"
         },
         {
           "title": "Deadwood",
@@ -1478,7 +1654,8 @@
           "year": 2006,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1406"
+          "tmdb_url": "https://www.themoviedb.org/tv/1406",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -1486,7 +1663,8 @@
           "year": 2006,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         }
       ],
       "film_pool": 18,
@@ -1499,35 +1677,40 @@
           "year": 2007,
           "score": 9.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/7345"
+          "tmdb_url": "https://www.themoviedb.org/movie/7345",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fa0RDkAlCec0STeMNAhPaF89q6U.jpg"
         },
         {
           "title": "Michael Clayton",
           "year": 2007,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/4566"
+          "tmdb_url": "https://www.themoviedb.org/movie/4566",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hhkW4yVIGo8Bee3UITKvqOvhNMG.jpg"
         },
         {
           "title": "No Country for Old Men",
           "year": 2007,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/6977"
+          "tmdb_url": "https://www.themoviedb.org/movie/6977",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6d5XOczc226jECq0LIX0siKtgHR.jpg"
         },
         {
           "title": "Timecrimes",
           "year": 2007,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/14139"
+          "tmdb_url": "https://www.themoviedb.org/movie/14139",
+          "poster_url": "https://image.tmdb.org/t/p/w500/zdxQRP7mzczMJBwKnv8MCPRq7rQ.jpg"
         },
         {
           "title": "Before the Devil Knows You're Dead",
           "year": 2007,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/7972"
+          "tmdb_url": "https://www.themoviedb.org/movie/7972",
+          "poster_url": "https://image.tmdb.org/t/p/w500/h4QXi4Ysuc3zICiK9jHxjCAK9Oh.jpg"
         }
       ],
       "tv": [
@@ -1537,7 +1720,8 @@
           "year": 2007,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4608"
+          "tmdb_url": "https://www.themoviedb.org/tv/4608",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg"
         },
         {
           "title": "Mad Men",
@@ -1545,7 +1729,8 @@
           "year": 2007,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1104"
+          "tmdb_url": "https://www.themoviedb.org/tv/1104",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
         },
         {
           "title": "The Whitest Kids U' Know",
@@ -1553,7 +1738,8 @@
           "year": 2007,
           "score": 9.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/10420"
+          "tmdb_url": "https://www.themoviedb.org/tv/10420",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7nBZbpqjImz5azIM91ZUaFjTdVR.jpg"
         },
         {
           "title": "Curb Your Enthusiasm",
@@ -1561,7 +1747,8 @@
           "year": 2007,
           "score": 9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -1569,7 +1756,8 @@
           "year": 2007,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         }
       ],
       "film_pool": 28,
@@ -1582,35 +1770,40 @@
           "year": 2008,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/5UwdhrjXhUgsiDhe1dpS9z4yj7q.jpg"
         },
         {
           "title": "Let the Right One In",
           "year": 2008,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/13310"
+          "tmdb_url": "https://www.themoviedb.org/movie/13310",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7IG4WjaAOVDlLvLUkh513HSwhW8.jpg"
         },
         {
           "title": "In Bruges",
           "year": 2008,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/8321"
+          "tmdb_url": "https://www.themoviedb.org/movie/8321",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg"
         },
         {
           "title": "The Dark Knight",
           "year": 2008,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/155"
+          "tmdb_url": "https://www.themoviedb.org/movie/155",
+          "poster_url": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
         },
         {
           "title": "Cloverfield",
           "year": 2008,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/7191"
+          "tmdb_url": "https://www.themoviedb.org/movie/7191",
+          "poster_url": "https://image.tmdb.org/t/p/w500/qIegUGJqyMMCRjkKV1s7A9MqdJ8.jpg"
         }
       ],
       "tv": [
@@ -1620,7 +1813,8 @@
           "year": 2008,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4608"
+          "tmdb_url": "https://www.themoviedb.org/tv/4608",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg"
         },
         {
           "title": "Mad Men",
@@ -1628,7 +1822,8 @@
           "year": 2008,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1104"
+          "tmdb_url": "https://www.themoviedb.org/tv/1104",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
         },
         {
           "title": "Breaking Bad",
@@ -1636,7 +1831,8 @@
           "year": 2008,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1396"
+          "tmdb_url": "https://www.themoviedb.org/tv/1396",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg"
         },
         {
           "title": "The Wire",
@@ -1644,7 +1840,8 @@
           "year": 2008,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1438"
+          "tmdb_url": "https://www.themoviedb.org/tv/1438",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -1652,7 +1849,8 @@
           "year": 2008,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         }
       ],
       "film_pool": 24,
@@ -1665,35 +1863,40 @@
           "year": 2009,
           "score": 9.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/16869"
+          "tmdb_url": "https://www.themoviedb.org/movie/16869",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7sfbEnaARXDDhKm0CZ7D7uc2sbo.jpg"
         },
         {
           "title": "Moon",
           "year": 2009,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/17431"
+          "tmdb_url": "https://www.themoviedb.org/movie/17431",
+          "poster_url": "https://image.tmdb.org/t/p/w500/35IU0Mq0zFsN1mYwDGts5mKc77n.jpg"
         },
         {
           "title": "Avatar",
           "year": 2009,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/19995"
+          "tmdb_url": "https://www.themoviedb.org/movie/19995",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg"
         },
         {
           "title": "The Girl with the Dragon Tattoo",
           "year": 2009,
           "score": 8.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/15472"
+          "tmdb_url": "https://www.themoviedb.org/movie/15472",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6w0TKhfR0Rzby5SXxgfuI99Jrva.jpg"
         },
         {
           "title": "Up in the Air",
           "year": 2009,
           "score": 8.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/22947"
+          "tmdb_url": "https://www.themoviedb.org/movie/22947",
+          "poster_url": "https://image.tmdb.org/t/p/w500/useGH8nfwlaHK44IWEZdUYJOE2N.jpg"
         }
       ],
       "tv": [
@@ -1703,7 +1906,8 @@
           "year": 2009,
           "score": 9.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1104"
+          "tmdb_url": "https://www.themoviedb.org/tv/1104",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
         },
         {
           "title": "Breaking Bad",
@@ -1711,7 +1915,8 @@
           "year": 2009,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1396"
+          "tmdb_url": "https://www.themoviedb.org/tv/1396",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg"
         },
         {
           "title": "Party Down",
@@ -1719,7 +1924,8 @@
           "year": 2009,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/17287"
+          "tmdb_url": "https://www.themoviedb.org/tv/17287",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hbsoFctJ1dDPp3KUIuUgd2E1U4r.jpg"
         },
         {
           "title": "30 Rock",
@@ -1727,7 +1933,8 @@
           "year": 2009,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4608"
+          "tmdb_url": "https://www.themoviedb.org/tv/4608",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg"
         },
         {
           "title": "Curb Your Enthusiasm",
@@ -1735,7 +1942,8 @@
           "year": 2009,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         }
       ],
       "film_pool": 20,
@@ -1748,35 +1956,40 @@
           "year": 2010,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/27205"
+          "tmdb_url": "https://www.themoviedb.org/movie/27205",
+          "poster_url": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
         },
         {
           "title": "The Social Network",
           "year": 2010,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg"
         },
         {
           "title": "Shutter Island",
           "year": 2010,
           "score": 8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/11324"
+          "tmdb_url": "https://www.themoviedb.org/movie/11324",
+          "poster_url": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg"
         },
         {
           "title": "Black Swan",
           "year": 2010,
           "score": 7.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/44214"
+          "tmdb_url": "https://www.themoviedb.org/movie/44214",
+          "poster_url": "https://image.tmdb.org/t/p/w500/viWheBd44bouiLCHgNMvahLThqx.jpg"
         },
         {
           "title": "The Other Guys",
           "year": 2010,
           "score": 7.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/27581"
+          "tmdb_url": "https://www.themoviedb.org/movie/27581",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wNEHNqo3MgHmj3BUiPSqqq5czcm.jpg"
         }
       ],
       "tv": [
@@ -1786,7 +1999,8 @@
           "year": 2010,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1396"
+          "tmdb_url": "https://www.themoviedb.org/tv/1396",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg"
         },
         {
           "title": "Mad Men",
@@ -1794,7 +2008,8 @@
           "year": 2010,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1104"
+          "tmdb_url": "https://www.themoviedb.org/tv/1104",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
         },
         {
           "title": "Party Down",
@@ -1802,7 +2017,8 @@
           "year": 2010,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/17287"
+          "tmdb_url": "https://www.themoviedb.org/tv/17287",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hbsoFctJ1dDPp3KUIuUgd2E1U4r.jpg"
         },
         {
           "title": "30 Rock",
@@ -1810,7 +2026,8 @@
           "year": 2010,
           "score": 9.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4608"
+          "tmdb_url": "https://www.themoviedb.org/tv/4608",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg"
         },
         {
           "title": "Justified",
@@ -1818,7 +2035,8 @@
           "year": 2010,
           "score": 9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1436"
+          "tmdb_url": "https://www.themoviedb.org/tv/1436",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ie1quhMk09lDtvtAyQAHTu09R9Z.jpg"
         }
       ],
       "film_pool": 17,
@@ -1831,35 +2049,40 @@
           "year": 2011,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/50839"
+          "tmdb_url": "https://www.themoviedb.org/movie/50839",
+          "poster_url": "https://image.tmdb.org/t/p/w500/qtO57obCJuUBS0en3HLgFgZ19Xk.jpg"
         },
         {
           "title": "Kill Bill: The Whole Bloody Affair",
           "year": 2011,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/414419"
+          "tmdb_url": "https://www.themoviedb.org/movie/414419",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lRQHS8x9ofDPVx9gjq6sGAfERkf.jpg"
         },
         {
           "title": "Drive",
           "year": 2011,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/64690"
+          "tmdb_url": "https://www.themoviedb.org/movie/64690",
+          "poster_url": "https://image.tmdb.org/t/p/w500/602vevIURmpDfzbnv5Ubi6wIkQm.jpg"
         },
         {
           "title": "Melancholia",
           "year": 2011,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/fMneszMiQuTKY8JUXrGGB5vwqJf.jpg"
         },
         {
           "title": "We Need to Talk About Kevin",
           "year": 2011,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/71859"
+          "tmdb_url": "https://www.themoviedb.org/movie/71859",
+          "poster_url": "https://image.tmdb.org/t/p/w500/AtdYbs1SqYwFOLyi2v6ldVTawbn.jpg"
         }
       ],
       "tv": [
@@ -1869,7 +2092,8 @@
           "year": 2011,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1396"
+          "tmdb_url": "https://www.themoviedb.org/tv/1396",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg"
         },
         {
           "title": "Justified",
@@ -1877,7 +2101,8 @@
           "year": 2011,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1436"
+          "tmdb_url": "https://www.themoviedb.org/tv/1436",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ie1quhMk09lDtvtAyQAHTu09R9Z.jpg"
         },
         {
           "title": "Curb Your Enthusiasm",
@@ -1885,7 +2110,8 @@
           "year": 2011,
           "score": 9.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -1893,7 +2119,8 @@
           "year": 2011,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         },
         {
           "title": "The Killing",
@@ -1901,7 +2128,8 @@
           "year": 2011,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/34415"
+          "tmdb_url": "https://www.themoviedb.org/tv/34415",
+          "poster_url": "https://image.tmdb.org/t/p/w500/3yiwAUNGn1rsPSVmFgVwPVJFtYf.jpg"
         }
       ],
       "film_pool": 28,
@@ -1914,35 +2142,40 @@
           "year": 2012,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/59967"
+          "tmdb_url": "https://www.themoviedb.org/movie/59967",
+          "poster_url": "https://image.tmdb.org/t/p/w500/sNjL6SqErDBE8OUZlrDLkexfsCj.jpg"
         },
         {
           "title": "The Master",
           "year": 2012,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/rUSjbyvYWN9H4az8xt0tDtU7I6v.jpg"
         },
         {
           "title": "Django Unchained",
           "year": 2012,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg"
         },
         {
           "title": "The Dark Knight Rises",
           "year": 2012,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/49026"
+          "tmdb_url": "https://www.themoviedb.org/movie/49026",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg"
         },
         {
           "title": "Lincoln",
           "year": 2012,
           "score": 8.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/72976"
+          "tmdb_url": "https://www.themoviedb.org/movie/72976",
+          "poster_url": "https://image.tmdb.org/t/p/w500/5KeUqW6DpVtf8G9VMuI2l0XIPCo.jpg"
         }
       ],
       "tv": [
@@ -1952,7 +2185,8 @@
           "year": 2012,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1396"
+          "tmdb_url": "https://www.themoviedb.org/tv/1396",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg"
         },
         {
           "title": "30 Rock",
@@ -1960,7 +2194,8 @@
           "year": 2012,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4608"
+          "tmdb_url": "https://www.themoviedb.org/tv/4608",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg"
         },
         {
           "title": "Mad Men",
@@ -1968,7 +2203,8 @@
           "year": 2012,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1104"
+          "tmdb_url": "https://www.themoviedb.org/tv/1104",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
         },
         {
           "title": "Veep",
@@ -1976,7 +2212,8 @@
           "year": 2012,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2947"
+          "tmdb_url": "https://www.themoviedb.org/tv/2947",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
         },
         {
           "title": "The Thick of It",
@@ -1984,7 +2221,8 @@
           "year": 2012,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4507"
+          "tmdb_url": "https://www.themoviedb.org/tv/4507",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xuOz95tUuXclfnlOID7ejtREYqf.jpg"
         }
       ],
       "film_pool": 29,
@@ -1997,35 +2235,40 @@
           "year": 2013,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/146233"
+          "tmdb_url": "https://www.themoviedb.org/movie/146233",
+          "poster_url": "https://image.tmdb.org/t/p/w500/jsS3a3ep2KyBVmmiwaz3LvK49b1.jpg"
         },
         {
           "title": "Upstream Color",
           "year": 2013,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/145197"
+          "tmdb_url": "https://www.themoviedb.org/movie/145197",
+          "poster_url": "https://image.tmdb.org/t/p/w500/tQ4IWxSYIgZVWnQwLCG8r6sUraU.jpg"
         },
         {
           "title": "Snowpiercer",
           "year": 2013,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/110415"
+          "tmdb_url": "https://www.themoviedb.org/movie/110415",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kw6YQudA0TMcNmGUGy5XIw7zbnV.jpg"
         },
         {
           "title": "Fruitvale Station",
           "year": 2013,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/157354"
+          "tmdb_url": "https://www.themoviedb.org/movie/157354",
+          "poster_url": "https://image.tmdb.org/t/p/w500/oXSy3nEKFtfw5iRxdG8ouEFAnxs.jpg"
         },
         {
           "title": "The Wolf of Wall Street",
           "year": 2013,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/106646"
+          "tmdb_url": "https://www.themoviedb.org/movie/106646",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg"
         }
       ],
       "tv": [
@@ -2035,7 +2278,8 @@
           "year": 2013,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1104"
+          "tmdb_url": "https://www.themoviedb.org/tv/1104",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
         },
         {
           "title": "Veep",
@@ -2043,7 +2287,8 @@
           "year": 2013,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2947"
+          "tmdb_url": "https://www.themoviedb.org/tv/2947",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
         },
         {
           "title": "Arrested Development",
@@ -2051,7 +2296,8 @@
           "year": 2013,
           "score": 9.2,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4589"
+          "tmdb_url": "https://www.themoviedb.org/tv/4589",
+          "poster_url": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg"
         },
         {
           "title": "The Americans",
@@ -2059,7 +2305,8 @@
           "year": 2013,
           "score": 9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/46533"
+          "tmdb_url": "https://www.themoviedb.org/tv/46533",
+          "poster_url": "https://image.tmdb.org/t/p/w500/w1UBlxEXhbKe8sp0fxFZh7MqTce.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -2067,7 +2314,8 @@
           "year": 2013,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         }
       ],
       "film_pool": 29,
@@ -2080,35 +2328,40 @@
           "year": 2014,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/180299"
+          "tmdb_url": "https://www.themoviedb.org/movie/180299",
+          "poster_url": "https://image.tmdb.org/t/p/w500/mlGuKlIDLdPhYjz1QBXi0FmyYik.jpg"
         },
         {
           "title": "Interstellar",
           "year": 2014,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/157336"
+          "tmdb_url": "https://www.themoviedb.org/movie/157336",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
         },
         {
           "title": "Whiplash",
           "year": 2014,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/244786"
+          "tmdb_url": "https://www.themoviedb.org/movie/244786",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
         },
         {
           "title": "Edge of Tomorrow",
           "year": 2014,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/137113"
+          "tmdb_url": "https://www.themoviedb.org/movie/137113",
+          "poster_url": "https://image.tmdb.org/t/p/w500/nBM9MMa2WCwvMG4IJ3eiGUdbPe6.jpg"
         },
         {
           "title": "Nightcrawler",
           "year": 2014,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/242582"
+          "tmdb_url": "https://www.themoviedb.org/movie/242582",
+          "poster_url": "https://image.tmdb.org/t/p/w500/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg"
         }
       ],
       "tv": [
@@ -2118,7 +2371,8 @@
           "year": 2014,
           "score": 9.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/60622"
+          "tmdb_url": "https://www.themoviedb.org/tv/60622",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6U9CPeD8obHzweikFhiLhpc7YBT.jpg"
         },
         {
           "title": "Halt and Catch Fire",
@@ -2126,7 +2380,8 @@
           "year": 2014,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/59659"
+          "tmdb_url": "https://www.themoviedb.org/tv/59659",
+          "poster_url": "https://image.tmdb.org/t/p/w500/AtKo2gANo2QBgZN9ebTAa8hXnvv.jpg"
         },
         {
           "title": "The Leftovers",
@@ -2134,7 +2389,8 @@
           "year": 2014,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/54344"
+          "tmdb_url": "https://www.themoviedb.org/tv/54344",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ri8xr223xBb2TeHX3GKypvQPV2B.jpg"
         },
         {
           "title": "Mad Men",
@@ -2142,7 +2398,8 @@
           "year": 2014,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1104"
+          "tmdb_url": "https://www.themoviedb.org/tv/1104",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
         },
         {
           "title": "Veep",
@@ -2150,7 +2407,8 @@
           "year": 2014,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2947"
+          "tmdb_url": "https://www.themoviedb.org/tv/2947",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
         }
       ],
       "film_pool": 29,
@@ -2163,35 +2421,40 @@
           "year": 2015,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/76341"
+          "tmdb_url": "https://www.themoviedb.org/movie/76341",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hA2ple9q4qnwxp3hKVNhroipsir.jpg"
         },
         {
           "title": "It Follows",
           "year": 2015,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/270303"
+          "tmdb_url": "https://www.themoviedb.org/movie/270303",
+          "poster_url": "https://image.tmdb.org/t/p/w500/iwnQ1JH1wdWrGYkgWySptJ5284A.jpg"
         },
         {
           "title": "Sicario",
           "year": 2015,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/273481"
+          "tmdb_url": "https://www.themoviedb.org/movie/273481",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lz8vNyXeidqqOdJW9ZjnDAMb5Vr.jpg"
         },
         {
           "title": "Ex Machina",
           "year": 2015,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/264660"
+          "tmdb_url": "https://www.themoviedb.org/movie/264660",
+          "poster_url": "https://image.tmdb.org/t/p/w500/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg"
         },
         {
           "title": "The Big Short",
           "year": 2015,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/318846"
+          "tmdb_url": "https://www.themoviedb.org/movie/318846",
+          "poster_url": "https://image.tmdb.org/t/p/w500/scVEaJEwP8zUix8vgmMoJJ9Nq0w.jpg"
         }
       ],
       "tv": [
@@ -2201,7 +2464,8 @@
           "year": 2015,
           "score": 9.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/59659"
+          "tmdb_url": "https://www.themoviedb.org/tv/59659",
+          "poster_url": "https://image.tmdb.org/t/p/w500/AtKo2gANo2QBgZN9ebTAa8hXnvv.jpg"
         },
         {
           "title": "The Leftovers",
@@ -2209,7 +2473,8 @@
           "year": 2015,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/54344"
+          "tmdb_url": "https://www.themoviedb.org/tv/54344",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ri8xr223xBb2TeHX3GKypvQPV2B.jpg"
         },
         {
           "title": "Fargo",
@@ -2217,7 +2482,8 @@
           "year": 2015,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/60622"
+          "tmdb_url": "https://www.themoviedb.org/tv/60622",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6U9CPeD8obHzweikFhiLhpc7YBT.jpg"
         },
         {
           "title": "Veep",
@@ -2225,7 +2491,8 @@
           "year": 2015,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2947"
+          "tmdb_url": "https://www.themoviedb.org/tv/2947",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
         },
         {
           "title": "Justified",
@@ -2233,7 +2500,8 @@
           "year": 2015,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1436"
+          "tmdb_url": "https://www.themoviedb.org/tv/1436",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ie1quhMk09lDtvtAyQAHTu09R9Z.jpg"
         }
       ],
       "film_pool": 30,
@@ -2246,35 +2514,40 @@
           "year": 2016,
           "score": 9.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/290250"
+          "tmdb_url": "https://www.themoviedb.org/movie/290250",
+          "poster_url": "https://image.tmdb.org/t/p/w500/clq4So9spa9cXk3MZy2iMdqkxP2.jpg"
         },
         {
           "title": "The Handmaiden",
           "year": 2016,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/290098"
+          "tmdb_url": "https://www.themoviedb.org/movie/290098",
+          "poster_url": "https://image.tmdb.org/t/p/w500/dLlH4aNHdnmf62umnInL8xPlPzw.jpg"
         },
         {
           "title": "Arrival",
           "year": 2016,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/329865"
+          "tmdb_url": "https://www.themoviedb.org/movie/329865",
+          "poster_url": "https://image.tmdb.org/t/p/w500/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg"
         },
         {
           "title": "Hell or High Water",
           "year": 2016,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/338766"
+          "tmdb_url": "https://www.themoviedb.org/movie/338766",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ljRRxqy2aXIkIBXLmOVifcOR021.jpg"
         },
         {
           "title": "Moonlight",
           "year": 2016,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/qLnfEmPrDjJfPyyddLJPkXmshkp.jpg"
         }
       ],
       "tv": [
@@ -2284,7 +2557,8 @@
           "year": 2016,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/59659"
+          "tmdb_url": "https://www.themoviedb.org/tv/59659",
+          "poster_url": "https://image.tmdb.org/t/p/w500/AtKo2gANo2QBgZN9ebTAa8hXnvv.jpg"
         },
         {
           "title": "Veep",
@@ -2292,7 +2566,8 @@
           "year": 2016,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2947"
+          "tmdb_url": "https://www.themoviedb.org/tv/2947",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
         },
         {
           "title": "Atlanta",
@@ -2300,7 +2575,8 @@
           "year": 2016,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/65495"
+          "tmdb_url": "https://www.themoviedb.org/tv/65495",
+          "poster_url": "https://image.tmdb.org/t/p/w500/8HZyGMnPLVVb00rmrh6A2SbK9NX.jpg"
         },
         {
           "title": "Better Call Saul",
@@ -2308,7 +2584,8 @@
           "year": 2016,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/60059"
+          "tmdb_url": "https://www.themoviedb.org/tv/60059",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -2316,7 +2593,8 @@
           "year": 2016,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         }
       ],
       "film_pool": 35,
@@ -2329,35 +2607,40 @@
           "year": 2017,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/346648"
+          "tmdb_url": "https://www.themoviedb.org/movie/346648",
+          "poster_url": "https://image.tmdb.org/t/p/w500/1OJ9vkD5xPt3skC6KguyXAgagRZ.jpg"
         },
         {
           "title": "Blade Runner 2049",
           "year": 2017,
           "score": 9.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/335984"
+          "tmdb_url": "https://www.themoviedb.org/movie/335984",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg"
         },
         {
           "title": "Good Time",
           "year": 2017,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/429200"
+          "tmdb_url": "https://www.themoviedb.org/movie/429200",
+          "poster_url": "https://image.tmdb.org/t/p/w500/yE1c9hj5Hf8a9KplAdRdhADqUro.jpg"
         },
         {
           "title": "Get Out",
           "year": 2017,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/419430"
+          "tmdb_url": "https://www.themoviedb.org/movie/419430",
+          "poster_url": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg"
         },
         {
           "title": "Phantom Thread",
           "year": 2017,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg"
         }
       ],
       "tv": [
@@ -2367,7 +2650,8 @@
           "year": 2017,
           "score": 9.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/54344"
+          "tmdb_url": "https://www.themoviedb.org/tv/54344",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ri8xr223xBb2TeHX3GKypvQPV2B.jpg"
         },
         {
           "title": "Detroiters",
@@ -2375,7 +2659,8 @@
           "year": 2017,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/69866"
+          "tmdb_url": "https://www.themoviedb.org/tv/69866",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hBxeoEzVola4LyhW3C7FjseFeWm.jpg"
         },
         {
           "title": "Halt and Catch Fire",
@@ -2383,7 +2668,8 @@
           "year": 2017,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/59659"
+          "tmdb_url": "https://www.themoviedb.org/tv/59659",
+          "poster_url": "https://image.tmdb.org/t/p/w500/AtKo2gANo2QBgZN9ebTAa8hXnvv.jpg"
         },
         {
           "title": "Better Call Saul",
@@ -2391,7 +2677,8 @@
           "year": 2017,
           "score": 9.5,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/60059"
+          "tmdb_url": "https://www.themoviedb.org/tv/60059",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg"
         },
         {
           "title": "Catastrophe",
@@ -2399,7 +2686,8 @@
           "year": 2017,
           "score": 9.5,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/61920"
+          "tmdb_url": "https://www.themoviedb.org/tv/61920",
+          "poster_url": "https://image.tmdb.org/t/p/w500/2saxUzvXv2b0FgjuzAqItH5bH0x.jpg"
         }
       ],
       "film_pool": 43,
@@ -2412,35 +2700,40 @@
           "year": 2018,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/4YRplSk6BhH6PRuE9gfyw9byUJ6.jpg"
         },
         {
           "title": "The Ballad of Buster Scruggs",
           "year": 2018,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/537996"
+          "tmdb_url": "https://www.themoviedb.org/movie/537996",
+          "poster_url": "https://image.tmdb.org/t/p/w500/voxl654m7p36y8FLu8oQD7dfwwK.jpg"
         },
         {
           "title": "The Favourite",
           "year": 2018,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/375262"
+          "tmdb_url": "https://www.themoviedb.org/movie/375262",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cwBq0onfmeilU5xgqNNjJAMPfpw.jpg"
         },
         {
           "title": "Spider-Man: Into the Spider-Verse",
           "year": 2018,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/324857"
+          "tmdb_url": "https://www.themoviedb.org/movie/324857",
+          "poster_url": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg"
         },
         {
           "title": "Mandy",
           "year": 2018,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/wUATmL18BBQPtTqA5RCQg6emKnf.jpg"
         }
       ],
       "tv": [
@@ -2450,7 +2743,8 @@
           "year": 2018,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/60059"
+          "tmdb_url": "https://www.themoviedb.org/tv/60059",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg"
         },
         {
           "title": "Detroiters",
@@ -2458,7 +2752,8 @@
           "year": 2018,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/69866"
+          "tmdb_url": "https://www.themoviedb.org/tv/69866",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hBxeoEzVola4LyhW3C7FjseFeWm.jpg"
         },
         {
           "title": "Arrested Development",
@@ -2466,7 +2761,8 @@
           "year": 2018,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4589"
+          "tmdb_url": "https://www.themoviedb.org/tv/4589",
+          "poster_url": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg"
         },
         {
           "title": "Barry",
@@ -2474,7 +2770,8 @@
           "year": 2018,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/73107"
+          "tmdb_url": "https://www.themoviedb.org/tv/73107",
+          "poster_url": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg"
         },
         {
           "title": "Atlanta",
@@ -2482,7 +2779,8 @@
           "year": 2018,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/65495"
+          "tmdb_url": "https://www.themoviedb.org/tv/65495",
+          "poster_url": "https://image.tmdb.org/t/p/w500/8HZyGMnPLVVb00rmrh6A2SbK9NX.jpg"
         }
       ],
       "film_pool": 32,
@@ -2495,35 +2793,40 @@
           "year": 2019,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/466272"
+          "tmdb_url": "https://www.themoviedb.org/movie/466272",
+          "poster_url": "https://image.tmdb.org/t/p/w500/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg"
         },
         {
           "title": "Uncut Gems",
           "year": 2019,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/473033"
+          "tmdb_url": "https://www.themoviedb.org/movie/473033",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6XN1vxHc7kUSqNWtaQKN45J5x2v.jpg"
         },
         {
           "title": "Parasite",
           "year": 2019,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/496243"
+          "tmdb_url": "https://www.themoviedb.org/movie/496243",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
         },
         {
           "title": "Escape Room",
           "year": 2019,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/522681"
+          "tmdb_url": "https://www.themoviedb.org/movie/522681",
+          "poster_url": "https://image.tmdb.org/t/p/w500/8Ls1tZ6qjGzfGHjBB7ihOnf7f0b.jpg"
         },
         {
           "title": "1917",
           "year": 2019,
           "score": 8.4,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/530915"
+          "tmdb_url": "https://www.themoviedb.org/movie/530915",
+          "poster_url": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg"
         }
       ],
       "tv": [
@@ -2533,7 +2836,8 @@
           "year": 2019,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/88728"
+          "tmdb_url": "https://www.themoviedb.org/tv/88728",
+          "poster_url": "https://image.tmdb.org/t/p/w500/26fMaTPRczCrTUOQ5svA1Db7l4h.jpg"
         },
         {
           "title": "Veep",
@@ -2541,7 +2845,8 @@
           "year": 2019,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2947"
+          "tmdb_url": "https://www.themoviedb.org/tv/2947",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
         },
         {
           "title": "Barry",
@@ -2549,7 +2854,8 @@
           "year": 2019,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/73107"
+          "tmdb_url": "https://www.themoviedb.org/tv/73107",
+          "poster_url": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg"
         },
         {
           "title": "Watchmen",
@@ -2557,7 +2863,8 @@
           "year": 2019,
           "score": 9.5,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/79788"
+          "tmdb_url": "https://www.themoviedb.org/tv/79788",
+          "poster_url": "https://image.tmdb.org/t/p/w500/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg"
         },
         {
           "title": "Chernobyl",
@@ -2565,7 +2872,8 @@
           "year": 2019,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/87108"
+          "tmdb_url": "https://www.themoviedb.org/tv/87108",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg"
         }
       ],
       "film_pool": 27,
@@ -2578,35 +2886,40 @@
           "year": 2020,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/600354"
+          "tmdb_url": "https://www.themoviedb.org/movie/600354",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pr3bEQ517uMb5loLvjFQi8uLAsp.jpg"
         },
         {
           "title": "Tenet",
           "year": 2020,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/577922"
+          "tmdb_url": "https://www.themoviedb.org/movie/577922",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg"
         },
         {
           "title": "Possessor",
           "year": 2020,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/435615"
+          "tmdb_url": "https://www.themoviedb.org/movie/435615",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xC9GZeJZ3NagdkGg9nLQx0aPG6J.jpg"
         },
         {
           "title": "Another Round",
           "year": 2020,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/580175"
+          "tmdb_url": "https://www.themoviedb.org/movie/580175",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aDcIt4NHURLKnAEu7gow51Yd00Q.jpg"
         },
         {
           "title": "Da 5 Bloods",
           "year": 2020,
           "score": 8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/581859"
+          "tmdb_url": "https://www.themoviedb.org/movie/581859",
+          "poster_url": "https://image.tmdb.org/t/p/w500/yx4cp1ljJMDSFeEex0Zjv45b55E.jpg"
         }
       ],
       "tv": [
@@ -2616,7 +2929,8 @@
           "year": 2020,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/81349"
+          "tmdb_url": "https://www.themoviedb.org/tv/81349",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uv63iNWOh69bSJYJQZjiX6n8B3m.jpg"
         },
         {
           "title": "What We Do in the Shadows",
@@ -2624,7 +2938,8 @@
           "year": 2020,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/83631"
+          "tmdb_url": "https://www.themoviedb.org/tv/83631",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wa3ZQE9kLnqwN3vQ0NNjg1NPsCa.jpg"
         },
         {
           "title": "Better Call Saul",
@@ -2632,7 +2947,8 @@
           "year": 2020,
           "score": 9.5,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/60059"
+          "tmdb_url": "https://www.themoviedb.org/tv/60059",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg"
         },
         {
           "title": "Curb Your Enthusiasm",
@@ -2640,7 +2956,8 @@
           "year": 2020,
           "score": 9.1,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         },
         {
           "title": "I May Destroy You",
@@ -2648,7 +2965,8 @@
           "year": 2020,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/102619"
+          "tmdb_url": "https://www.themoviedb.org/tv/102619",
+          "poster_url": "https://image.tmdb.org/t/p/w185/9awmdcJsukBEY5Er8t4Vi1Ji7YX.jpg"
         }
       ],
       "film_pool": 15,
@@ -2661,35 +2979,40 @@
           "year": 2021,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/600583"
+          "tmdb_url": "https://www.themoviedb.org/movie/600583",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kEy48iCzGnp0ao1cZbNeWR6yIhC.jpg"
         },
         {
           "title": "I Care a Lot",
           "year": 2021,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/601666"
+          "tmdb_url": "https://www.themoviedb.org/movie/601666",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gKnhEsjNefpKnUdAkn7INzIFLSu.jpg"
         },
         {
           "title": "Dune",
           "year": 2021,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/438631"
+          "tmdb_url": "https://www.themoviedb.org/movie/438631",
+          "poster_url": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg"
         },
         {
           "title": "The Green Knight",
           "year": 2021,
           "score": 8.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/559907"
+          "tmdb_url": "https://www.themoviedb.org/movie/559907",
+          "poster_url": "https://image.tmdb.org/t/p/w500/if4hw3Ou5Sav9Em7WWHj66mnywp.jpg"
         },
         {
           "title": "CODA",
           "year": 2021,
           "score": 8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/776503"
+          "tmdb_url": "https://www.themoviedb.org/movie/776503",
+          "poster_url": "https://image.tmdb.org/t/p/w500/BzVjmm8l23rPsijLiNLUzuQtyd.jpg"
         }
       ],
       "tv": [
@@ -2699,7 +3022,8 @@
           "year": 2021,
           "score": 9.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/90972"
+          "tmdb_url": "https://www.themoviedb.org/tv/90972",
+          "poster_url": "https://image.tmdb.org/t/p/w500/xWlhMOzRxUpu4uzkWcDQOaESCE.jpg"
         },
         {
           "title": "I Think You Should Leave with Tim Robinson",
@@ -2707,7 +3031,8 @@
           "year": 2021,
           "score": 9.5,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/88728"
+          "tmdb_url": "https://www.themoviedb.org/tv/88728",
+          "poster_url": "https://image.tmdb.org/t/p/w500/26fMaTPRczCrTUOQ5svA1Db7l4h.jpg"
         },
         {
           "title": "Succession",
@@ -2715,7 +3040,8 @@
           "year": 2021,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/76331"
+          "tmdb_url": "https://www.themoviedb.org/tv/76331",
+          "poster_url": "https://image.tmdb.org/t/p/w500/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
         },
         {
           "title": "What We Do in the Shadows",
@@ -2723,7 +3049,8 @@
           "year": 2021,
           "score": 9.1,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/83631"
+          "tmdb_url": "https://www.themoviedb.org/tv/83631",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wa3ZQE9kLnqwN3vQ0NNjg1NPsCa.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -2731,7 +3058,8 @@
           "year": 2021,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         }
       ],
       "film_pool": 24,
@@ -2744,35 +3072,40 @@
           "year": 2022,
           "score": 9.3,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/965150"
+          "tmdb_url": "https://www.themoviedb.org/movie/965150",
+          "poster_url": "https://image.tmdb.org/t/p/w500/evKz85EKouVbIr51zy5fOtpNRPg.jpg"
         },
         {
           "title": "Nope",
           "year": 2022,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/762504"
+          "tmdb_url": "https://www.themoviedb.org/movie/762504",
+          "poster_url": "https://image.tmdb.org/t/p/w500/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg"
         },
         {
           "title": "TÁR",
           "year": 2022,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/817758"
+          "tmdb_url": "https://www.themoviedb.org/movie/817758",
+          "poster_url": "https://image.tmdb.org/t/p/w500/dRVAlaU0vbG6hMf2K45NSiIyoUe.jpg"
         },
         {
           "title": "The Banshees of Inisherin",
           "year": 2022,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/4yFG6cSPaCaPhyJ1vtGOtMD1lgh.jpg"
         },
         {
           "title": "Sisu",
           "year": 2022,
           "score": 8.5,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/ygO9lowFMXWymATCrhoQXd6gCEh.jpg"
         }
       ],
       "tv": [
@@ -2782,7 +3115,8 @@
           "year": 2022,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/60059"
+          "tmdb_url": "https://www.themoviedb.org/tv/60059",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg"
         },
         {
           "title": "Andor",
@@ -2790,7 +3124,8 @@
           "year": 2022,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/83867"
+          "tmdb_url": "https://www.themoviedb.org/tv/83867",
+          "poster_url": "https://image.tmdb.org/t/p/w500/khZqmwHQicTYoS7Flreb9EddFZC.jpg"
         },
         {
           "title": "Barry",
@@ -2798,7 +3133,8 @@
           "year": 2022,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/73107"
+          "tmdb_url": "https://www.themoviedb.org/tv/73107",
+          "poster_url": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg"
         },
         {
           "title": "What We Do in the Shadows",
@@ -2806,7 +3142,8 @@
           "year": 2022,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/83631"
+          "tmdb_url": "https://www.themoviedb.org/tv/83631",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wa3ZQE9kLnqwN3vQ0NNjg1NPsCa.jpg"
         },
         {
           "title": "Atlanta",
@@ -2814,7 +3151,8 @@
           "year": 2022,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/65495"
+          "tmdb_url": "https://www.themoviedb.org/tv/65495",
+          "poster_url": "https://image.tmdb.org/t/p/w500/8HZyGMnPLVVb00rmrh6A2SbK9NX.jpg"
         }
       ],
       "film_pool": 28,
@@ -2827,35 +3165,40 @@
           "year": 2023,
           "score": 9.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/467244"
+          "tmdb_url": "https://www.themoviedb.org/movie/467244",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg"
         },
         {
           "title": "Killers of the Flower Moon",
           "year": 2023,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/466420"
+          "tmdb_url": "https://www.themoviedb.org/movie/466420",
+          "poster_url": "https://image.tmdb.org/t/p/w500/dB6Krk806zeqd0YNp2ngQ9zXteH.jpg"
         },
         {
           "title": "Talk to Me",
           "year": 2023,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1008042"
+          "tmdb_url": "https://www.themoviedb.org/movie/1008042",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kdPMUMJzyYAc4roD52qavX0nLIC.jpg"
         },
         {
           "title": "The Holdovers",
           "year": 2023,
           "score": 9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/840430"
+          "tmdb_url": "https://www.themoviedb.org/movie/840430",
+          "poster_url": "https://image.tmdb.org/t/p/w500/VHSzNBTwxV8vh7wylo7O9CLdac.jpg"
         },
         {
           "title": "Anatomy of a Fall",
           "year": 2023,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/915935"
+          "tmdb_url": "https://www.themoviedb.org/movie/915935",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kQs6keheMwCxJxrzV83VUwFtHkB.jpg"
         }
       ],
       "tv": [
@@ -2865,7 +3208,8 @@
           "year": 2023,
           "score": 9.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/73107"
+          "tmdb_url": "https://www.themoviedb.org/tv/73107",
+          "poster_url": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg"
         },
         {
           "title": "I Think You Should Leave with Tim Robinson",
@@ -2873,7 +3217,8 @@
           "year": 2023,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/88728"
+          "tmdb_url": "https://www.themoviedb.org/tv/88728",
+          "poster_url": "https://image.tmdb.org/t/p/w500/26fMaTPRczCrTUOQ5svA1Db7l4h.jpg"
         },
         {
           "title": "Succession",
@@ -2881,7 +3226,8 @@
           "year": 2023,
           "score": 9.6,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/76331"
+          "tmdb_url": "https://www.themoviedb.org/tv/76331",
+          "poster_url": "https://image.tmdb.org/t/p/w500/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
         },
         {
           "title": "What We Do in the Shadows",
@@ -2889,7 +3235,8 @@
           "year": 2023,
           "score": 9.3,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/83631"
+          "tmdb_url": "https://www.themoviedb.org/tv/83631",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wa3ZQE9kLnqwN3vQ0NNjg1NPsCa.jpg"
         },
         {
           "title": "Party Down",
@@ -2897,7 +3244,8 @@
           "year": 2023,
           "score": 9.1,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/17287"
+          "tmdb_url": "https://www.themoviedb.org/tv/17287",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hbsoFctJ1dDPp3KUIuUgd2E1U4r.jpg"
         }
       ],
       "film_pool": 31,
@@ -2910,35 +3258,40 @@
           "year": 2024,
           "score": 9.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/858017"
+          "tmdb_url": "https://www.themoviedb.org/movie/858017",
+          "poster_url": "https://image.tmdb.org/t/p/w500/hS4GYkYpN1rfl4GIxyc02sCyfAj.jpg"
         },
         {
           "title": "Dune: Part Two",
           "year": 2024,
           "score": 8.9,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/693134"
+          "tmdb_url": "https://www.themoviedb.org/movie/693134",
+          "poster_url": "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg"
         },
         {
           "title": "Nickel Boys",
           "year": 2024,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1028196"
+          "tmdb_url": "https://www.themoviedb.org/movie/1028196",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lu2vmmtStmTNMmSZl2LgrrQpLZo.jpg"
         },
         {
           "title": "Janet Planet",
           "year": 2024,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": null
+          "tmdb_url": null,
+          "poster_url": "https://image.tmdb.org/t/p/w500/qoKeP2PmDL6pshodCv6czlMZD3u.jpg"
         },
         {
           "title": "Sing Sing",
           "year": 2024,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1155828"
+          "tmdb_url": "https://www.themoviedb.org/movie/1155828",
+          "poster_url": "https://image.tmdb.org/t/p/w500/s0TPyI8QlMiktEiq3JVhea0zFhM.jpg"
         }
       ],
       "tv": [
@@ -2948,7 +3301,8 @@
           "year": 2024,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/83631"
+          "tmdb_url": "https://www.themoviedb.org/tv/83631",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wa3ZQE9kLnqwN3vQ0NNjg1NPsCa.jpg"
         },
         {
           "title": "Curb Your Enthusiasm",
@@ -2956,7 +3310,8 @@
           "year": 2024,
           "score": 9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4546"
+          "tmdb_url": "https://www.themoviedb.org/tv/4546",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
         },
         {
           "title": "Shōgun",
@@ -2964,7 +3319,8 @@
           "year": 2024,
           "score": 8.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/126308"
+          "tmdb_url": "https://www.themoviedb.org/tv/126308",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg"
         },
         {
           "title": "The Penguin",
@@ -2972,7 +3328,8 @@
           "year": 2024,
           "score": 8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/194764"
+          "tmdb_url": "https://www.themoviedb.org/tv/194764",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg"
         },
         {
           "title": "3 Body Problem",
@@ -2980,7 +3337,8 @@
           "year": 2024,
           "score": 7.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/108545"
+          "tmdb_url": "https://www.themoviedb.org/tv/108545",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg"
         }
       ],
       "film_pool": 32,
@@ -2993,35 +3351,40 @@
           "year": 2025,
           "score": 9.5,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1054867"
+          "tmdb_url": "https://www.themoviedb.org/movie/1054867",
+          "poster_url": "https://image.tmdb.org/t/p/w500/m1jFoahEbeQXtx4zArT2FKdbNIj.jpg"
         },
         {
           "title": "Hamnet",
           "year": 2025,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/858024"
+          "tmdb_url": "https://www.themoviedb.org/movie/858024",
+          "poster_url": "https://image.tmdb.org/t/p/w500/61xMzN4h8iLk0hq6oUzr9Ts6GE9.jpg"
         },
         {
           "title": "Marty Supreme",
           "year": 2025,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1317288"
+          "tmdb_url": "https://www.themoviedb.org/movie/1317288",
+          "poster_url": "https://image.tmdb.org/t/p/w500/firAhZA0uQvRL2slp7v3AnOj0ZX.jpg"
         },
         {
           "title": "Train Dreams",
           "year": 2025,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1241983"
+          "tmdb_url": "https://www.themoviedb.org/movie/1241983",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wfzYOVdafdbD1d3SxNqiBtV2Yhx.jpg"
         },
         {
           "title": "If I Had Legs I'd Kick You",
           "year": 2025,
           "score": 8.7,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1160360"
+          "tmdb_url": "https://www.themoviedb.org/movie/1160360",
+          "poster_url": "https://image.tmdb.org/t/p/w500/va0TQ9WprMXRqQAzY56vyqY0Yd5.jpg"
         }
       ],
       "tv": [
@@ -3031,7 +3394,8 @@
           "year": 2025,
           "score": 9.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/204284"
+          "tmdb_url": "https://www.themoviedb.org/tv/204284",
+          "poster_url": "https://image.tmdb.org/t/p/w500/mIevNYxovnH4sR22qkUmAgS5vdv.jpg"
         },
         {
           "title": "The Pitt",
@@ -3039,7 +3403,8 @@
           "year": 2025,
           "score": 9.8,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/250307"
+          "tmdb_url": "https://www.themoviedb.org/tv/250307",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg"
         },
         {
           "title": "Andor",
@@ -3047,7 +3412,8 @@
           "year": 2025,
           "score": 9.4,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/83867"
+          "tmdb_url": "https://www.themoviedb.org/tv/83867",
+          "poster_url": "https://image.tmdb.org/t/p/w500/khZqmwHQicTYoS7Flreb9EddFZC.jpg"
         },
         {
           "title": "Adolescence",
@@ -3055,7 +3421,8 @@
           "year": 2025,
           "score": 9.1,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/249042"
+          "tmdb_url": "https://www.themoviedb.org/tv/249042",
+          "poster_url": "https://image.tmdb.org/t/p/w500/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -3063,7 +3430,8 @@
           "year": 2025,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         }
       ],
       "film_pool": 43,
@@ -3076,35 +3444,40 @@
           "year": 2026,
           "score": 9.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1765072"
+          "tmdb_url": "https://www.themoviedb.org/movie/1765072",
+          "poster_url": "https://image.tmdb.org/t/p/w500/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg"
         },
         {
           "title": "The Odyssey",
           "year": 2026,
           "score": 9.2,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1368337"
+          "tmdb_url": "https://www.themoviedb.org/movie/1368337",
+          "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
         },
         {
           "title": "Teenage Sex and Death at Camp Miasma",
           "year": 2026,
           "score": 9.1,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1240889"
+          "tmdb_url": "https://www.themoviedb.org/movie/1240889",
+          "poster_url": "https://image.tmdb.org/t/p/w500/5Cz1EJOKpZ8hqvBNZYF9C2zTB2T.jpg"
         },
         {
           "title": "Obsession",
           "year": 2026,
           "score": 8.8,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1339713"
+          "tmdb_url": "https://www.themoviedb.org/movie/1339713",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg"
         },
         {
           "title": "Backrooms",
           "year": 2026,
           "score": 8.6,
           "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/1083381"
+          "tmdb_url": "https://www.themoviedb.org/movie/1083381",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg"
         }
       ],
       "tv": [
@@ -3114,7 +3487,8 @@
           "year": 2026,
           "score": 9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/250307"
+          "tmdb_url": "https://www.themoviedb.org/tv/250307",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg"
         },
         {
           "title": "It's Always Sunny in Philadelphia",
@@ -3122,7 +3496,8 @@
           "year": 2026,
           "score": 8.9,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2710"
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
         },
         {
           "title": "Widow's Bay",
@@ -3130,7 +3505,8 @@
           "year": 2026,
           "score": 8.7,
           "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/270476"
+          "tmdb_url": "https://www.themoviedb.org/tv/270476",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vKq8XEJKxQTHd2Bm5zZMFPUrke7.jpg"
         }
       ],
       "film_pool": 21,

@@ -1,0 +1,10 @@
+{
+  "note": "Hand-edited tie-breaks for the score-sorted export in watching-annual.json. Among shows with the same score, the ones listed go first in this order; a pin never lifts a show above a higher score. A year whose top score is tied with no pin shows TBD in the Show tile.",
+  "years": {
+    "2007": [{ "title": "Mad Men", "season": 1 }],
+    "2008": [{ "title": "Mad Men", "season": 2 }],
+    "2010": [{ "title": "Breaking Bad", "season": 3 }],
+    "2016": [{ "title": "Halt and Catch Fire", "season": 3 }],
+    "2019": [{ "title": "I Think You Should Leave with Tim Robinson", "season": 1 }]
+  }
+}

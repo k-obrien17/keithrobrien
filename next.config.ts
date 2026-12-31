@@ -23,6 +23,13 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // Books are off the site for now; send the old address to Collect.
+        // Temporary on purpose, so the page can come back.
+        source: "/collect/reading",
+        destination: "/collect",
+        permanent: false,
+      },
+      {
         // Canonicalize the bare apex to www. Anchored host match so
         // www.keithrobrien.com never matches (no redirect loop).
         source: "/:path*",

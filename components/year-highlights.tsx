@@ -1,96 +1,112 @@
+import type { ReactNode } from "react";
 import type { Film } from "@/lib/collect";
 import type { AlbumOfYear } from "@/lib/album-of-year";
+import { Artwork } from "@/components/album-cover";
 
-// Compact lede for /collect/[year]: Album/Film of the year are real data;
-// Show/Song stay TBD until TV rankings and a music-ranking pass exist.
-function Tile({
+// The picks of the year for /collect/[year], shown as artwork across the top
+// of the page: album cover, film poster, show poster. A pick that does not
+// exist yet is left out, so nothing ever says "TBD".
+function Pick({
   label,
-  children,
+  href,
+  art,
+  title,
+  meta,
+  score,
 }: {
   label: string;
-  children: React.ReactNode;
+  href?: string | null;
+  art: ReactNode;
+  title: string;
+  meta?: ReactNode;
+  score: number;
 }) {
-  return (
-    <div className="border border-[var(--color-border)] p-5">
-      <p className="text-[11px] uppercase tracking-[0.08em] text-[var(--color-faint)] mb-3">
+  const body = (
+    <>
+      <span className="block h-[200px] sm:h-[280px]">{art}</span>
+      <span className="mt-4 block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
         {label}
-      </p>
-      {children}
-    </div>
+      </span>
+      <span className="mt-1 block text-[20px] font-bold leading-[1.1] tracking-[-0.03em] text-[var(--color-fg)] group-hover:text-[var(--color-accent)]">
+        {title}
+      </span>
+      <span className="mt-1 block text-[15px] text-[var(--color-muted)]">
+        {meta}
+        <span className="font-bold text-[var(--color-accent)]">{score.toFixed(1)}</span>
+      </span>
+    </>
   );
-}
-
-function Tbd() {
-  return <p className="text-[13px] text-[var(--color-muted)]">TBD</p>;
+  const cls = "group block max-w-[280px]";
+  return href ? (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={cls}>
+      {body}
+    </a>
+  ) : (
+    <div className={cls}>{body}</div>
+  );
 }
 
 export function YearHighlights({
   album,
   film,
+  show,
 }: {
   album: AlbumOfYear | null;
   film: Film | null;
+  show: Film | null;
 }) {
+  if (!album && !film && !show) return null;
   return (
-    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      <Tile label="Album">
-        {album ? (
-          <a
-            href={album.mb_url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="block hover:text-[var(--color-accent)] transition-colors"
-          >
-            <span className="block text-[14px] font-medium text-[var(--color-fg)]">
-              {album.title}
-            </span>
-            <span className="block mt-1 text-[12.5px] text-[var(--color-muted)]">
-              {album.artist} &middot; {album.score.toFixed(1)}
-            </span>
-          </a>
-        ) : (
-          <Tbd />
-        )}
-      </Tile>
-
-      <Tile label="Film">
-        {film ? (
-          film.tmdb_url ? (
-            <a
-              href={film.tmdb_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block hover:text-[var(--color-accent)] transition-colors"
-            >
-              <span className="block text-[14px] font-medium text-[var(--color-fg)]">
-                {film.title}
-              </span>
-              <span className="block mt-1 text-[12.5px] text-[var(--color-muted)]">
-                {film.score.toFixed(1)}
-              </span>
-            </a>
-          ) : (
-            <div>
-              <span className="block text-[14px] font-medium text-[var(--color-fg)]">
-                {film.title}
-              </span>
-              <span className="block mt-1 text-[12.5px] text-[var(--color-muted)]">
-                {film.score.toFixed(1)}
-              </span>
-            </div>
-          )
-        ) : (
-          <Tbd />
-        )}
-      </Tile>
-
-      <Tile label="Show">
-        <Tbd />
-      </Tile>
-
-      <Tile label="Song">
-        <Tbd />
-      </Tile>
+    <div className="flex flex-wrap items-start gap-x-8 gap-y-10">
+      {album ? (
+        <Pick
+          label="Album"
+          href={album.mb_url}
+          title={album.title}
+          meta={<>{album.artist} &middot; </>}
+          score={album.score}
+          art={
+            <Artwork
+              src={album.cover_url}
+              title={album.title}
+              alt={`${album.artist}, ${album.title} cover art`}
+            />
+          }
+        />
+      ) : null}
+      {film ? (
+        <Pick
+          label="Film"
+          href={film.tmdb_url}
+          title={film.title}
+          score={film.score}
+          art={
+            <Artwork
+              src={film.poster_url}
+              title={film.title}
+              alt={`${film.title} poster`}
+              shape="poster"
+            />
+          }
+        />
+      ) : null}
+      {show ? (
+        <Pick
+          label="Show"
+          href={show.tmdb_url}
+          title={show.title}
+          meta={show.season ? <>Season {show.season} &middot; </> : null}
+          score={show.score}
+          art={
+            <Artwork
+              src={show.poster_url}
+              title={show.title}
+              alt={`${show.title} poster`}
+              shape="poster"
+            />
+          }
+        />
+      ) : null}
     </div>
   );
 }

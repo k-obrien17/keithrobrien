@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { getAllPosts, getPost } from "@/lib/writing";
+import { ReadingSurface } from "@/components/reading-surface";
 
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
@@ -73,23 +74,25 @@ export default async function PostPage({
   };
 
   return (
-    <article className="max-w-[940px] mx-auto px-8 pt-[104px] pb-24">
-      <script type="application/ld+json">{JSON.stringify(articleLd)}</script>
-      <Link
-        href="/writing"
-        className="text-[12.5px] text-[var(--color-muted)] transition-opacity hover:opacity-55"
-      >
-        &larr; writing
-      </Link>
-      <h1 className="mt-7 text-[30px] leading-[1.3] font-medium tracking-[-0.015em] text-[var(--color-fg)] max-w-[760px]">
-        {post.meta.title}
-      </h1>
-      <p className="mt-3 text-[12px] text-[var(--color-muted)]">
-        {post.meta.date} · {post.meta.readingTime}
-      </p>
-      <div className="prose mt-10">
-        <MDXRemote source={post.content} />
-      </div>
-    </article>
+    <ReadingSurface>
+      <article className="max-w-[940px] mx-auto px-8 pt-10 pb-24">
+        <script type="application/ld+json">{JSON.stringify(articleLd)}</script>
+        <Link
+          href="/writing"
+          className="inline-flex min-h-[44px] items-center text-[12px] font-medium uppercase tracking-[0.12em] text-[var(--color-muted)] transition-opacity hover:opacity-55"
+        >
+          &larr; writing
+        </Link>
+        <h1 className="mt-4 text-[44px] leading-[1.05] font-bold tracking-[-0.035em] text-[var(--color-fg)] max-w-[760px]">
+          {post.meta.title}
+        </h1>
+        <p className="mt-4 text-[14px] text-[var(--color-muted)]">
+          {post.meta.date} · {post.meta.readingTime}
+        </p>
+        <div className="prose mt-10">
+          <MDXRemote source={post.content} />
+        </div>
+      </article>
+    </ReadingSurface>
   );
 }

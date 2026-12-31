@@ -34,13 +34,13 @@ export async function generateMetadata({
       url: `/collect/watching/${y}`,
       type: "website",
       siteName: "Keith O'Brien",
-      images: ["/opengraph-image"],
+      images: ["/collect-share.png"],
     },
     twitter: {
       card: "summary_large_image",
       title: `Keith O'Brien — ${title}`,
       description,
-      images: ["/opengraph-image"],
+      images: ["/collect-share.png"],
     },
   };
 }

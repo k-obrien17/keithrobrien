@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     url: "/collect/changelog",
     type: "website",
     siteName: "Keith O'Brien",
-    images: ["/opengraph-image"],
+    images: ["/collect-share.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Keith O'Brien — Changelog",
     description: "Every change to the living lists in /collect.",
-    images: ["/opengraph-image"],
+    images: ["/collect-share.png"],
   },
 };
 

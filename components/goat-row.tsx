@@ -15,11 +15,11 @@ export function GoatRow() {
       >
         Best of
       </h2>
-      <div className="mt-6 grid grid-cols-2 gap-x-8 gap-y-10 max-w-[580px]">
+      <div className="mt-6 grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-8 max-w-[580px]">
         {goats.map(({ key, label, shape, pick }) => {
           const body = (
             <>
-              <span className="block h-[200px] sm:h-[230px]">
+              <span className="block sm:h-[230px]">
                 <Artwork
                   src={pick.image_url}
                   title={pick.title}

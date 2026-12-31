@@ -23,7 +23,7 @@ export function Artwork({
   if (!src || failed) {
     return (
       <div
-        className={`flex h-full ${ratio} items-end border border-[var(--color-border-btn)] p-3 text-[16px] font-bold leading-[1.1] tracking-[-0.02em] text-[var(--color-fg)]`}
+        className={`flex w-full sm:h-full sm:w-auto ${ratio} items-end border border-[var(--color-border-btn)] p-3 text-[16px] font-bold leading-[1.1] tracking-[-0.02em] text-[var(--color-fg)]`}
       >
         {title}
       </div>
@@ -40,7 +40,7 @@ export function Artwork({
         if (el && el.complete && el.naturalWidth === 0) setFailed(true);
       }}
       onError={() => setFailed(true)}
-      className={`block h-full ${ratio} border border-[var(--color-border)] object-cover`}
+      className={`block w-full sm:h-full sm:w-auto ${ratio} border border-[var(--color-border)] object-cover`}
     />
   );
 }

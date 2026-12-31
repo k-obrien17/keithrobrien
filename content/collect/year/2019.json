@@ -15,11 +15,6 @@
         "album": "Black Moses (feat. JPEGMAFIA)"
       },
       {
-        "track": "bury a friend",
-        "artist": "Billie Eilish",
-        "album": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
-      },
-      {
         "track": "Con Altura",
         "artist": "ROSALÍA, J Balvin, El Guincho",
         "album": "Con Altura"
@@ -50,11 +45,6 @@
         "album": "Father of the Bride"
       },
       {
-        "track": "Ill Wind",
-        "artist": "Radiohead",
-        "album": "Ill Wind"
-      },
-      {
         "track": "It Don't Hinder Me",
         "artist": "Angélica Garcia",
         "album": "It Don't Hinder Me"
@@ -68,6 +58,16 @@
         "track": "Kids In The Dark",
         "artist": "Bat For Lashes",
         "album": "Feel For You"
+      },
+      {
+        "track": "Little Bit",
+        "artist": "Erika de Casier",
+        "album": ""
+      },
+      {
+        "track": "Mariners Apartment Complex",
+        "artist": "Lana Del Rey",
+        "album": ""
       },
       {
         "track": "Morning Comes",

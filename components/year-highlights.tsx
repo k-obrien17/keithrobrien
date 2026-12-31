@@ -1,10 +1,11 @@
 import type { ReactNode } from "react";
 import type { Film } from "@/lib/collect";
 import type { AlbumOfYear } from "@/lib/album-of-year";
+import type { SongOfYear } from "@/lib/song-of-year";
 import { Artwork } from "@/components/album-cover";
 
 // The picks of the year for /collect/[year], shown as artwork across the top
-// of the page: album cover, film poster, show poster. A pick that does not
+// of the page: album cover, song (its album cover), film poster, show poster. A pick that does not
 // exist yet is left out, so nothing ever says "TBD".
 function Pick({
   label,
@@ -19,11 +20,11 @@ function Pick({
   art: ReactNode;
   title: string;
   meta?: ReactNode;
-  score: number;
+  score?: number;
 }) {
   const body = (
     <>
-      <span className="block h-[200px] sm:h-[280px]">{art}</span>
+      <span className="block h-[200px] sm:h-[230px]">{art}</span>
       <span className="mt-4 block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
         {label}
       </span>
@@ -32,7 +33,9 @@ function Pick({
       </span>
       <span className="mt-1 block text-[15px] text-[var(--color-muted)]">
         {meta}
-        <span className="font-bold text-[var(--color-accent)]">{score.toFixed(1)}</span>
+        {score === undefined ? null : (
+          <span className="font-bold text-[var(--color-accent)]">{score.toFixed(1)}</span>
+        )}
       </span>
     </>
   );
@@ -48,14 +51,16 @@ function Pick({
 
 export function YearHighlights({
   album,
+  song,
   film,
   show,
 }: {
   album: AlbumOfYear | null;
+  song: SongOfYear | null;
   film: Film | null;
   show: Film | null;
 }) {
-  if (!album && !film && !show) return null;
+  if (!album && !song && !film && !show) return null;
   return (
     <div className="flex flex-wrap items-start gap-x-8 gap-y-10">
       {album ? (
@@ -70,6 +75,21 @@ export function YearHighlights({
               src={album.cover_url}
               title={album.title}
               alt={`${album.artist}, ${album.title} cover art`}
+            />
+          }
+        />
+      ) : null}
+      {song ? (
+        <Pick
+          label="Song"
+          href={song.mb_url}
+          title={song.track}
+          meta={song.artist}
+          art={
+            <Artwork
+              src={song.cover_url}
+              title={song.track}
+              alt={`${song.artist}, ${song.album} cover art`}
             />
           }
         />

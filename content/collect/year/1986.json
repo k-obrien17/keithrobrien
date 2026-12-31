@@ -5,11 +5,6 @@
     "spotify_url": "https://open.spotify.com/playlist/67dTdhR60jT4Sn5ffj8PSY",
     "tracks": [
       {
-        "track": "At the Bottom",
-        "artist": "The Clean",
-        "album": "Odditties (Cassette Compilation)"
-      },
-      {
         "track": "Bizarre Love Triangle - 2024 Digital Master",
         "artist": "New Order",
         "album": "Brotherhood"
@@ -25,6 +20,11 @@
         "album": "Candy Apple Grey"
       },
       {
+        "track": "Ego Trippin'",
+        "artist": "Ultramagnetic MC's",
+        "album": ""
+      },
+      {
         "track": "Fall On Me - 2011 Remaster",
         "artist": "R.E.M.",
         "album": "Lifes Rich Pageant (Deluxe Edition)"
@@ -33,11 +33,6 @@
         "track": "Glory of Love",
         "artist": "Peter Cetera",
         "album": "Solitude / Solitaire"
-      },
-      {
-        "track": "Green Light",
-        "artist": "Sonic Youth",
-        "album": "Evol"
       },
       {
         "track": "Higher Love",
@@ -83,6 +78,11 @@
         "track": "Rise",
         "artist": "Public Image Ltd.",
         "album": "80s Chart Toppers"
+      },
+      {
+        "track": "Shadow of a Doubt",
+        "artist": "Sonic Youth",
+        "album": ""
       },
       {
         "track": "The Boy In the Bubble",

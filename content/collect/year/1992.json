@@ -5,6 +5,11 @@
     "spotify_url": "https://open.spotify.com/playlist/5jJ3HjqXx1TsMOnuXetfgO",
     "tracks": [
       {
+        "track": "1880 Or So",
+        "artist": "Television",
+        "album": ""
+      },
+      {
         "track": "Conduit For Sale!",
         "artist": "Pavement",
         "album": "Slanted & Enchanted: Luxe & Reduxe"
@@ -40,9 +45,14 @@
         "album": "Copper Blue (2012 Remastered)"
       },
       {
-        "track": "Know The Ledge",
-        "artist": "Eric B. & Rakim",
-        "album": "Don't Sweat The Technique"
+        "track": "If I Were with Her Now",
+        "artist": "Spiritualized",
+        "album": ""
+      },
+      {
+        "track": "Labour of Love - 2014 Remaster",
+        "artist": "Frente!",
+        "album": ""
       },
       {
         "track": "Monty Got A Raw Deal",
@@ -68,11 +78,6 @@
         "track": "Passin' Me By",
         "artist": "The Pharcyde",
         "album": "Bizarre Ride II The Pharcyde"
-      },
-      {
-        "track": "Push th' Little Daisies",
-        "artist": "Ween",
-        "album": "Pure Guava"
       },
       {
         "track": "Right Here - Human Nature Radio Mix",
@@ -110,9 +115,9 @@
         "album": "Our Time in Eden"
       },
       {
-        "track": "They Reminisce Over You (T.R.O.Y.)",
-        "artist": "Pete Rock & C.L. Smooth",
-        "album": "Mecca And The Soul Brother"
+        "track": "Untogether",
+        "artist": "Lush",
+        "album": ""
       },
       {
         "track": "When Will They Shoot?",

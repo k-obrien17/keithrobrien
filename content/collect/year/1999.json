@@ -50,11 +50,6 @@
         "album": "Le Tigre"
       },
       {
-        "track": "Labour of Love - 2014 Remaster",
-        "artist": "Frente!",
-        "album": "Marvin The Album - 21st Anniversary Edition (Deluxe Edition)"
-      },
-      {
         "track": "Learn to Fly",
         "artist": "Foo Fighters",
         "album": "There Is Nothing Left To Lose"
@@ -83,6 +78,11 @@
         "track": "Sour Girl",
         "artist": "Stone Temple Pilots",
         "album": "No. 4"
+      },
+      {
+        "track": "Spit on a Stranger",
+        "artist": "Pavement",
+        "album": ""
       },
       {
         "track": "Starálfur",

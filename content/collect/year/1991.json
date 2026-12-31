@@ -10,11 +10,6 @@
         "album": "Ten"
       },
       {
-        "track": "Brenda's Got A Baby",
-        "artist": "2Pac",
-        "album": "2Pacalypse Now"
-      },
-      {
         "track": "Can't Truss It",
         "artist": "Public Enemy",
         "album": "Apocalypse 91… The Enemy Strikes Black"
@@ -23,6 +18,11 @@
         "track": "Case of the P.T.A.",
         "artist": "Leaders of the New School",
         "album": "A Future Without A Past"
+      },
+      {
+        "track": "Drive That Fast",
+        "artist": "Kitchens Of Distinction",
+        "album": ""
       },
       {
         "track": "Even Better Than The Real Thing",
@@ -53,6 +53,11 @@
         "track": "Kiss Them For Me",
         "artist": "Siouxsie and the Banshees",
         "album": "Superstition (Expanded Edition)"
+      },
+      {
+        "track": "Know The Ledge",
+        "artist": "Eric B. & Rakim",
+        "album": "Don't Sweat The Technique"
       },
       {
         "track": "Loaded",
@@ -93,11 +98,6 @@
         "track": "Rhinoceros - Remastered 2011",
         "artist": "The Smashing Pumpkins",
         "album": "Gish (Remastered)"
-      },
-      {
-        "track": "Round and Round - Soul Mix Edit",
-        "artist": "Tevin Campbell",
-        "album": "T.E.V.I.N."
       },
       {
         "track": "Scenario (feat. Busta Rhymes, Dinco D & Charlie Brown) - LP Mix",

@@ -62,7 +62,7 @@ export function YearHighlights({
 }) {
   if (!album && !song && !film && !show) return null;
   return (
-    <div className="grid grid-cols-2 items-start gap-x-5 gap-y-10 sm:flex sm:flex-wrap sm:gap-x-8">
+    <div className="grid grid-cols-2 items-start gap-x-5 gap-y-10 sm:gap-x-8">
       {album ? (
         <Pick
           label="Album"

@@ -1,6 +1,97 @@
 {
   "changes": [
     {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Salt In The Wound",
+      "artists": "Julien Baker, Phoebe Bridgers, Lucy Dacus",
+      "year": 2018
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Don't You Evah",
+      "artists": "Spoon",
+      "year": 2017
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "My Friend Dario",
+      "artists": "Vitalic",
+      "year": 2001
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Labour of Love - 2014 Remaster",
+      "artists": "Frente!",
+      "year": 1999
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Labour of Love - 2014 Remaster",
+      "artists": "Frente!",
+      "year": 1992
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Round and Round - Soul Mix Edit",
+      "artists": "Tevin Campbell",
+      "year": 1991
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "California Uber Alles",
+      "artists": "Dead Kennedys",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Blue Monday",
+      "artists": "New Order",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Jungle Love",
+      "artists": "The Time",
+      "year": 1985
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Jungle Love",
+      "artists": "The Time",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Human Fly",
+      "artists": "The Cramps",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "California Über Alles",
+      "artists": "Dead Kennedys",
+      "year": 1979
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "I Feel Love - 12\" Version",
+      "artists": "Donna Summer",
+      "year": 1979
+    },
+    {
       "date": "2026-12-24",
       "type": "removed",
       "title": "Circles",
@@ -1078,11 +1169,6 @@
           "artists": "Wire"
         },
         {
-          "id": "7B7lf3sIze5VR2WuYttn18",
-          "title": "I Feel Love - 12\" Version",
-          "artists": "Donna Summer"
-        },
-        {
           "id": "7BTSWCnqZfPw9tk4V9dr9E",
           "title": "The Number One Song In Heaven",
           "artists": "Sparks"
@@ -1186,6 +1272,11 @@
           "id": "0bQ87lddGh1yp2bmPq9lM8",
           "title": "Cool - Extra",
           "artists": "Pylon"
+        },
+        {
+          "id": "4h6xEHbLPoqPDHhjY1MbEL",
+          "title": "California Über Alles",
+          "artists": "Dead Kennedys"
         }
       ]
     },
@@ -1803,11 +1894,6 @@
           "artists": "Siouxsie and the Banshees"
         },
         {
-          "id": "7m8tMtlOOn57HN1m8XwzeC",
-          "title": "Human Fly",
-          "artists": "The Cramps"
-        },
-        {
           "id": "51YZAJhOwIC5Gg3jMbAmhZ",
           "title": "For Whom The Bell Tolls (Remastered)",
           "artists": "Metallica"
@@ -1836,6 +1922,11 @@
           "id": "6lNdJVx5QloSub5FcX9Pmm",
           "title": "Primitive Painters",
           "artists": "Felt"
+        },
+        {
+          "id": "0QUpBXTOdB4JJyTGFN6dH1",
+          "title": "Jungle Love",
+          "artists": "The Time"
         }
       ]
     },
@@ -1951,11 +2042,6 @@
           "id": "4SuvmiLDt9YIMQHFzd9fTl",
           "title": "Primitive Painters",
           "artists": "Felt"
-        },
-        {
-          "id": "0QUpBXTOdB4JJyTGFN6dH1",
-          "title": "Jungle Love",
-          "artists": "The Time"
         },
         {
           "id": "2iWTHXaFtRSMhd5OLpYD7f",
@@ -2123,11 +2209,6 @@
           "artists": "The Cure"
         },
         {
-          "id": "5szJ8SMwQVEvvdk65w6M6g",
-          "title": "California Uber Alles",
-          "artists": "Dead Kennedys"
-        },
-        {
           "id": "3Oa8vnNXStoOHLbJwwMEDP",
           "title": "Lips Like Sugar",
           "artists": "Echo & the Bunnymen"
@@ -2166,11 +2247,6 @@
           "id": "2jQfozDpitT8lVEYoOjmeR",
           "title": "Leave Me Alone - 2012 Remaster",
           "artists": "Michael Jackson"
-        },
-        {
-          "id": "6hHc7Pks7wtBIW8Z6A0iFq",
-          "title": "Blue Monday",
-          "artists": "New Order"
         },
         {
           "id": "3ieDOGcOqVxScs2VZBzidt",
@@ -2728,11 +2804,6 @@
           "artists": "Public Enemy"
         },
         {
-          "id": "7mjTuZkE1XkJnco5bVsZCf",
-          "title": "Round and Round - Soul Mix Edit",
-          "artists": "Tevin Campbell"
-        },
-        {
           "id": "0bskKGZvp1HsNn6oD8Q8Jl",
           "title": "Case of the P.T.A.",
           "artists": "Leaders of the New School"
@@ -2876,6 +2947,11 @@
           "id": "2ozI3VNDpzQbpVtZ34Y61G",
           "title": "If I Were with Her Now",
           "artists": "Spiritualized"
+        },
+        {
+          "id": "2Kg3VEKPov0pKM5vuVcqcX",
+          "title": "Labour of Love - 2014 Remaster",
+          "artists": "Frente!"
         }
       ]
     },
@@ -3708,11 +3784,6 @@
           "artists": "Tom Waits"
         },
         {
-          "id": "2Kg3VEKPov0pKM5vuVcqcX",
-          "title": "Labour of Love - 2014 Remaster",
-          "artists": "Frente!"
-        },
-        {
           "id": "4otN5ZboeohAAAXaGnLCIH",
           "title": "Hot Topic",
           "artists": "Le Tigre"
@@ -4031,11 +4102,6 @@
           "id": "7MoKXLQeI0Bh2QodCjDO4K",
           "title": "Can't Get You out of My Head",
           "artists": "Kylie Minogue"
-        },
-        {
-          "id": "1xycbNUxPYyi3qX34wNTD0",
-          "title": "My Friend Dario",
-          "artists": "Vitalic"
         }
       ]
     },
@@ -6098,11 +6164,6 @@
           "artists": "Alvvays"
         },
         {
-          "id": "63VdDgvlj3rhpxuHoPmY8D",
-          "title": "Don't You Evah",
-          "artists": "Spoon"
-        },
-        {
           "id": "2voWPWlDfIthC6GUjaIQyV",
           "title": "Creature Comfort",
           "artists": "Arcade Fire"
@@ -6151,11 +6212,6 @@
           "id": "4BOZIIz3ArCQBFSuF502Xk",
           "title": "Les Jeux to You",
           "artists": "Julia Holter"
-        },
-        {
-          "id": "4163mASWo9Bx3sCCpnyNa4",
-          "title": "Salt In The Wound",
-          "artists": "Julien Baker, Phoebe Bridgers, Lucy Dacus"
         },
         {
           "id": "0SrVNCp7iMfrjZ0SBYBKno",

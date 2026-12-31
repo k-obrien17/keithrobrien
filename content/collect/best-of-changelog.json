@@ -3,6 +3,20 @@
     {
       "date": "2026-12-31",
       "type": "removed",
+      "title": "French Disko",
+      "artists": "Stereolab",
+      "year": 1995
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "She Don't Use Jelly",
+      "artists": "The Flaming Lips",
+      "year": 1993
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
       "title": "Super-Sonic",
       "artists": "The Brian Jonestown Massacre",
       "year": 2008
@@ -3104,11 +3118,6 @@
           "artists": "PJ Harvey"
         },
         {
-          "id": "1dJuteDIOkGfDSN7zPkzNv",
-          "title": "She Don't Use Jelly",
-          "artists": "The Flaming Lips"
-        },
-        {
           "id": "25CTHkVyWqMtvbWPcZrd7M",
           "title": "Bop Gun (One Nation) - Radio Edit",
           "artists": "Ice Cube, George Clinton"
@@ -3397,11 +3406,6 @@
           "id": "02lTDOxHeXTHsdwXoz6lpC",
           "title": "In the Meantime",
           "artists": "Spacehog"
-        },
-        {
-          "id": "5BlmlqySQMeRvRm6YjhwyO",
-          "title": "French Disko",
-          "artists": "Stereolab"
         },
         {
           "id": "3Ibp8EzUHLDgmj8nHC26Sm",

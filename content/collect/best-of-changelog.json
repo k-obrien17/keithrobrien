@@ -1,6 +1,342 @@
 {
   "changes": [
     {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Mariners Apartment Complex",
+      "artists": "Lana Del Rey",
+      "year": 2019
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "M.A.H.",
+      "artists": "U.S. Girls",
+      "year": 2018
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "HUMBLE.",
+      "artists": "Kendrick Lamar",
+      "year": 2017
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "My Love Is Better",
+      "artists": "Annie",
+      "year": 2009
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Iamundernodisguise",
+      "artists": "School Of Seven Bells",
+      "year": 2008
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Mass Romantic",
+      "artists": "The New Pornographers",
+      "year": 2000
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Spit on a Stranger",
+      "artists": "Pavement",
+      "year": 1999
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Shook Ones, Pt. II",
+      "artists": "Mobb Deep",
+      "year": 1995
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Alex Chilton - 2008 Remaster",
+      "artists": "The Replacements",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "New Sensation",
+      "artists": "INXS",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "True Faith",
+      "artists": "New Order",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Criminal Minded",
+      "artists": "Boogie Down Productions",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Ego Trippin'",
+      "artists": "Ultramagnetic MC's",
+      "year": 1986
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Don't You (Forget About Me)",
+      "artists": "Simple Minds",
+      "year": 1985
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Sunlight Bathed the Golden Glow",
+      "artists": "Felt",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Material Girl",
+      "artists": "Madonna",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Easy Lover",
+      "artists": "Philip Bailey, Phil Collins",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Cruel Summer",
+      "artists": "Bananarama",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "French Disko",
+      "artists": "Stereolab",
+      "year": 1995
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "She Don't Use Jelly",
+      "artists": "The Flaming Lips",
+      "year": 1993
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Super-Sonic",
+      "artists": "The Brian Jonestown Massacre",
+      "year": 2008
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Emerge",
+      "artists": "Fischerspooner",
+      "year": 2003
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Emerge",
+      "artists": "Fischerspooner",
+      "year": 2001
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Super-Sonic",
+      "artists": "The Brian Jonestown Massacre",
+      "year": 1997
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "French Disko",
+      "artists": "Stereolab",
+      "year": 1993
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "At the Bottom",
+      "artists": "The Clean",
+      "year": 1986
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Just Can't Get Enough",
+      "artists": "Depeche Mode",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Know The Ledge",
+      "artists": "Eric B. & Rakim",
+      "year": 1992
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Know The Ledge",
+      "artists": "Eric B. & Rakim",
+      "year": 1991
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "No One's Easy to Love",
+      "artists": "Sharon Van Etten",
+      "year": 2019
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Lust For Life",
+      "artists": "Girls",
+      "year": 2009
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Ghosts",
+      "artists": "Ladytron",
+      "year": 2008
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Tainted Love",
+      "artists": "Soft Cell",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "99 Luftballons",
+      "artists": "Nena",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Primitive Painters",
+      "artists": "Felt",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Salt In The Wound",
+      "artists": "Julien Baker, Phoebe Bridgers, Lucy Dacus",
+      "year": 2018
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Don't You Evah",
+      "artists": "Spoon",
+      "year": 2017
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "My Friend Dario",
+      "artists": "Vitalic",
+      "year": 2001
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Labour of Love - 2014 Remaster",
+      "artists": "Frente!",
+      "year": 1999
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Labour of Love - 2014 Remaster",
+      "artists": "Frente!",
+      "year": 1992
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Round and Round - Soul Mix Edit",
+      "artists": "Tevin Campbell",
+      "year": 1991
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "California Uber Alles",
+      "artists": "Dead Kennedys",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Blue Monday",
+      "artists": "New Order",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Jungle Love",
+      "artists": "The Time",
+      "year": 1985
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Jungle Love",
+      "artists": "The Time",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Human Fly",
+      "artists": "The Cramps",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "California Über Alles",
+      "artists": "Dead Kennedys",
+      "year": 1979
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "I Feel Love - 12\" Version",
+      "artists": "Donna Summer",
+      "year": 1979
+    },
+    {
       "date": "2026-12-24",
       "type": "removed",
       "title": "Circles",
@@ -1036,11 +1372,6 @@
           "artists": "Wire"
         },
         {
-          "id": "7B7lf3sIze5VR2WuYttn18",
-          "title": "I Feel Love - 12\" Version",
-          "artists": "Donna Summer"
-        },
-        {
           "id": "7BTSWCnqZfPw9tk4V9dr9E",
           "title": "The Number One Song In Heaven",
           "artists": "Sparks"
@@ -1144,6 +1475,11 @@
           "id": "0bQ87lddGh1yp2bmPq9lM8",
           "title": "Cool - Extra",
           "artists": "Pylon"
+        },
+        {
+          "id": "4h6xEHbLPoqPDHhjY1MbEL",
+          "title": "California Über Alles",
+          "artists": "Dead Kennedys"
         }
       ]
     },
@@ -1761,29 +2097,9 @@
           "artists": "Siouxsie and the Banshees"
         },
         {
-          "id": "7m8tMtlOOn57HN1m8XwzeC",
-          "title": "Human Fly",
-          "artists": "The Cramps"
-        },
-        {
           "id": "51YZAJhOwIC5Gg3jMbAmhZ",
           "title": "For Whom The Bell Tolls (Remastered)",
           "artists": "Metallica"
-        },
-        {
-          "id": "58E1XVmZTODC67YNjneuXM",
-          "title": "Tainted Love",
-          "artists": "Soft Cell"
-        },
-        {
-          "id": "0qi4b1l0eT3jpzeNHeFXDT",
-          "title": "Just Can't Get Enough",
-          "artists": "Depeche Mode"
-        },
-        {
-          "id": "2IJftBfq7pJ43tfnOR0RB3",
-          "title": "99 Luftballons",
-          "artists": "Nena"
         },
         {
           "id": "2J6QnTjHIWwXErNWyF0RUC",
@@ -1791,9 +2107,29 @@
           "artists": "Run\u2013D.M.C."
         },
         {
-          "id": "6lNdJVx5QloSub5FcX9Pmm",
-          "title": "Primitive Painters",
+          "id": "0QUpBXTOdB4JJyTGFN6dH1",
+          "title": "Jungle Love",
+          "artists": "The Time"
+        },
+        {
+          "id": "2UoPtpigX6buwUYuiZhoZa",
+          "title": "Sunlight Bathed the Golden Glow",
           "artists": "Felt"
+        },
+        {
+          "id": "7bkyXSi4GtVfD7itZRUR3e",
+          "title": "Material Girl",
+          "artists": "Madonna"
+        },
+        {
+          "id": "5LYJ631w9ps5h9tdvac7yP",
+          "title": "Easy Lover",
+          "artists": "Philip Bailey, Phil Collins"
+        },
+        {
+          "id": "2EGaDf0cPX789H3LNeB03D",
+          "title": "Cruel Summer",
+          "artists": "Bananarama"
         }
       ]
     },
@@ -1911,11 +2247,6 @@
           "artists": "Felt"
         },
         {
-          "id": "0QUpBXTOdB4JJyTGFN6dH1",
-          "title": "Jungle Love",
-          "artists": "The Time"
-        },
-        {
           "id": "2iWTHXaFtRSMhd5OLpYD7f",
           "title": "Life's What You Make It - 1997 Remaster",
           "artists": "Talk Talk"
@@ -1924,6 +2255,11 @@
           "id": "1gsQmDnyXfq6jPIXYCPKHB",
           "title": "Love Vigilantes - 2015 Remaster",
           "artists": "New Order"
+        },
+        {
+          "id": "3fH4KjXFYMmljxrcGrbPj9",
+          "title": "Don't You (Forget About Me)",
+          "artists": "Simple Minds"
         }
       ]
     },
@@ -2006,11 +2342,6 @@
           "artists": "Janet Jackson"
         },
         {
-          "id": "5YJENOffrPCGmJmdt9WzaS",
-          "title": "At the Bottom",
-          "artists": "The Clean"
-        },
-        {
           "id": "0TaT50ZZxT4ytZxuqkE3A9",
           "title": "Why Can't This Be Love",
           "artists": "Van Halen"
@@ -2054,6 +2385,11 @@
           "id": "4ZExvJvQXPEeYzGU0N3THi",
           "title": "Higher Love",
           "artists": "Steve Winwood"
+        },
+        {
+          "id": "0WVqFNhP455QxcS1VhIWmo",
+          "title": "Ego Trippin'",
+          "artists": "Ultramagnetic MC's"
         }
       ]
     },
@@ -2079,11 +2415,6 @@
           "id": "5p4pTSor9Y8Pm18sUTl3mi",
           "title": "Just like Heaven",
           "artists": "The Cure"
-        },
-        {
-          "id": "5szJ8SMwQVEvvdk65w6M6g",
-          "title": "California Uber Alles",
-          "artists": "Dead Kennedys"
         },
         {
           "id": "3Oa8vnNXStoOHLbJwwMEDP",
@@ -2124,11 +2455,6 @@
           "id": "2jQfozDpitT8lVEYoOjmeR",
           "title": "Leave Me Alone - 2012 Remaster",
           "artists": "Michael Jackson"
-        },
-        {
-          "id": "6hHc7Pks7wtBIW8Z6A0iFq",
-          "title": "Blue Monday",
-          "artists": "New Order"
         },
         {
           "id": "3ieDOGcOqVxScs2VZBzidt",
@@ -2181,9 +2507,19 @@
           "artists": "U2"
         },
         {
-          "id": "2eXKIiuLZdn1H0yNAW7Fvm",
-          "title": "Criminal Minded",
-          "artists": "Boogie Down Productions"
+          "id": "2g9EvzLR2sYscJQubwKGqu",
+          "title": "Alex Chilton - 2008 Remaster",
+          "artists": "The Replacements"
+        },
+        {
+          "id": "2bxY1baYlyXNzmjOkFvqId",
+          "title": "New Sensation",
+          "artists": "INXS"
+        },
+        {
+          "id": "4fpxnJGDWFxjGvLJOqPPt8",
+          "title": "True Faith",
+          "artists": "New Order"
         }
       ]
     },
@@ -2686,11 +3022,6 @@
           "artists": "Public Enemy"
         },
         {
-          "id": "7mjTuZkE1XkJnco5bVsZCf",
-          "title": "Round and Round - Soul Mix Edit",
-          "artists": "Tevin Campbell"
-        },
-        {
           "id": "0bskKGZvp1HsNn6oD8Q8Jl",
           "title": "Case of the P.T.A.",
           "artists": "Leaders of the New School"
@@ -2704,6 +3035,11 @@
           "id": "1zLP0BzKDOeQ26AtQ6UBjm",
           "title": "Drive That Fast",
           "artists": "Kitchens Of Distinction"
+        },
+        {
+          "id": "4nBZIQ14fOYMxJvgbvHQpJ",
+          "title": "Know The Ledge",
+          "artists": "Eric B. & Rakim"
         }
       ]
     },
@@ -2754,11 +3090,6 @@
           "id": "6q03mlzKsM1m3TLpi6T6Cw",
           "title": "Sugar Kane",
           "artists": "Sonic Youth"
-        },
-        {
-          "id": "4nBZIQ14fOYMxJvgbvHQpJ",
-          "title": "Know The Ledge",
-          "artists": "Eric B. & Rakim"
         },
         {
           "id": "7qzFXUvBk7lELXuxVREypV",
@@ -2834,6 +3165,11 @@
           "id": "2ozI3VNDpzQbpVtZ34Y61G",
           "title": "If I Were with Her Now",
           "artists": "Spiritualized"
+        },
+        {
+          "id": "2Kg3VEKPov0pKM5vuVcqcX",
+          "title": "Labour of Love - 2014 Remaster",
+          "artists": "Frente!"
         }
       ]
     },
@@ -2906,11 +3242,6 @@
           "artists": "PJ Harvey"
         },
         {
-          "id": "1dJuteDIOkGfDSN7zPkzNv",
-          "title": "She Don't Use Jelly",
-          "artists": "The Flaming Lips"
-        },
-        {
           "id": "25CTHkVyWqMtvbWPcZrd7M",
           "title": "Bop Gun (One Nation) - Radio Edit",
           "artists": "Ice Cube, George Clinton"
@@ -2964,6 +3295,11 @@
           "id": "5xcunlfaZvD9BDQsLONI7A",
           "title": "HALCYON + ON + ON",
           "artists": "Orbital"
+        },
+        {
+          "id": "4Zb88sF1Qj778KV5lstVxT",
+          "title": "French Disko",
+          "artists": "Stereolab"
         }
       ]
     },
@@ -3196,11 +3532,6 @@
           "artists": "Spacehog"
         },
         {
-          "id": "5BlmlqySQMeRvRm6YjhwyO",
-          "title": "French Disko",
-          "artists": "Stereolab"
-        },
-        {
           "id": "3Ibp8EzUHLDgmj8nHC26Sm",
           "title": "Suffocated Love",
           "artists": "Tricky, Martina Topley-Bird"
@@ -3224,6 +3555,11 @@
           "id": "6SI4JD7iyQ0rrudhCNtMv0",
           "title": "Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna)",
           "artists": "Raekwon, Ghostface Killah, Method Man, Cappadonna"
+        },
+        {
+          "id": "33ZXjLCpiINn8eQIDYEPTD",
+          "title": "Shook Ones, Pt. II",
+          "artists": "Mobb Deep"
         }
       ]
     },
@@ -3479,6 +3815,11 @@
           "id": "1TfNHfBWSRibIvGBuuIA6S",
           "title": "Diesel Power",
           "artists": "The Prodigy"
+        },
+        {
+          "id": "3lWjiU5DO8c4BTe1EVPbpL",
+          "title": "Super-Sonic",
+          "artists": "The Brian Jonestown Massacre"
         }
       ]
     },
@@ -3666,11 +4007,6 @@
           "artists": "Tom Waits"
         },
         {
-          "id": "2Kg3VEKPov0pKM5vuVcqcX",
-          "title": "Labour of Love - 2014 Remaster",
-          "artists": "Frente!"
-        },
-        {
           "id": "4otN5ZboeohAAAXaGnLCIH",
           "title": "Hot Topic",
           "artists": "Le Tigre"
@@ -3739,6 +4075,11 @@
           "id": "0uNAoB7FnG3Riz4BmZfB6D",
           "title": "Soon",
           "artists": "Low"
+        },
+        {
+          "id": "6qmFqZpBMbPEDw4vniOdMv",
+          "title": "Spit on a Stranger",
+          "artists": "Pavement"
         }
       ]
     },
@@ -3864,6 +4205,11 @@
           "id": "7s3548yd3bletCda8v5zQs",
           "title": "Sweepstakes Prize",
           "artists": "Mirah"
+        },
+        {
+          "id": "2ws9VFJlPaxfeAX8YtQSiY",
+          "title": "Mass Romantic",
+          "artists": "The New Pornographers"
         }
       ]
     },
@@ -3991,9 +4337,9 @@
           "artists": "Kylie Minogue"
         },
         {
-          "id": "1xycbNUxPYyi3qX34wNTD0",
-          "title": "My Friend Dario",
-          "artists": "Vitalic"
+          "id": "3bI1g9RRpYnrBzLvnaq2pl",
+          "title": "Emerge",
+          "artists": "Fischerspooner"
         }
       ]
     },
@@ -4199,11 +4545,6 @@
           "id": "6EuGf9ZfK9CcSoq2M0SYto",
           "title": "What Your Soul Sings",
           "artists": "Massive Attack, Sin\u00e9ad O'Connor"
-        },
-        {
-          "id": "3vyKSb9sAdXl0kQ1KnS9fY",
-          "title": "Emerge",
-          "artists": "Fischerspooner"
         },
         {
           "id": "0yxgGfzCSolvyRgtLlQjrH",
@@ -4856,11 +5197,6 @@
           "artists": "Los Campesinos!"
         },
         {
-          "id": "4wIZspOLYmjCbA3nA6bI8u",
-          "title": "Ghosts",
-          "artists": "Ladytron"
-        },
-        {
           "id": "4UhvA8bL35Pza2idEIXC78",
           "title": "For Our Elegant Caste",
           "artists": "of Montreal"
@@ -4869,11 +5205,6 @@
           "id": "5IapIlqooJJ0CmJmrEY8Ir",
           "title": "Sweet Tides",
           "artists": "Thievery Corporation"
-        },
-        {
-          "id": "3lWjiU5DO8c4BTe1EVPbpL",
-          "title": "Super-Sonic",
-          "artists": "The Brian Jonestown Massacre"
         },
         {
           "id": "1xzsEmaU4IXjvxxwQlA8Lz",
@@ -4904,6 +5235,11 @@
           "id": "3xm0eAgjnLfo9Gbd98zksE",
           "title": "Until The Day Is Done",
           "artists": "R.E.M."
+        },
+        {
+          "id": "2CCYTu7LxuVSmWVGdYfBnL",
+          "title": "Iamundernodisguise",
+          "artists": "School Of Seven Bells"
         }
       ]
     },
@@ -5001,11 +5337,6 @@
           "artists": "Atlas Sound, Noah Lennox"
         },
         {
-          "id": "5Xwnop0rKigPgdYv6X3vIP",
-          "title": "Lust For Life",
-          "artists": "Girls"
-        },
-        {
           "id": "5FRmsiVS8ybJHQCV0fjuI1",
           "title": "This Tornado Loves You",
           "artists": "Neko Case"
@@ -5034,6 +5365,11 @@
           "id": "4V0x90QcMh4ZxwHzEWOdtK",
           "title": "Feel It All Around",
           "artists": "Washed Out"
+        },
+        {
+          "id": "4bgOP8QYQDv6gs6ZFqVicI",
+          "title": "My Love Is Better",
+          "artists": "Annie"
         }
       ]
     },
@@ -6056,11 +6392,6 @@
           "artists": "Alvvays"
         },
         {
-          "id": "63VdDgvlj3rhpxuHoPmY8D",
-          "title": "Don't You Evah",
-          "artists": "Spoon"
-        },
-        {
           "id": "2voWPWlDfIthC6GUjaIQyV",
           "title": "Creature Comfort",
           "artists": "Arcade Fire"
@@ -6074,6 +6405,11 @@
           "id": "71MT6AXgjh1b7jcZSC9rSY",
           "title": "Baby I'm Bleeding",
           "artists": "JPEGMAFIA"
+        },
+        {
+          "id": "7KXjTSCq5nL1LoYtL7XAwS",
+          "title": "HUMBLE.",
+          "artists": "Kendrick Lamar"
         }
       ]
     },
@@ -6109,11 +6445,6 @@
           "id": "4BOZIIz3ArCQBFSuF502Xk",
           "title": "Les Jeux to You",
           "artists": "Julia Holter"
-        },
-        {
-          "id": "4163mASWo9Bx3sCCpnyNa4",
-          "title": "Salt In The Wound",
-          "artists": "Julien Baker, Phoebe Bridgers, Lucy Dacus"
         },
         {
           "id": "0SrVNCp7iMfrjZ0SBYBKno",
@@ -6204,6 +6535,11 @@
           "id": "0F24vte4FYxJaB2jDU1OXy",
           "title": "PINK",
           "artists": "Mothers"
+        },
+        {
+          "id": "1TottpXvpyG2bvp7OmlIZz",
+          "title": "M.A.H.",
+          "artists": "U.S. Girls"
         }
       ]
     },
@@ -6326,14 +6662,14 @@
           "artists": "Vince Staples"
         },
         {
-          "id": "3p0YazIk9m0WS11ZtpPa7I",
-          "title": "No One's Easy to Love",
-          "artists": "Sharon Van Etten"
-        },
-        {
           "id": "0spXmYRCgO10zVvQwkj4hZ",
           "title": "Little Bit",
           "artists": "Erika de Casier"
+        },
+        {
+          "id": "6OG05bPAwUuV3OMvy2Vy1P",
+          "title": "Mariners Apartment Complex",
+          "artists": "Lana Del Rey"
         }
       ]
     },

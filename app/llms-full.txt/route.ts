@@ -4,6 +4,7 @@ import { getAllPosts, getPost } from "@/lib/writing";
 import watching from "@/content/collect/watching.json";
 import albums from "@/content/collect/albums.json";
 import albumOfYear from "@/content/collect/album-of-year.json";
+import { getMusicYears } from "@/lib/collect";
 
 export const dynamic = "force-static";
 
@@ -125,7 +126,7 @@ ${topAlbums}
 
 ${aoty}
 
-Best-of-year playlists (25 songs per year) run from 1979 to 2025 at /collect/music. Per-year film and TV rankings at /collect/watching.`;
+Best-of-year playlists (25 songs per year) run from ${Math.min(...getMusicYears())} to ${Math.max(...getMusicYears())} at /collect/music. Per-year film and TV rankings at /collect/watching.`;
 
   const body =
     [PREAMBLE, homeBlock, aboutBlock, projectsBlock, writingBlock, collectBlock].join(

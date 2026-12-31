@@ -7,6 +7,7 @@ import { ProjectCard } from "@/components/project-card";
 import { YearBrowser } from "@/components/year-browser";
 import { projects } from "@/lib/projects";
 import { getInProgressPlaylist, getYearData, getYears } from "@/lib/collect";
+import { getTopAlbums } from "@/lib/album-of-year";
 import { getFeaturedByline } from "@/lib/bylines";
 import { getAlbumShelf } from "@/lib/albums";
 import {
@@ -43,6 +44,7 @@ export default function Home() {
         songs: data.music?.tracks.length ?? 0,
         films: data.film.length,
         shows: data.tv.length,
+        albums: getTopAlbums(year).length,
       }];
     }),
   );

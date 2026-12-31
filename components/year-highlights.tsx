@@ -6,7 +6,8 @@ import { Artwork } from "@/components/album-cover";
 
 // The picks of the year for /collect/[year], shown as artwork across the top
 // of the page: album cover, song (its album cover), film poster, show poster. A pick that does not
-// exist yet is left out, so nothing ever says "TBD".
+// exist yet is left out, except in a year still in progress (`open`), which
+// holds the spot with a frame that says "TBD".
 function Pick({
   label,
   href,
@@ -49,18 +50,40 @@ function Pick({
   );
 }
 
+/** The spot for a pick that has not been made yet, in a year still open. */
+function EmptyPick({ label, shape = "square" }: { label: string; shape?: "square" | "poster" }) {
+  return (
+    <div className="max-w-[280px]">
+      <div className="sm:h-[230px]">
+        <div
+          className={`flex w-full items-center justify-center border border-dashed border-[var(--color-border-btn)] text-[20px] font-bold tracking-[-0.03em] text-[var(--color-muted)] sm:h-full sm:w-auto ${
+            shape === "poster" ? "aspect-[2/3]" : "aspect-square"
+          }`}
+        >
+          TBD
+        </div>
+      </div>
+      <p className="mt-4 text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+        {label}
+      </p>
+    </div>
+  );
+}
+
 export function YearHighlights({
   album,
   song,
   film,
   show,
+  open = false,
 }: {
   album: AlbumOfYear | null;
   song: SongOfYear | null;
   film: Film | null;
   show: Film | null;
+  open?: boolean;
 }) {
-  if (!album && !song && !film && !show) return null;
+  if (!open && !album && !song && !film && !show) return null;
   return (
     <div className="grid grid-cols-2 items-start gap-x-5 gap-y-10 sm:gap-x-8">
       {album ? (
@@ -78,6 +101,8 @@ export function YearHighlights({
             />
           }
         />
+      ) : open ? (
+        <EmptyPick label="Album" />
       ) : null}
       {song ? (
         <Pick
@@ -93,6 +118,8 @@ export function YearHighlights({
             />
           }
         />
+      ) : open ? (
+        <EmptyPick label="Song" />
       ) : null}
       {film ? (
         <Pick
@@ -109,6 +136,8 @@ export function YearHighlights({
             />
           }
         />
+      ) : open ? (
+        <EmptyPick label="Film" shape="poster" />
       ) : null}
       {show ? (
         <Pick
@@ -126,6 +155,8 @@ export function YearHighlights({
             />
           }
         />
+      ) : open ? (
+        <EmptyPick label="Show" shape="poster" />
       ) : null}
     </div>
   );

@@ -1,0 +1,5 @@
+{
+  "year": 2027,
+  "note": "Open year. While \"open\" is true, the year page shows empty frames and section notes for anything not filled in yet. Add music.spotify_url, music.tracks and music.ranked (false for an alphabetical list) when the playlist is done; albums, film and TV arrive from their exports. Remove \"open\" when the year is complete.",
+  "open": true
+}

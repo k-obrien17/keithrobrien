@@ -13,9 +13,9 @@ export function GoatRow() {
         id="goat-heading"
         className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-accent)]"
       >
-        Greatest of all time
+        Best of
       </h2>
-      <div className="mt-6 flex flex-wrap items-start gap-x-8 gap-y-10">
+      <div className="mt-6 grid grid-cols-2 gap-x-8 gap-y-10 max-w-[580px]">
         {goats.map(({ key, label, shape, pick }) => {
           const body = (
             <>
@@ -38,7 +38,7 @@ export function GoatRow() {
               </span>
             </>
           );
-          const cls = "group block max-w-[280px]";
+          const cls = "group block";
           return pick.url ? (
             <a key={key} href={pick.url} target="_blank" rel="noopener noreferrer" className={cls}>
               {body}

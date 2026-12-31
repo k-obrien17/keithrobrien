@@ -10,6 +10,11 @@
         "album": "Within and Without"
       },
       {
+        "track": "Angel Is Broken",
+        "artist": "Atlas Sound",
+        "album": ""
+      },
+      {
         "track": "Born This Way",
         "artist": "Lady Gaga",
         "album": "Born This Way"
@@ -25,11 +30,6 @@
         "album": "The King Of Limbs"
       },
       {
-        "track": "Countdown",
-        "artist": "Beyoncé",
-        "album": "4"
-      },
-      {
         "track": "Cruel",
         "artist": "St. Vincent",
         "album": "Strange Mercy"
@@ -38,6 +38,11 @@
         "track": "Do It Again",
         "artist": "Holy Ghost!",
         "album": "Holy Ghost!"
+      },
+      {
+        "track": "Go Outside",
+        "artist": "Cults",
+        "album": "Cults"
       },
       {
         "track": "He Gets Me High",
@@ -113,11 +118,6 @@
         "track": "Vomit",
         "artist": "Girls",
         "album": "Father, Son, Holy Ghost"
-      },
-      {
-        "track": "Whirring",
-        "artist": "The Joy Formidable",
-        "album": "The Big Roar"
       },
       {
         "track": "Winter Beats",

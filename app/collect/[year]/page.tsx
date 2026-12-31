@@ -4,9 +4,10 @@ import { notFound } from "next/navigation";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { YearHighlights } from "@/components/year-highlights";
-import { FilmList } from "@/components/collect-lists";
+import { AlbumList, FilmList } from "@/components/collect-lists";
 import { getYears, getYearData, getTopFilm, getTopShow } from "@/lib/collect";
-import { getAlbumOfYear } from "@/lib/album-of-year";
+import { getAlbumOfYear, getTopAlbums } from "@/lib/album-of-year";
+import { getSongOfYear } from "@/lib/song-of-year";
 
 export function generateStaticParams() {
   return getYears().map((y) => ({ year: String(y) }));
@@ -62,13 +63,15 @@ export default async function YearPage({
   const next = years[idx - 1]; // newer
 
   const album = getAlbumOfYear(y);
+  const albums = getTopAlbums(y);
+  const song = getSongOfYear(y);
   const film = getTopFilm(y);
   const show = getTopShow(y);
   const tracks = data.music?.tracks ?? [];
   // Credit only the image sources this page actually shows.
   const credits = [
     film?.poster_url || show?.poster_url ? "Film and TV images from TMDB." : null,
-    album?.cover_url ? "Album covers from the Cover Art Archive." : null,
+    album?.cover_url || song?.cover_url ? "Album covers from the Cover Art Archive." : null,
   ].filter((c): c is string => Boolean(c));
   const stepClass =
     "inline-flex min-h-[44px] min-w-[44px] items-center justify-center border border-[var(--color-border-btn)] px-4 text-[13px] font-medium tracking-[0.1em] text-[var(--color-fg)] transition-colors hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]";
@@ -104,12 +107,18 @@ export default async function YearPage({
             ) : null}
           </div>
         </div>
-        {album || film || show ? (
+        {album || song || film || show ? (
           <div className="mt-10 border-t border-[var(--color-border)] pt-8">
-            <YearHighlights album={album} film={film} show={show} />
+            <YearHighlights album={album} song={song} film={film} show={show} />
           </div>
         ) : null}
       </Container>
+
+      {albums.length ? (
+        <Section label="Albums">
+          <AlbumList albums={albums} />
+        </Section>
+      ) : null}
 
       {data.film.length ? (
         <Section label="Film">

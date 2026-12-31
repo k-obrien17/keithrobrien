@@ -25,6 +25,11 @@
         "album": "The Bela Session"
       },
       {
+        "track": "California Über Alles",
+        "artist": "Dead Kennedys",
+        "album": ""
+      },
+      {
         "track": "Careering",
         "artist": "Public Image Ltd.",
         "album": "Second Edition"
@@ -58,11 +63,6 @@
         "track": "Gimme! Gimme! Gimme! (A Man After Midnight)",
         "artist": "ABBA",
         "album": "Voulez-Vous"
-      },
-      {
-        "track": "I Feel Love - 12\" Version",
-        "artist": "Donna Summer",
-        "album": "Bad Girls (Deluxe Edition)"
       },
       {
         "track": "I Found That Essence Rare",

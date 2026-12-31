@@ -129,79 +129,9 @@
     {
       "date": "2026-12-31",
       "type": "removed",
-      "title": "French Disko",
-      "artists": "Stereolab",
-      "year": 1995
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
       "title": "She Don't Use Jelly",
       "artists": "The Flaming Lips",
       "year": 1993
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Super-Sonic",
-      "artists": "The Brian Jonestown Massacre",
-      "year": 2008
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Emerge",
-      "artists": "Fischerspooner",
-      "year": 2003
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Emerge",
-      "artists": "Fischerspooner",
-      "year": 2001
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Super-Sonic",
-      "artists": "The Brian Jonestown Massacre",
-      "year": 1997
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "French Disko",
-      "artists": "Stereolab",
-      "year": 1993
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "At the Bottom",
-      "artists": "The Clean",
-      "year": 1986
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Just Can't Get Enough",
-      "artists": "Depeche Mode",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Know The Ledge",
-      "artists": "Eric B. & Rakim",
-      "year": 1992
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Know The Ledge",
-      "artists": "Eric B. & Rakim",
-      "year": 1991
     },
     {
       "date": "2026-12-31",
@@ -227,121 +157,9 @@
     {
       "date": "2026-12-31",
       "type": "removed",
-      "title": "Tainted Love",
-      "artists": "Soft Cell",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "99 Luftballons",
-      "artists": "Nena",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Primitive Painters",
-      "artists": "Felt",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
       "title": "Salt In The Wound",
       "artists": "Julien Baker, Phoebe Bridgers, Lucy Dacus",
       "year": 2018
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Don't You Evah",
-      "artists": "Spoon",
-      "year": 2017
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "My Friend Dario",
-      "artists": "Vitalic",
-      "year": 2001
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Labour of Love - 2014 Remaster",
-      "artists": "Frente!",
-      "year": 1999
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Labour of Love - 2014 Remaster",
-      "artists": "Frente!",
-      "year": 1992
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Round and Round - Soul Mix Edit",
-      "artists": "Tevin Campbell",
-      "year": 1991
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "California Uber Alles",
-      "artists": "Dead Kennedys",
-      "year": 1987
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Blue Monday",
-      "artists": "New Order",
-      "year": 1987
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Jungle Love",
-      "artists": "The Time",
-      "year": 1985
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Jungle Love",
-      "artists": "The Time",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Human Fly",
-      "artists": "The Cramps",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "California Über Alles",
-      "artists": "Dead Kennedys",
-      "year": 1979
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "I Feel Love - 12\" Version",
-      "artists": "Donna Summer",
-      "year": 1979
-    },
-    {
-      "date": "2026-12-24",
-      "type": "removed",
-      "title": "Circles",
-      "artists": "Dag Nasty",
-      "year": 1984
     },
     {
       "date": "2026-12-24",
@@ -362,13 +180,6 @@
       "type": "removed",
       "title": "Smalltown Boy",
       "artists": "Bronski Beat",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-24",
-      "type": "removed",
-      "title": "She Drives Me Crazy",
-      "artists": "Fine Young Cannibals",
       "year": 1984
     },
     {
@@ -678,20 +489,6 @@
       "title": "They Reminisce Over You (T.R.O.Y.)",
       "artists": "Pete Rock & C.L. Smooth",
       "year": 1992
-    },
-    {
-      "date": "2026-12-01",
-      "type": "added",
-      "title": "Primitive Painters",
-      "artists": "Felt",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-01",
-      "type": "removed",
-      "title": "Tarzan Boy",
-      "artists": "Baltimora",
-      "year": 1984
     },
     {
       "date": "2026-12-01",
@@ -1042,41 +839,6 @@
       "title": "Is Loser An Emotion You Feel Too?",
       "artists": "The Femcels",
       "year": 2026
-    },
-    {
-      "date": "2026-10-12",
-      "type": "added",
-      "title": "She Drives Me Crazy",
-      "artists": "Fine Young Cannibals",
-      "year": 1984
-    },
-    {
-      "date": "2026-10-12",
-      "type": "added",
-      "title": "Tainted Love",
-      "artists": "Soft Cell",
-      "year": 1984
-    },
-    {
-      "date": "2026-10-12",
-      "type": "added",
-      "title": "Just Can't Get Enough",
-      "artists": "Depeche Mode",
-      "year": 1984
-    },
-    {
-      "date": "2026-10-12",
-      "type": "added",
-      "title": "99 Luftballons",
-      "artists": "Nena",
-      "year": 1984
-    },
-    {
-      "date": "2026-10-12",
-      "type": "added",
-      "title": "Tarzan Boy",
-      "artists": "Baltimora",
-      "year": 1984
     },
     {
       "date": "2026-10-07",
@@ -5619,11 +5381,6 @@
           "artists": "St. Vincent"
         },
         {
-          "id": "2XbqxKjCnE9YWfPRqwgtPq",
-          "title": "Whirring",
-          "artists": "The Joy Formidable"
-        },
-        {
           "id": "64EePXuDYpMZMvaTT7k8vi",
           "title": "The Words That Maketh Murder",
           "artists": "PJ Harvey"
@@ -6062,6 +5819,11 @@
           "id": "5PycBIeabfvX3n9ILG7Vrv",
           "title": "Propuesta Indecente",
           "artists": "Romeo Santos"
+        },
+        {
+          "id": "2zWAa5XkVa1yg756YauQHF",
+          "title": "Stop Your Tears",
+          "artists": "Aldous Harding"
         }
       ]
     },
@@ -6302,11 +6064,6 @@
           "id": "6uGBawNzZ4rU6cdC1ngZA5",
           "title": "Gardenia",
           "artists": "Iggy Pop"
-        },
-        {
-          "id": "2zWAa5XkVa1yg756YauQHF",
-          "title": "Stop Your Tears",
-          "artists": "Aldous Harding"
         },
         {
           "id": "1GnFQL9XnxrXFloKm1yjuW",

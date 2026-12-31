@@ -56,6 +56,33 @@ export function MusicList({ tracks, ranked = true }: { tracks: Track[]; ranked?:
   );
 }
 
+export function AlbumList({
+  albums,
+}: {
+  albums: { title: string; artist: string; score: number; mb_url: string }[];
+}) {
+  return (
+    <ol className="space-y-3">
+      {albums.map((a, i) => (
+        <Row key={a.mb_url} rank={i + 1}>
+          <span className="flex-1">
+            <a
+              href={a.mb_url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[15px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
+            >
+              {a.title}
+            </a>
+            <span className="text-[15px] text-[var(--color-muted)]"> · {a.artist}</span>
+          </span>
+          <Meta>{a.score.toFixed(1)}</Meta>
+        </Row>
+      ))}
+    </ol>
+  );
+}
+
 export function FilmList({ films }: { films: Film[] }) {
   return (
     <ol className="space-y-3">

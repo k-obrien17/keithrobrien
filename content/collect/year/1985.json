@@ -25,6 +25,11 @@
         "album": "Celebration (double disc version)"
       },
       {
+        "track": "Don't You (Forget About Me)",
+        "artist": "Simple Minds",
+        "album": ""
+      },
+      {
         "track": "Forget The Swan",
         "artist": "Dinosaur Jr.",
         "album": "Dinosaur"
@@ -50,11 +55,6 @@
         "album": "Bad Moon Rising"
       },
       {
-        "track": "Jungle Love",
-        "artist": "The Time",
-        "album": "Ice Cream Castle"
-      },
-      {
         "track": "Just Like Honey",
         "artist": "The Jesus and Mary Chain",
         "album": "Psychocandy"
@@ -63,6 +63,11 @@
         "track": "Life's What You Make It - 1997 Remaster",
         "artist": "Talk Talk",
         "album": "The Colour of Spring"
+      },
+      {
+        "track": "Love Vigilantes - 2015 Remaster",
+        "artist": "New Order",
+        "album": ""
       },
       {
         "track": "Money for Nothing",
@@ -108,11 +113,6 @@
         "track": "Take the Skinheads Bowling",
         "artist": "Camper Van Beethoven",
         "album": "Telephone Free Landslide Victory"
-      },
-      {
-        "track": "The Perfect Kiss - 2015 Remaster",
-        "artist": "New Order",
-        "album": "Low-Life"
       },
       {
         "track": "Up on the Sun",

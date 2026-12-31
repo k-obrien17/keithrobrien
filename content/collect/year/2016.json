@@ -90,11 +90,6 @@
         "album": "Starboy"
       },
       {
-        "track": "Stop Your Tears",
-        "artist": "Aldous Harding",
-        "album": "Aldous Harding"
-      },
-      {
         "track": "THat Part",
         "artist": "ScHoolboy Q, Kanye West",
         "album": "Blank Face LP"
@@ -128,6 +123,11 @@
         "track": "Yamborghini High (feat. Juicy J)",
         "artist": "A$AP Mob, Juicy J",
         "album": "Yamborghini High (feat. Juicy J)"
+      },
+      {
+        "track": "Your Best American Girl",
+        "artist": "Mitski",
+        "album": "Puberty 2"
       }
     ],
     "ranked": false

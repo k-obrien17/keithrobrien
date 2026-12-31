@@ -4,6 +4,7 @@ import { Container } from "@/components/container";
 import { CollectHeader } from "@/components/collect-header";
 import { GoatRow } from "@/components/goat-row";
 import { getYears } from "@/lib/collect";
+import { getListening, getListeningChanges } from "@/lib/site-content";
 
 export const metadata: Metadata = {
   title: "Collect",
@@ -91,6 +92,9 @@ const jsonLd = {
 };
 
 export default function CollectPage() {
+  const listening = getListening();
+  const listeningChanges = getListeningChanges().slice(0, 6);
+
   return (
     <>
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
@@ -106,6 +110,80 @@ export default function CollectPage() {
           <GoatRow />
         </Container>
       </div>
+
+      {listening.playlistId && (
+        <div className="border-t border-[var(--color-border)]">
+          <Container className="py-10">
+            <section aria-labelledby="playlist-heading">
+              <h2
+                id="playlist-heading"
+                className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-accent)]"
+              >
+                Theseus&apos; Playlist
+              </h2>
+              <p className="mt-4 text-[15px] leading-[1.6] text-[var(--color-muted)] max-w-[580px]">
+                {listening.note}
+              </p>
+
+              <div className="mt-6 max-w-[580px] rounded-xl overflow-hidden">
+                <iframe
+                  src={`https://open.spotify.com/embed/playlist/${listening.playlistId}?utm_source=generator&theme=0`}
+                  width="100%"
+                  height={80}
+                  frameBorder={0}
+                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                  loading="lazy"
+                  style={{ borderRadius: 12 }}
+                  title="Theseus' Playlist on Spotify"
+                />
+              </div>
+
+              {listeningChanges.length > 0 && (
+                <ul className="mt-6 flex flex-col gap-[10px]">
+                  {listeningChanges.map((change, i) => (
+                    <li
+                      key={i}
+                      className="flex items-baseline gap-3 text-[13px]"
+                    >
+                      <span
+                        className={
+                          change.type === "added"
+                            ? "text-[var(--color-accent)] w-3"
+                            : "text-[var(--color-faint)] w-3"
+                        }
+                      >
+                        {change.type === "added" ? "+" : "\u2212"}
+                      </span>
+                      <span className="flex-1 text-[var(--color-fg)]">
+                        {change.title}
+                        <span className="text-[var(--color-muted)]">
+                          {" "}&middot; {change.artists}
+                        </span>
+                      </span>
+                      <span className="text-[var(--color-faint)] w-[60px] text-right">
+                        {new Date(change.date).toLocaleDateString("en-US", {
+                          month: "short",
+                          day: "numeric",
+                          timeZone: "UTC",
+                        })}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+
+              <div className="mt-8 flex gap-6 text-[13px]">
+                <Link
+                  href="/collect/changelog"
+                  className="inline-flex min-h-[44px] items-center text-[var(--color-muted)] transition-opacity hover:opacity-55"
+                >
+                  full changelog &rarr;
+                </Link>
+              </div>
+            </section>
+          </Container>
+        </div>
+      )}
 
       <nav aria-label="Collect sections" className="border-t border-[var(--color-border)]">
         {LANES.map((lane, i) => (

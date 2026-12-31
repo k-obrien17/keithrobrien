@@ -5,6 +5,11 @@
     "spotify_url": "https://open.spotify.com/playlist/4pu62mQgn292OEJDzdjeeV",
     "tracks": [
       {
+        "track": "Ad Astra",
+        "artist": "Deerhunter",
+        "album": ""
+      },
+      {
         "track": "A New Wave",
         "artist": "Sleater-Kinney",
         "album": "No Cities to Love"
@@ -78,11 +83,6 @@
         "track": "Loud Places",
         "artist": "Jamie xx, Romy",
         "album": "In Colour"
-      },
-      {
-        "track": "Oh My",
-        "artist": "WESTSIDE BOOGIE",
-        "album": "Oh My"
       },
       {
         "track": "On The Regular",

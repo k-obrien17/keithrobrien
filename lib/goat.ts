@@ -12,9 +12,9 @@ export type GoatCategory = "album" | "film" | "show" | "song" | "book";
 
 const ORDER: { key: GoatCategory; label: string; shape: "square" | "poster" }[] = [
   { key: "album", label: "Album", shape: "square" },
+  { key: "song", label: "Song", shape: "square" },
   { key: "film", label: "Film", shape: "poster" },
   { key: "show", label: "Show", shape: "poster" },
-  { key: "song", label: "Song", shape: "square" },
   { key: "book", label: "Book", shape: "poster" },
 ];
 

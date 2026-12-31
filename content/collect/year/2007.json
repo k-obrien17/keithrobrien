@@ -45,11 +45,6 @@
         "album": "Challengers"
       },
       {
-        "track": "No One's Gonna Love You",
-        "artist": "Band of Horses",
-        "album": "Cease To Begin"
-      },
-      {
         "track": "North American Scum",
         "artist": "LCD Soundsystem",
         "album": "Sound of Silver"
@@ -88,6 +83,11 @@
         "track": "Tahiti",
         "artist": "Bat For Lashes",
         "album": "Fur and Gold"
+      },
+      {
+        "track": "Taste",
+        "artist": "Magik Markers",
+        "album": ""
       },
       {
         "track": "Teenage Lust!",

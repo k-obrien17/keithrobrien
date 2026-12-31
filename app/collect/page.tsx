@@ -51,6 +51,11 @@ const LANES: Lane[] = [
     href: "/collect/music",
     blurb: "25 songs for every year, with a Spotify link.",
   },
+  {
+    label: "numbers",
+    href: "/collect/numbers",
+    blurb: "Top directors, actors, shows, artists and years, by my own scores.",
+  },
 ];
 
 function LaneRow({ lane, n }: { lane: Lane; n: number }) {

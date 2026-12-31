@@ -3,6 +3,41 @@
     {
       "date": "2026-12-31",
       "type": "added",
+      "title": "Your Best American Girl",
+      "artists": "Mitski",
+      "year": 2016
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Forgiven/Forgotten",
+      "artists": "Angel Olsen",
+      "year": 2014
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Go Outside",
+      "artists": "Cults",
+      "year": 2011
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Call It A Ritual",
+      "artists": "Wolf Parade",
+      "year": 2008
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Hey Ya!",
+      "artists": "Outkast",
+      "year": 2003
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
       "title": "Mariners Apartment Complex",
       "artists": "Lana Del Rey",
       "year": 2019
@@ -4381,6 +4416,11 @@
           "artists": "The White Stripes"
         },
         {
+          "id": "2PpruBYCo4H7WOBJ7Q2EwM",
+          "title": "Hey Ya!",
+          "artists": "Outkast"
+        },
+        {
           "id": "0AOeHlRaiVoSMjjoB5fB5i",
           "title": "Fix Up, Look Sharp",
           "artists": "Dizzee Rascal"
@@ -5044,6 +5084,11 @@
           "id": "2CCYTu7LxuVSmWVGdYfBnL",
           "title": "Iamundernodisguise",
           "artists": "School Of Seven Bells"
+        },
+        {
+          "id": "1nRKULvpYvnrgWEGhiIuck",
+          "title": "Call It A Ritual",
+          "artists": "Wolf Parade"
         }
       ]
     },
@@ -5429,6 +5474,11 @@
           "id": "1CcS3BOIj3h2nagiyiDnZ6",
           "title": "Angel Is Broken",
           "artists": "Atlas Sound"
+        },
+        {
+          "id": "0V8jGgK39sLsj2yAHHPigU",
+          "title": "Go Outside",
+          "artists": "Cults"
         }
       ]
     },
@@ -5756,6 +5806,11 @@
           "artists": "Weyes Blood"
         },
         {
+          "id": "2zWAa5XkVa1yg756YauQHF",
+          "title": "Stop Your Tears",
+          "artists": "Aldous Harding"
+        },
+        {
           "id": "4aEMbULuIOSLz9b4g92maI",
           "title": "A Place Called Space",
           "artists": "The Juan Maclean"
@@ -5796,11 +5851,6 @@
           "artists": "St. Vincent"
         },
         {
-          "id": "0h4ppU9pORJwUPhYGnvxch",
-          "title": "Forgiven/Forgotten",
-          "artists": "Angel Olsen"
-        },
-        {
           "id": "5GFL9p3SP4EVfoQOa97M0W",
           "title": "Johnny And Mary (feat. Bryan Ferry)",
           "artists": "Todd Terje"
@@ -5819,11 +5869,6 @@
           "id": "5PycBIeabfvX3n9ILG7Vrv",
           "title": "Propuesta Indecente",
           "artists": "Romeo Santos"
-        },
-        {
-          "id": "2zWAa5XkVa1yg756YauQHF",
-          "title": "Stop Your Tears",
-          "artists": "Aldous Harding"
         }
       ]
     },
@@ -6079,6 +6124,11 @@
           "id": "5hyq3LBlCfjRQAFkdQwe8o",
           "title": "Vroom Vroom",
           "artists": "Charli xcx"
+        },
+        {
+          "id": "7g5qe8VITjr13RIe8uM2p6",
+          "title": "Your Best American Girl",
+          "artists": "Mitski"
         }
       ]
     },

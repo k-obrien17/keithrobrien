@@ -40,6 +40,11 @@
         "album": "Like a Prayer"
       },
       {
+        "track": "Falling",
+        "artist": "Julee Cruise",
+        "album": ""
+      },
+      {
         "track": "Head On",
         "artist": "The Jesus and Mary Chain",
         "album": "Automatic"
@@ -110,19 +115,14 @@
         "album": "The Seeds Of Love"
       },
       {
-        "track": "Trouble Me",
-        "artist": "10,000 Maniacs",
-        "album": "Blind Man's Zoo"
+        "track": "Strange",
+        "artist": "Galaxie 500",
+        "album": ""
       },
       {
         "track": "Veronica",
         "artist": "Elvis Costello",
         "album": "Spike"
-      },
-      {
-        "track": "Waiting Room",
-        "artist": "Fugazi",
-        "album": "13 Songs"
       },
       {
         "track": "Waterfall - Remastered 2009",

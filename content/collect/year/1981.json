@@ -85,6 +85,11 @@
         "album": "Faith"
       },
       {
+        "track": "Regiment",
+        "artist": "Brian Eno, David Byrne",
+        "album": ""
+      },
+      {
         "track": "Sorry for Laughing",
         "artist": "Josef K",
         "album": "The Only Fun in Town"
@@ -103,11 +108,6 @@
         "track": "That's When I Reach For My Revolver",
         "artist": "Mission Of Burma",
         "album": "Signals, Calls and Marches"
-      },
-      {
-        "track": "The Stroke - Remastered 2010",
-        "artist": "Billy Squier",
-        "album": "Don't Say No (Remastered 2010)"
       },
       {
         "track": "The Visitors",

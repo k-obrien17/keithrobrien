@@ -65,6 +65,11 @@
         "album": "Ok Cowboy"
       },
       {
+        "track": "Paco!",
+        "artist": "Ladytron",
+        "album": ""
+      },
+      {
         "track": "Schism",
         "artist": "TOOL",
         "album": "Lateralus"
@@ -103,11 +108,6 @@
         "track": "The Middle",
         "artist": "Jimmy Eat World",
         "album": "Bleed American"
-      },
-      {
-        "track": "Uzi (Pinky Ring) (feat. U-God, Raekwon, Ghostface Killah, RZA, Method Man, Inspectah Deck, Masta Killa & GZA)",
-        "artist": "Wu-Tang Clan, U-God, Raekwon, Ghostface Killah, RZA, Method Man, Inspectah Deck, Masta Killa, GZA",
-        "album": "Iron Flag"
       },
       {
         "track": "We Live NE Of Compton",

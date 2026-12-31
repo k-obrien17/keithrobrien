@@ -5,14 +5,14 @@
     "spotify_url": "https://open.spotify.com/playlist/79nHgyfuhNvE8IwP42LZw1",
     "tracks": [
       {
+        "track": "99 Luftballons",
+        "artist": "Nena",
+        "album": ""
+      },
+      {
         "track": "Back on the Chain Gang - 2007 Remaster",
         "artist": "Pretenders",
         "album": "Learning to Crawl (Expanded & Remastered)"
-      },
-      {
-        "track": "Circles",
-        "artist": "Dag Nasty",
-        "album": "Can I Say"
       },
       {
         "track": "Dance Hall Days",
@@ -43,11 +43,6 @@
         "track": "Hand in Glove - 2011 Remaster",
         "artist": "The Smiths",
         "album": "The Smiths"
-      },
-      {
-        "track": "Hold Me Now",
-        "artist": "Thompson Twins",
-        "album": "Into The Gap"
       },
       {
         "track": "Human Fly",
@@ -85,14 +80,14 @@
         "album": "It's My Life"
       },
       {
+        "track": "Just Can't Get Enough",
+        "artist": "Depeche Mode",
+        "album": ""
+      },
+      {
         "track": "Lorelei",
         "artist": "Cocteau Twins",
         "album": "Treasure"
-      },
-      {
-        "track": "My War",
-        "artist": "Black Flag",
-        "album": "My War"
       },
       {
         "track": "Obsession",
@@ -110,14 +105,19 @@
         "album": "The Unforgettable Fire (Remastered)"
       },
       {
-        "track": "Smalltown Boy",
-        "artist": "Bronski Beat",
-        "album": "The Age of Consent"
+        "track": "Primitive Painters",
+        "artist": "Felt",
+        "album": ""
       },
       {
         "track": "So. Central Rain",
         "artist": "R.E.M.",
         "album": "Reckoning"
+      },
+      {
+        "track": "Tainted Love",
+        "artist": "Soft Cell",
+        "album": ""
       },
       {
         "track": "The Killing Moon",

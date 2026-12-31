@@ -45,11 +45,6 @@
         "album": "St. Vincent"
       },
       {
-        "track": "Every Time the Sun Comes Up",
-        "artist": "Sharon Van Etten",
-        "album": "Are We There"
-      },
-      {
         "track": "Evil Blooms",
         "artist": "Dum Dum Girls",
         "album": "Too True"
@@ -83,6 +78,11 @@
         "track": "Put Your Number in My Phone",
         "artist": "Ariel Pink",
         "album": "pom pom"
+      },
+      {
+        "track": "Ride",
+        "artist": "TV On The Radio",
+        "album": ""
       },
       {
         "track": "Ride On, Molina",

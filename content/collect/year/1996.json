@@ -5,11 +5,6 @@
     "spotify_url": "https://open.spotify.com/playlist/6JkFxXvXHPzkEfmZI0vcFb",
     "tracks": [
       {
-        "track": "1nce Again (feat. Tammy Lucas) - Radio Version",
-        "artist": "A Tribe Called Quest, Tammy Lucas",
-        "album": "Beats, Rhymes & Life"
-      },
-      {
         "track": "6 Underground",
         "artist": "Sneaker Pimps",
         "album": "Becoming X"
@@ -20,6 +15,11 @@
         "album": "ATLiens"
       },
       {
+        "track": "Blue Flowers",
+        "artist": "Dr. Octagon",
+        "album": ""
+      },
+      {
         "track": "Call the Doctor",
         "artist": "Sleater-Kinney",
         "album": "Call the Doctor (Remastered)"
@@ -28,11 +28,6 @@
         "track": "Catapult",
         "artist": "Counting Crows",
         "album": "Recovering The Satellites"
-      },
-      {
-        "track": "Cold Rock a Party",
-        "artist": "MC Lyte",
-        "album": "Bad As I Wanna B"
       },
       {
         "track": "Danger - Original Mix",
@@ -108,6 +103,11 @@
         "track": "Renee",
         "artist": "Lost Boyz",
         "album": "Legal Drug Money"
+      },
+      {
+        "track": "Roseblood",
+        "artist": "Mazzy Star",
+        "album": ""
       },
       {
         "track": "Stinkfist",

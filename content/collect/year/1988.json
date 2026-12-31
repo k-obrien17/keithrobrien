@@ -15,6 +15,11 @@
         "album": "It Takes A Nation Of Millions To Hold Us Back (Deluxe Edition)"
       },
       {
+        "track": "Carolyn's Fingers",
+        "artist": "Cocteau Twins",
+        "album": ""
+      },
+      {
         "track": "Chains of Love",
         "artist": "Erasure",
         "album": "The Innocents"
@@ -28,11 +33,6 @@
         "track": "Cult of Personality (2023 Remaster)",
         "artist": "Living Colour",
         "album": "Vivid (2023 Remaster)"
-      },
-      {
-        "track": "Dangerous",
-        "artist": "Roxette",
-        "album": "Look Sharp!"
       },
       {
         "track": "End Of The Line",
@@ -50,9 +50,14 @@
         "album": "Bug"
       },
       {
-        "track": "Good Thing",
-        "artist": "Fine Young Cannibals",
-        "album": "The Raw & The Cooked"
+        "track": "I Believe in You - 1997 Remaster",
+        "artist": "Talk Talk",
+        "album": ""
+      },
+      {
+        "track": "In Between",
+        "artist": "Beat Happening",
+        "album": ""
       },
       {
         "track": "Jane Says",
@@ -65,19 +70,9 @@
         "album": "Follow The Leader (Expanded Edition)"
       },
       {
-        "track": "One (Remastered)",
-        "artist": "Metallica",
-        "album": "...And Justice for All (Remastered Deluxe Box Set)"
-      },
-      {
         "track": "Orange Crush - Remastered 2013",
         "artist": "R.E.M.",
         "album": "Green (Remastered)"
-      },
-      {
-        "track": "Peek-A-Boo",
-        "artist": "Siouxsie and the Banshees",
-        "album": "Peepshow (Remastered And Expanded)"
       },
       {
         "track": "Set It Off",
@@ -123,6 +118,11 @@
         "track": "Vamos - 2007 Remaster",
         "artist": "Pixies",
         "album": "Surfer Rosa (2007 Remaster)"
+      },
+      {
+        "track": "Walking With Jesus",
+        "artist": "Spacemen 3",
+        "album": ""
       },
       {
         "track": "you made me realise",

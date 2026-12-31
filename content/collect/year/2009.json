@@ -40,11 +40,6 @@
         "album": "xx"
       },
       {
-        "track": "Day 'N' Nite (nightmare)",
-        "artist": "Kid Cudi",
-        "album": "Man On The Moon: The End Of Day (Deluxe)"
-      },
-      {
         "track": "Feel It All Around",
         "artist": "Washed Out",
         "album": "Life of Leisure"
@@ -60,11 +55,6 @@
         "album": "Jewellery"
       },
       {
-        "track": "Hold The Line",
-        "artist": "Major Lazer, Mr. Lex, Santigold",
-        "album": "Guns Don't Kill People...Lazers Do (Deluxe Edition)"
-      },
-      {
         "track": "I'm Not Done",
         "artist": "Fever Ray",
         "album": "Fever Ray"
@@ -78,6 +68,11 @@
         "track": "Lust For Life",
         "artist": "Girls",
         "album": "Album"
+      },
+      {
+        "track": "Lust For Life",
+        "artist": "Girls",
+        "album": ""
       },
       {
         "track": "Nightingale / December Song",
@@ -123,6 +118,11 @@
         "track": "This Tornado Loves You",
         "artist": "Neko Case",
         "album": "Middle Cyclone"
+      },
+      {
+        "track": "Walkabout (W/ Noah Lennox)",
+        "artist": "Atlas Sound, Noah Lennox",
+        "album": ""
       },
       {
         "track": "Zero",

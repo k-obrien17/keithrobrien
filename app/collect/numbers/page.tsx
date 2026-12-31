@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { Container } from "@/components/container";
 import { NumbersHeader, numbersMetadata } from "@/components/numbers";
-import { film, getBestYears, getMostPickedArtists, getTopFiveAlbumArtists, tv } from "@/lib/collect-numbers";
+import { film, getBestYears, getMostPickedArtists, tv } from "@/lib/collect-numbers";
 import { getMusicYears } from "@/lib/collect";
+import { getTopArtists } from "@/lib/album-of-year";
 
 export const metadata = numbersMetadata(
   "",
@@ -16,7 +17,7 @@ export default function NumbersPage() {
   const [show] = tv.highest_average;
   const [artist] = getMostPickedArtists(1);
   // Both need the album lists, which an album export can leave out.
-  const albumArtist = getTopFiveAlbumArtists(1).at(0);
+  const albumArtist = getTopArtists()?.artists[0];
   const year = getBestYears().at(0);
   const songYears = getMusicYears().length;
 
@@ -29,7 +30,7 @@ export default function NumbersPage() {
       : []),
     { label: "Songs", name: artist.name, meta: `On ${artist.years.length} of ${songYears} yearly lists`, page: "music" },
     ...(albumArtist
-      ? [{ label: "Albums", name: albumArtist.name, meta: `${albumArtist.albums.length} in my yearly top fives`, page: "music" }]
+      ? [{ label: "Artist", name: albumArtist.name, meta: `${albumArtist.average.toFixed(2)} average, ${albumArtist.albums} albums`, page: "music" }]
       : []),
   ];
 

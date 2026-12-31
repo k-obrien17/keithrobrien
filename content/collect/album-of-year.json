@@ -3183,5 +3183,213 @@
         "cover_url": "https://coverartarchive.org/release-group/02d21f9c-8cbe-4f7d-8194-b4b903ba23a9/front-500"
       }
     ]
+  },
+  "top_artists": {
+    "since": 1979,
+    "min_albums": 3,
+    "artists": [
+      {
+        "name": "Portishead",
+        "albums": 3,
+        "average": 9.53,
+        "top": [
+          "Dummy",
+          "Third",
+          "Portishead"
+        ]
+      },
+      {
+        "name": "Nirvana",
+        "albums": 3,
+        "average": 9.44,
+        "top": [
+          "Nevermind",
+          "In Utero",
+          "Bleach"
+        ]
+      },
+      {
+        "name": "Fever Ray",
+        "albums": 3,
+        "average": 9.37,
+        "top": [
+          "Fever Ray",
+          "Plunge",
+          "Radical Romantics"
+        ]
+      },
+      {
+        "name": "Smashing Pumpkins",
+        "albums": 3,
+        "average": 9.35,
+        "top": [
+          "Siamese Dream",
+          "Mellon Collie and the Infinite Sadness",
+          "Gish"
+        ]
+      },
+      {
+        "name": "Massive Attack",
+        "albums": 5,
+        "average": 9.28,
+        "top": [
+          "Mezzanine",
+          "Blue Lines",
+          "Heligoland"
+        ]
+      },
+      {
+        "name": "Bat for Lashes",
+        "albums": 3,
+        "average": 9.19,
+        "top": [
+          "The Haunted Man",
+          "Two Suns",
+          "Fur and Gold"
+        ]
+      },
+      {
+        "name": "Aphex Twin",
+        "albums": 5,
+        "average": 9.15,
+        "top": [
+          "Richard D. James Album",
+          "Selected Ambient Works 85–92",
+          "Syro"
+        ]
+      },
+      {
+        "name": "Cocteau Twins",
+        "albums": 4,
+        "average": 9.11,
+        "top": [
+          "Heaven or Las Vegas",
+          "Treasure",
+          "Blue Bell Knoll"
+        ]
+      },
+      {
+        "name": "Lush",
+        "albums": 3,
+        "average": 9.04,
+        "top": [
+          "Spooky",
+          "Split",
+          "Lovelife"
+        ]
+      },
+      {
+        "name": "Radiohead",
+        "albums": 9,
+        "average": 8.95,
+        "top": [
+          "OK Computer",
+          "Kid A",
+          "In Rainbows"
+        ]
+      }
+    ],
+    "best_three": [
+      {
+        "name": "Low",
+        "albums": 14,
+        "average": 9.94,
+        "top": [
+          "Things We Lost in the Fire",
+          "HEY WHAT",
+          "Double Negative"
+        ]
+      },
+      {
+        "name": "Radiohead",
+        "albums": 9,
+        "average": 9.91,
+        "top": [
+          "OK Computer",
+          "Kid A",
+          "In Rainbows"
+        ]
+      },
+      {
+        "name": "Talking Heads",
+        "albums": 5,
+        "average": 9.83,
+        "top": [
+          "Fear of Music",
+          "Remain in Light",
+          "Speaking in Tongues"
+        ]
+      },
+      {
+        "name": "Björk",
+        "albums": 7,
+        "average": 9.81,
+        "top": [
+          "Post",
+          "Homogenic",
+          "Debut"
+        ]
+      },
+      {
+        "name": "R.E.M.",
+        "albums": 15,
+        "average": 9.65,
+        "top": [
+          "Lifes Rich Pageant",
+          "Murmur",
+          "Automatic for the People"
+        ]
+      },
+      {
+        "name": "Tori Amos",
+        "albums": 6,
+        "average": 9.61,
+        "top": [
+          "Little Earthquakes",
+          "Under the Pink",
+          "Boys for Pele"
+        ]
+      },
+      {
+        "name": "Massive Attack",
+        "albums": 5,
+        "average": 9.61,
+        "top": [
+          "Mezzanine",
+          "Blue Lines",
+          "Heligoland"
+        ]
+      },
+      {
+        "name": "Aphex Twin",
+        "albums": 5,
+        "average": 9.57,
+        "top": [
+          "Richard D. James Album",
+          "Selected Ambient Works 85–92",
+          "Syro"
+        ]
+      },
+      {
+        "name": "Portishead",
+        "albums": 3,
+        "average": 9.53,
+        "top": [
+          "Dummy",
+          "Third",
+          "Portishead"
+        ]
+      },
+      {
+        "name": "The Cure",
+        "albums": 5,
+        "average": 9.5,
+        "top": [
+          "Disintegration",
+          "The Head on the Door",
+          "Pornography"
+        ]
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 import numbersJson from "@/content/collect/numbers.json";
 import { getMusicYears, getYearData, getYears } from "@/lib/collect";
-import { getTopAlbums, getTopAlbumYears } from "@/lib/album-of-year";
+import { getTopAlbums } from "@/lib/album-of-year";
 
 export type Person = {
   name: string;
@@ -44,9 +44,6 @@ function topFiveAverage(items: { score: number }[]): number | null {
   return items.slice(0, PER_YEAR).reduce((sum, i) => sum + i.score, 0) / PER_YEAR;
 }
 
-/** Every year with album data; albums reach back further than the year pages. */
-const albumYears = getTopAlbumYears();
-
 export type Medium = "album" | "film" | "tv";
 
 function mediumAverage(medium: Medium, year: number): number | null {
@@ -70,7 +67,7 @@ export function getBestYears(): YearScore[] {
 
 /** The best years for one medium, whether or not the others qualify. */
 export function getPeakYears(medium: Medium, count: number): { year: number; score: number }[] {
-  return [...new Set([...getYears(), ...albumYears])]
+  return getYears()
     .flatMap((year) => {
       const score = mediumAverage(medium, year);
       return score === null ? [] : [{ year, score }];
@@ -96,24 +93,4 @@ export function getMostPickedArtists(minYears: number): ArtistYears[] {
     .map(([name, years]) => ({ name, years: [...years].sort((a, b) => a - b) }))
     .filter((a) => a.years.length >= minYears)
     .sort((a, b) => b.years.length - a.years.length || a.years[0] - b.years[0] || a.name.localeCompare(b.name));
-}
-
-export type AlbumArtist = { name: string; albums: string[]; average: number };
-
-/** Artists with the most albums in the yearly album top fives. */
-export function getTopFiveAlbumArtists(count: number): AlbumArtist[] {
-  const byArtist = new Map<string, { title: string; score: number }[]>();
-  for (const year of albumYears) {
-    for (const a of getTopAlbums(year).slice(0, PER_YEAR)) {
-      byArtist.set(a.artist, [...(byArtist.get(a.artist) ?? []), a]);
-    }
-  }
-  return [...byArtist]
-    .map(([name, list]) => ({
-      name,
-      albums: [...list].sort((a, b) => b.score - a.score).map((a) => a.title),
-      average: list.reduce((sum, a) => sum + a.score, 0) / list.length,
-    }))
-    .sort((a, b) => b.albums.length - a.albums.length || b.average - a.average || a.name.localeCompare(b.name))
-    .slice(0, count);
 }

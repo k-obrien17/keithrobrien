@@ -23,3 +23,8 @@ export function getAlbumOfYear(year: number): AlbumOfYear | null {
 export function getTopAlbums(year: number): AlbumOfYear[] {
   return data.top_by_year?.[String(year)] ?? [];
 }
+
+/** Every year with a top-albums list. Empty when an export leaves them out. */
+export function getTopAlbumYears(): number[] {
+  return Object.keys(data.top_by_year ?? {}).map(Number);
+}

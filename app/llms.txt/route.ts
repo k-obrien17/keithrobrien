@@ -76,6 +76,7 @@ ${writingSection}## Newsletters
 - [Collect: Watching](${SITE}/collect/watching): movies and TV, including an all-time top 10
 - [Collect: Albums](${SITE}/collect/albums): top-ranked albums, exact order
 - [Collect: Music](${SITE}/collect/music): songs of the year by year, plus an all-time list
+- [Collect: By the numbers](${SITE}/collect/numbers): top directors, actors, shows, artists and years, from his own scores and lists
 - [About](${SITE}/about): conversational bio
 - [Full content](${SITE}/llms-full.txt): every page concatenated as Markdown
 `;

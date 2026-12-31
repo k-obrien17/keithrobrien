@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { CollectHeader } from "@/components/collect-header";
 import { Section } from "@/components/section";
-import { ComingSoon } from "@/components/collect-lists";
+import { ComingSoon, RankedRow } from "@/components/collect-lists";
 import data from "@/content/collect/albums.json";
 
 type Entry = {
@@ -34,38 +34,6 @@ export const metadata: Metadata = {
   },
 };
 
-function TitleCell({ entry }: { entry: Entry }) {
-  const label = (
-    <>
-      {entry.artist} — {entry.title}
-      {entry.year ? (
-        <span className="text-[var(--color-muted)]"> ({entry.year})</span>
-      ) : null}
-    </>
-  );
-  if (!entry.mb_url) {
-    return <span className="text-[15px] text-[var(--color-fg)]">{label}</span>;
-  }
-  return (
-    <a
-      href={entry.mb_url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-[15px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
-    >
-      {label}
-    </a>
-  );
-}
-
-function Meta({ children }: { children: React.ReactNode }) {
-  return (
-    <span className="text-[13px] text-[var(--color-muted)] whitespace-nowrap tabular-nums mt-1 sm:mt-0">
-      {children}
-    </span>
-  );
-}
-
 const SITE_URL = "https://www.keithrobrien.com";
 
 const jsonLd = {
@@ -94,22 +62,21 @@ export default function AlbumsPage() {
 
       <Section label="Top albums">
         {top.length ? (
-          <ol className="space-y-3">
+          <ol>
             {top.map((entry, idx) => (
-              <li
+              <RankedRow
                 key={`top-${idx}`}
-                className="border-b border-[var(--color-border)] pb-3 last:border-b-0"
+                rank={idx + 1}
+                href={entry.mb_url}
+                score={entry.score.toFixed(2)}
               >
-                <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-4">
-                  <span className="text-[13px] text-[var(--color-muted)] tabular-nums w-6 shrink-0">
-                    {idx + 1}
-                  </span>
-                  <span className="flex-1">
-                    <TitleCell entry={entry} />
-                  </span>
-                  <Meta>{entry.score.toFixed(2)}</Meta>
-                </div>
-              </li>
+                {entry.title}
+                <span className="text-[var(--color-muted)]">
+                  {" "}
+                  · {entry.artist}
+                  {entry.year ? ` (${entry.year})` : null}
+                </span>
+              </RankedRow>
             ))}
           </ol>
         ) : (

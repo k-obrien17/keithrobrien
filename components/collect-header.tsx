@@ -48,7 +48,7 @@ export function CollectHeader({
           );
         })}
       </p>
-      <h1 className="text-[clamp(56px,13vw,112px)] font-bold leading-[0.86] tracking-[-0.055em] text-[var(--color-fg)]">
+      <h1 className="text-[clamp(56px,13vw,112px)] font-bold leading-[0.95] tracking-[-0.055em] text-[var(--color-fg)]">
         {title}
       </h1>
       {children ? <div className="prose mt-8">{children}</div> : null}

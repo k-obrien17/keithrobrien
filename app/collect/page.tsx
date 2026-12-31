@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/container";
+import { YearGrid } from "@/components/year-grid";
 import { CollectHeader } from "@/components/collect-header";
 import { GoatRow } from "@/components/goat-row";
 import { getYears } from "@/lib/collect";
@@ -135,18 +136,9 @@ export default function CollectPage() {
           <p className="mt-2 text-[15px] text-[var(--color-muted)]">
             Everything I loved in a given year, gathered on one page.
           </p>
-          <ul className="mt-6 grid grid-cols-4 gap-2 sm:grid-cols-6 md:grid-cols-8">
-            {getYears().map((y) => (
-              <li key={y}>
-                <Link
-                  href={`/collect/${y}`}
-                  className="flex min-h-[48px] items-center justify-center border border-[var(--color-border)] text-[16px] font-bold tracking-[-0.02em] text-[var(--color-fg)] transition-colors hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
-                >
-                  {y}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <div className="mt-6">
+            <YearGrid years={getYears()} base="/collect" label="Best of" />
+          </div>
           <Link
             href="/collect/changelog"
             className="mt-6 inline-flex min-h-[44px] items-center text-[14px] text-[var(--color-muted)] hover:text-[var(--color-accent)] transition-colors"

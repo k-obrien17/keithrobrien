@@ -54,14 +54,14 @@ export default function YearNumbersPage() {
       </Section>
       <Section label="Peaks">
         <Note>The best five years for each one on its own.</Note>
-        <dl className="grid grid-cols-3 gap-x-5">
+        <dl className="grid grid-cols-3 gap-x-3 sm:gap-x-5">
           {MEDIA.map((m) => (
             <div key={m.key}>
               <dt className="text-[12px] font-medium uppercase tracking-[0.1em] text-[var(--color-muted)]">
                 {m.label}
               </dt>
               {getPeakYears(m.key, 5).map((y) => (
-                <dd key={y.year} className="flex flex-wrap items-baseline gap-x-3 text-[15px] tabular-nums">
+                <dd key={y.year} className="flex flex-wrap items-baseline gap-x-2 text-[15px] tabular-nums">
                   {pages.has(y.year) ? (
                     <Link href={`/collect/${y.year}`} className={yearLinkClass}>{y.year}</Link>
                   ) : (

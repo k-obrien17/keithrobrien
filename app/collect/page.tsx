@@ -175,7 +175,7 @@ export default function CollectPage() {
               <div className="mt-8 flex gap-6 text-[13px]">
                 <Link
                   href="/collect/changelog"
-                  className="text-[var(--color-muted)] transition-opacity hover:opacity-55"
+                  className="inline-flex min-h-[44px] items-center text-[var(--color-muted)] transition-opacity hover:opacity-55"
                 >
                   full changelog &rarr;
                 </Link>

@@ -1,9 +1,135 @@
 {
   "year": 2026,
-  "note": "\"Best of 2026\" Spotify playlist, in progress. Tracklist gets curated and published here at year's end, alphabetical by track title (not ranked), matching prior years. Film/TV for this year come from the media-library export (watching-annual.json), not here.",
+  "note": "Full \"Best of 2026\" Spotify playlist, alphabetical by track title (not ranked). Film/TV for this year come from the media-library export (watching-annual.json), not here.",
   "music": {
-    "spotify_url": "https://open.spotify.com/playlist/0CvkKbWxjmoyNwljf1U74Z",
-    "tracks": [],
+    "spotify_url": "https://open.spotify.com/playlist/7J0XLIM6EWqmnSdUApKuot",
+    "tracks": [
+      {
+        "track": "As It Was Before This",
+        "artist": "Hana Stretton",
+        "album": "tiarn"
+      },
+      {
+        "track": "Blackberry Marmalade",
+        "artist": "Vince Staples",
+        "album": "Cry Baby"
+      },
+      {
+        "track": "borderline",
+        "artist": "L'Rain",
+        "album": "fata morgana"
+      },
+      {
+        "track": "BOSS TRIX (BENNY'S SONG)",
+        "artist": "Nirosta Steel",
+        "album": "MY SKYSCRAPER"
+      },
+      {
+        "track": "Carried It All Around",
+        "artist": "The Besnard Lakes",
+        "album": "The Besnard Lakes are the Ghost Nation"
+      },
+      {
+        "track": "Danger",
+        "artist": "Nia Archives",
+        "album": "Danger"
+      },
+      {
+        "track": "expectations (feat. Chappell Roan)",
+        "artist": "Olivia Rodrigo, Chappell Roan",
+        "album": "expectations (feat. Chappell Roan)"
+      },
+      {
+        "track": "God Sometimes",
+        "artist": "Julia Jacklin",
+        "album": "The Gem"
+      },
+      {
+        "track": "Going Shopping",
+        "artist": "The Strokes",
+        "album": "Going Shopping"
+      },
+      {
+        "track": "Heart Has To Work So Hard",
+        "artist": "Blondshell",
+        "album": "Heart Has To Work So Hard"
+      },
+      {
+        "track": "I could",
+        "artist": "Fine",
+        "album": "Jazz dreams"
+      },
+      {
+        "track": "if you wanna party, come over to my house",
+        "artist": "Fcukers",
+        "album": "Ö"
+      },
+      {
+        "track": "Klouds Will Carry Me To Sleep",
+        "artist": "Gelli Haha",
+        "album": "Switcheroo"
+      },
+      {
+        "track": "Lost Boys",
+        "artist": "Phoebe Bridgers",
+        "album": "Lost Weekend"
+      },
+      {
+        "track": "Molly In The Club",
+        "artist": "Sophia Stel",
+        "album": "the greatest album of all time"
+      },
+      {
+        "track": "Ne Plus Ultra",
+        "artist": "ear",
+        "album": "Rumspringa"
+      },
+      {
+        "track": "One Stop",
+        "artist": "Aldous Harding",
+        "album": "Train on the Island"
+      },
+      {
+        "track": "Rachel's Song",
+        "artist": "Julianna Barwick, Mary Lattimore",
+        "album": "Tragic Magic"
+      },
+      {
+        "track": "Self Tape",
+        "artist": "Quiet Light",
+        "album": "Blue Angel Sparkling Silver 2"
+      },
+      {
+        "track": "star balcony",
+        "artist": "heavensouls",
+        "album": "cantu of the sower"
+      },
+      {
+        "track": "Stupid Bitches",
+        "artist": "Grace Ives",
+        "album": "Girlfriend"
+      },
+      {
+        "track": "The Cute Things",
+        "artist": "Dry Cleaning",
+        "album": "Secret Love"
+      },
+      {
+        "track": "The Lake",
+        "artist": "Fever Ray",
+        "album": "The Lake / Wrong Flower (from \"The Bride!\")"
+      },
+      {
+        "track": "The Play of Light and Dark",
+        "artist": "Roy Montgomery, Martha Skye Murphy",
+        "album": "Nebular"
+      },
+      {
+        "track": "YES GODDD",
+        "artist": "Slayyyter",
+        "album": "WOR$T GIRL IN AMERICA"
+      }
+    ],
     "ranked": false
   }
 }

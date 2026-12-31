@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Container } from "@/components/container";
+import { CollectHeader } from "@/components/collect-header";
 import { Section } from "@/components/section";
 import { getFilmYears } from "@/lib/collect";
 import data from "@/content/collect/watching.json";
@@ -84,26 +84,17 @@ export default function WatchingPage() {
   const top = data.top_movies as Entry[];
   const topTv = data.top_tv as Entry[];
   const recent = data.recently_watched as Entry[];
-  const recentTv = data.recent_tv as Entry[];
 
   return (
     <>
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
-      <Container className="pt-12 md:pt-16 pb-12">
-        <p className="mb-5 text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
-          Collect / Watching
+      <CollectHeader crumb="// collect · watching" title="Watching">
+        <p>
+          Movies and TV, pulled from a self-hosted media library I keep. Scores
+          are my own, out of 10. Links go to TMDB. Not a review site, just what
+          I&apos;ve actually watched and how it landed.
         </p>
-        <h1 className="text-[clamp(56px,13vw,112px)] font-bold leading-[0.86] tracking-[-0.055em] text-[var(--color-fg)]">
-          Watching
-        </h1>
-        <div className="prose mt-8">
-          <p>
-            Movies and TV, pulled from a self-hosted media library I keep. Scores
-            are my own, out of 10. Links go to TMDB. Not a review site, just what
-            I&apos;ve actually watched and how it landed.
-          </p>
-        </div>
-      </Container>
+      </CollectHeader>
 
       <Section label="Top 10 films">
         <ol className="space-y-3">
@@ -186,27 +177,6 @@ export default function WatchingPage() {
                       tv
                     </span>
                   ) : null}
-                </span>
-                <Meta>{entry.score.toFixed(1)}</Meta>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
-      <Section label="Recently rated TV">
-        <p className="text-[13px] text-[var(--color-muted)] mb-4">
-          The last {recentTv.length} TV shows I rated, newest first. Scores are season averages.
-        </p>
-        <ul className="space-y-3">
-          {recentTv.map((entry, idx) => (
-            <li
-              key={`recenttv-${idx}`}
-              className="border-b border-[var(--color-border)] pb-3 last:border-b-0"
-            >
-              <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-4">
-                <span className="flex-1">
-                  <TitleCell entry={entry} />
                 </span>
                 <Meta>{entry.score.toFixed(1)}</Meta>
               </div>

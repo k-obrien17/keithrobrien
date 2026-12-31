@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Container } from "@/components/container";
+import { CollectHeader } from "@/components/collect-header";
 import { Section } from "@/components/section";
 import { ComingSoon } from "@/components/collect-lists";
 import data from "@/content/collect/albums.json";
@@ -85,23 +85,12 @@ export default function AlbumsPage() {
   return (
     <>
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
-      <Container className="pt-12 md:pt-16 pb-12">
-        <p className="mb-5 text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
-          Collect / Albums
+      <CollectHeader crumb="// collect · albums" title="Albums">
+        <p>
+          My top albums, from a ranking app I built. I score each one out of 10,
+          to two decimals, and the scores set the order. Links go to MusicBrainz.
         </p>
-        <h1 className="text-[clamp(56px,13vw,112px)] font-bold leading-[0.86] tracking-[-0.055em] text-[var(--color-fg)]">
-          Albums
-        </h1>
-        <div className="prose mt-8">
-          <p>
-            My top-ranked albums, pulled from a personal album-ranking app I
-            built. Every position comes from a direct comparison against its
-            neighbors, not a typed-in number — the score here is just that
-            position translated to a familiar 1-10 scale. Links go to
-            MusicBrainz.
-          </p>
-        </div>
-      </Container>
+      </CollectHeader>
 
       <Section label="Top albums">
         {top.length ? (

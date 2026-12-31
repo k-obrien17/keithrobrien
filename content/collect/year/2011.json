@@ -40,6 +40,11 @@
         "album": "Holy Ghost!"
       },
       {
+        "track": "Go Outside",
+        "artist": "Cults",
+        "album": "Cults"
+      },
+      {
         "track": "He Gets Me High",
         "artist": "Dum Dum Girls",
         "album": "He Gets Me High"
@@ -113,11 +118,6 @@
         "track": "Vomit",
         "artist": "Girls",
         "album": "Father, Son, Holy Ghost"
-      },
-      {
-        "track": "Whirring",
-        "artist": "The Joy Formidable",
-        "album": "The Big Roar"
       },
       {
         "track": "Winter Beats",

@@ -129,79 +129,9 @@
     {
       "date": "2026-12-31",
       "type": "removed",
-      "title": "French Disko",
-      "artists": "Stereolab",
-      "year": 1995
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
       "title": "She Don't Use Jelly",
       "artists": "The Flaming Lips",
       "year": 1993
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Super-Sonic",
-      "artists": "The Brian Jonestown Massacre",
-      "year": 2008
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Emerge",
-      "artists": "Fischerspooner",
-      "year": 2003
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Emerge",
-      "artists": "Fischerspooner",
-      "year": 2001
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Super-Sonic",
-      "artists": "The Brian Jonestown Massacre",
-      "year": 1997
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "French Disko",
-      "artists": "Stereolab",
-      "year": 1993
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "At the Bottom",
-      "artists": "The Clean",
-      "year": 1986
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Just Can't Get Enough",
-      "artists": "Depeche Mode",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Know The Ledge",
-      "artists": "Eric B. & Rakim",
-      "year": 1992
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Know The Ledge",
-      "artists": "Eric B. & Rakim",
-      "year": 1991
     },
     {
       "date": "2026-12-31",
@@ -227,121 +157,9 @@
     {
       "date": "2026-12-31",
       "type": "removed",
-      "title": "Tainted Love",
-      "artists": "Soft Cell",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "99 Luftballons",
-      "artists": "Nena",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Primitive Painters",
-      "artists": "Felt",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
       "title": "Salt In The Wound",
       "artists": "Julien Baker, Phoebe Bridgers, Lucy Dacus",
       "year": 2018
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Don't You Evah",
-      "artists": "Spoon",
-      "year": 2017
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "My Friend Dario",
-      "artists": "Vitalic",
-      "year": 2001
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Labour of Love - 2014 Remaster",
-      "artists": "Frente!",
-      "year": 1999
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Labour of Love - 2014 Remaster",
-      "artists": "Frente!",
-      "year": 1992
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Round and Round - Soul Mix Edit",
-      "artists": "Tevin Campbell",
-      "year": 1991
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "California Uber Alles",
-      "artists": "Dead Kennedys",
-      "year": 1987
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Blue Monday",
-      "artists": "New Order",
-      "year": 1987
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Jungle Love",
-      "artists": "The Time",
-      "year": 1985
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "Jungle Love",
-      "artists": "The Time",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "Human Fly",
-      "artists": "The Cramps",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-31",
-      "type": "added",
-      "title": "California Über Alles",
-      "artists": "Dead Kennedys",
-      "year": 1979
-    },
-    {
-      "date": "2026-12-31",
-      "type": "removed",
-      "title": "I Feel Love - 12\" Version",
-      "artists": "Donna Summer",
-      "year": 1979
-    },
-    {
-      "date": "2026-12-24",
-      "type": "removed",
-      "title": "Circles",
-      "artists": "Dag Nasty",
-      "year": 1984
     },
     {
       "date": "2026-12-24",
@@ -563,7 +381,7 @@
     {
       "date": "2026-12-04",
       "type": "added",
-      "title": "Now I\u2019m",
+      "title": "Now I’m",
       "artists": "Grace Ives",
       "year": 2026
     },
@@ -675,13 +493,6 @@
     {
       "date": "2026-12-01",
       "type": "added",
-      "title": "Primitive Painters",
-      "artists": "Felt",
-      "year": 1984
-    },
-    {
-      "date": "2026-12-01",
-      "type": "added",
       "title": "Fortune - Remastered Edition",
       "artists": "Felt",
       "year": 1982
@@ -711,7 +522,7 @@
       "date": "2026-11-26",
       "type": "removed",
       "title": "Countdown",
-      "artists": "Beyonc\u00e9",
+      "artists": "Beyoncé",
       "year": 2011
     },
     {
@@ -739,7 +550,7 @@
       "date": "2026-11-23",
       "type": "added",
       "title": "What Else Is There? - Thin White Duke Mix",
-      "artists": "R\u00f6yksopp",
+      "artists": "Röyksopp",
       "year": 2005
     },
     {
@@ -949,7 +760,7 @@
       "date": "2026-11-09",
       "type": "added",
       "title": "Nicole Kidman",
-      "artists": "AD\u00c9LA",
+      "artists": "ADÉLA",
       "year": 2026
     },
     {
@@ -1028,13 +839,6 @@
       "title": "Is Loser An Emotion You Feel Too?",
       "artists": "The Femcels",
       "year": 2026
-    },
-    {
-      "date": "2026-10-12",
-      "type": "added",
-      "title": "99 Luftballons",
-      "artists": "Nena",
-      "year": 1984
     },
     {
       "date": "2026-10-07",
@@ -2104,7 +1908,7 @@
         {
           "id": "2J6QnTjHIWwXErNWyF0RUC",
           "title": "It's Like That",
-          "artists": "Run\u2013D.M.C."
+          "artists": "Run–D.M.C."
         },
         {
           "id": "0QUpBXTOdB4JJyTGFN6dH1",
@@ -2198,8 +2002,8 @@
         },
         {
           "id": "3k9dGCm2R2Y70e87aMHYC3",
-          "title": "Hablando a Tu Coraz\u00f3n",
-          "artists": "Charly Garc\u00eda, Pedro Aznar"
+          "title": "Hablando a Tu Corazón",
+          "artists": "Charly García, Pedro Aznar"
         },
         {
           "id": "1YrnDTqvcnUKxAIeXyaEmU",
@@ -2279,7 +2083,7 @@
         {
           "id": "4tPFEWRuNQhibDQSGB2PVE",
           "title": "Don't Want to Know If You Are Lonely",
-          "artists": "H\u00fcsker D\u00fc"
+          "artists": "Hüsker Dü"
         },
         {
           "id": "3gKwVWwKmeuFtPubICbOGc",
@@ -2299,7 +2103,7 @@
         {
           "id": "6LdpVTJzigyi2vbKe8mZAr",
           "title": "My Adidas",
-          "artists": "Run\u2013D.M.C."
+          "artists": "Run–D.M.C."
         },
         {
           "id": "5VGl1VsTtPO2gbhHrhB5Lx",
@@ -2479,7 +2283,7 @@
         {
           "id": "4x4e63yL8r7tOFcZ0n6KHe",
           "title": "Mandinka",
-          "artists": "Sin\u00e9ad O'Connor"
+          "artists": "Sinéad O'Connor"
         },
         {
           "id": "01q4ccXbvPlCwZ1fPiFaeM",
@@ -2904,7 +2708,7 @@
         {
           "id": "5GHY1DFWKz3Prg2V0Iodqo",
           "title": "Nothing Compares 2 U",
-          "artists": "Sin\u00e9ad O'Connor"
+          "artists": "Sinéad O'Connor"
         },
         {
           "id": "3P5dVXm98CgVuEpcW2HsUk",
@@ -3153,7 +2957,7 @@
         },
         {
           "id": "2k9AGbzQIGqPz2PDBVuobA",
-          "title": "T\u00fa por m\u00ed",
+          "title": "Tú por mí",
           "artists": "Christina y Los Subterraneos, Christina Rosenvinge"
         },
         {
@@ -3444,7 +3248,7 @@
         {
           "id": "4z1fNs2B7KndCsvyPgrhq5",
           "title": "Hyperballad",
-          "artists": "Bj\u00f6rk"
+          "artists": "Björk"
         },
         {
           "id": "6fRLrrBdeLToeH30d2aCfA",
@@ -4038,8 +3842,8 @@
         },
         {
           "id": "55gISxV37mffOW2DbSskT3",
-          "title": "Star\u00e1lfur",
-          "artists": "Sigur R\u00f3s"
+          "title": "Starálfur",
+          "artists": "Sigur Rós"
         },
         {
           "id": "1UmmSKPdCtBuJsmbZG9G3u",
@@ -4059,7 +3863,7 @@
         {
           "id": "5l7icgnicl7JToRxPkSXyy",
           "title": "The Truth",
-          "artists": "Handsome Boy Modeling School, Dan The Automator, Prince Paul, R\u00f3is\u00edn Murphy, J-Live"
+          "artists": "Handsome Boy Modeling School, Dan The Automator, Prince Paul, Róisín Murphy, J-Live"
         },
         {
           "id": "4agp6oHofabdUedr0B1krj",
@@ -4254,12 +4058,12 @@
         {
           "id": "4MY8NLRDPXKn6CCsGLweLL",
           "title": "So Easy",
-          "artists": "R\u00f6yksopp"
+          "artists": "Röyksopp"
         },
         {
           "id": "135lkyQRwFlWfmHjJTxtld",
           "title": "Takeover",
-          "artists": "JA\u0178-Z"
+          "artists": "JAŸ-Z"
         },
         {
           "id": "4KXnXMoNxZjcvpT7wZWCmy",
@@ -4274,7 +4078,7 @@
         {
           "id": "5bnX0zhTVV1H5gNVjVhgaL",
           "title": "Hidden Place",
-          "artists": "Bj\u00f6rk"
+          "artists": "Björk"
         },
         {
           "id": "1OKZqBMP3JK8LkpXVKNEr5",
@@ -4454,7 +4258,7 @@
         {
           "id": "331TLlSwGbVcNKJMkylNbK",
           "title": "Untitled #1 - Vaka",
-          "artists": "Sigur R\u00f3s"
+          "artists": "Sigur Rós"
         },
         {
           "id": "67vYdAAM3oGsEImCRfbtsF",
@@ -4544,7 +4348,7 @@
         {
           "id": "6EuGf9ZfK9CcSoq2M0SYto",
           "title": "What Your Soul Sings",
-          "artists": "Massive Attack, Sin\u00e9ad O'Connor"
+          "artists": "Massive Attack, Sinéad O'Connor"
         },
         {
           "id": "0yxgGfzCSolvyRgtLlQjrH",
@@ -4694,7 +4498,7 @@
         {
           "id": "10s7SDz0eBQVFRFu644GeH",
           "title": "Ever Somber",
-          "artists": "d\u00e4lek"
+          "artists": "dälek"
         },
         {
           "id": "3ndnCzbPRmAKpDdZyb8jIE",
@@ -4779,7 +4583,7 @@
         {
           "id": "4Fr6fS9B8HiAJ1VLwgPmIk",
           "title": "What Else Is There? - Thin White Duke Mix",
-          "artists": "R\u00f6yksopp"
+          "artists": "Röyksopp"
         },
         {
           "id": "2YxXuCdbUpil3P7tRjhW1t",
@@ -4853,8 +4657,8 @@
         },
         {
           "id": "5Vt0rEdLdrCMajmncRqT4S",
-          "title": "Hopp\u00edpolla - 2025 Remaster",
-          "artists": "Sigur R\u00f3s"
+          "title": "Hoppípolla - 2025 Remaster",
+          "artists": "Sigur Rós"
         }
       ]
     },
@@ -5009,7 +4813,7 @@
         {
           "id": "2yPoXCs7BSIUrucMdK5PzV",
           "title": "Umbrella",
-          "artists": "Rihanna, JA\u0178-Z"
+          "artists": "Rihanna, JAŸ-Z"
         },
         {
           "id": "4gQP59lYowoVb9hlYMKboc",
@@ -5164,7 +4968,7 @@
         {
           "id": "4MvZ76WfNDmkVeQKmqzkah",
           "title": "Fuego",
-          "artists": "Bomba Est\u00e9reo"
+          "artists": "Bomba Estéreo"
         },
         {
           "id": "69Sd4fE8pU2R3YyJ5oa7Ny",
@@ -5414,7 +5218,7 @@
         {
           "id": "5al9is1AQnaI3lTi20DUG6",
           "title": "Cold War",
-          "artists": "Janelle Mon\u00e1e"
+          "artists": "Janelle Monáe"
         },
         {
           "id": "6LUfuyLgvgqrykiTE6sJHY",
@@ -5499,7 +5303,7 @@
         {
           "id": "2eIdWFdGzkpeuYhvSVEeKb",
           "title": "Baby Can't Stop - Aeroplane Remix",
-          "artists": "Lindstr\u00f8m, Christabelle"
+          "artists": "Lindstrøm, Christabelle"
         }
       ]
     },
@@ -5509,7 +5313,7 @@
         {
           "id": "7r6PigmGzlB3YPB7wvBBbi",
           "title": "No Church In The Wild",
-          "artists": "JA\u0178-Z, Kanye West, Frank Ocean, THE-DREAM"
+          "artists": "JAŸ-Z, Kanye West, Frank Ocean, THE-DREAM"
         },
         {
           "id": "3gQZdiGlObKaY274Q3lnoH",
@@ -6068,7 +5872,7 @@
         },
         {
           "id": "5BIQR6Ibumf2WHKlKOJKJY",
-          "title": "La Tierra del Olvido (feat. Fanny Lu, Fonseca, Maluma, Andrea Echeverri, Cholo Valderrama, Coral Group & Herencia de Timbiqu\u00ed) - 2015",
+          "title": "La Tierra del Olvido (feat. Fanny Lu, Fonseca, Maluma, Andrea Echeverri, Cholo Valderrama, Coral Group & Herencia de Timbiquí) - 2015",
           "artists": "Carlos Vives, Fanny Lu, Fonseca, Maluma, Andrea Echeverri, Cholo Valderrama, Coral Group, Herencia de Timbiqui"
         },
         {
@@ -6098,7 +5902,7 @@
         },
         {
           "id": "734xplxSpoW22U5OeeZcr8",
-          "title": "Se\u00f1orita",
+          "title": "Señorita",
           "artists": "Vince Staples"
         },
         {
@@ -6139,7 +5943,7 @@
         {
           "id": "1Q9PT8sgU7q9IH7kb5dSwv",
           "title": "Stonemilker",
-          "artists": "Bj\u00f6rk"
+          "artists": "Björk"
         },
         {
           "id": "7lPgKA5mLFNmGPMdb07OlM",
@@ -6184,7 +5988,7 @@
         {
           "id": "0lnIJmgcUpEpe4AZACjayW",
           "title": "Sorry",
-          "artists": "Beyonc\u00e9"
+          "artists": "Beyoncé"
         },
         {
           "id": "7MXVkk9YMctZqd1Srtv4MB",
@@ -6479,7 +6283,7 @@
         {
           "id": "06EAtSDu3KSoi4fbA3ZjoB",
           "title": "Crazy, Classic, Life",
-          "artists": "Janelle Mon\u00e1e"
+          "artists": "Janelle Monáe"
         },
         {
           "id": "7blNhlXimy77PduXyWtmcI",
@@ -6518,8 +6322,8 @@
         },
         {
           "id": "5r8mGKhCDIVWb3AG4hm0l0",
-          "title": "PIENSO EN TU MIR\u00c1 - Cap.3: Celos",
-          "artists": "ROSAL\u00cdA"
+          "title": "PIENSO EN TU MIRÁ - Cap.3: Celos",
+          "artists": "ROSALÍA"
         },
         {
           "id": "6tBoGL2cAkf4e7737QQUU9",
@@ -6549,7 +6353,7 @@
         {
           "id": "192FqQ5d6oLUF37TE63Mvj",
           "title": "It Don't Hinder Me",
-          "artists": "Ang\u00e9lica Garcia"
+          "artists": "Angélica Garcia"
         },
         {
           "id": "3A0ITFj6kbb9CggwtPe55f",
@@ -6599,7 +6403,7 @@
         {
           "id": "2qG5sZ7Si6sdK74qLxedYM",
           "title": "Con Altura",
-          "artists": "ROSAL\u00cdA, J Balvin, El Guincho"
+          "artists": "ROSALÍA, J Balvin, El Guincho"
         },
         {
           "id": "39exKIvycQDgs4T6uXdyu0",
@@ -6693,7 +6497,7 @@
         },
         {
           "id": "66bYcZdmQX5uUYewYpNuxX",
-          "title": "Can\u2019t Do Much",
+          "title": "Can’t Do Much",
           "artists": "Waxahatchee"
         },
         {
@@ -6709,7 +6513,7 @@
         {
           "id": "6N1rVxZ2pYKDcDOj5x5XhQ",
           "title": "KLK",
-          "artists": "Arca, ROSAL\u00cdA"
+          "artists": "Arca, ROSALÍA"
         },
         {
           "id": "21xrZYH6Z851YT8OgYtbxk",
@@ -6758,7 +6562,7 @@
         },
         {
           "id": "3sqmHaUVKizwwoKsHMVc1U",
-          "title": "4\u00c6M",
+          "title": "4ÆM",
           "artists": "Grimes"
         },
         {
@@ -6798,7 +6602,7 @@
         },
         {
           "id": "2AID9aFUUt0M76951vXasG",
-          "title": "Do You Think We\u2019ll Last Forever?",
+          "title": "Do You Think We’ll Last Forever?",
           "artists": "Caroline Rose"
         }
       ]
@@ -6939,11 +6743,11 @@
         {
           "id": "2FYGZDfsAnNsrm1gVbyKnG",
           "title": "SAOKO",
-          "artists": "ROSAL\u00cdA"
+          "artists": "ROSALÍA"
         },
         {
           "id": "6G12ZafqofSq7YtrMqUm76",
-          "title": "Monoton\u00eda",
+          "title": "Monotonía",
           "artists": "Shakira, Ozuna"
         },
         {
@@ -6978,12 +6782,12 @@
         },
         {
           "id": "57tOHMzHsLEJzXXEJNXas6",
-          "title": "Machina (feat. Mariana Salda\u00f1a)",
+          "title": "Machina (feat. Mariana Saldaña)",
           "artists": "Boy Harsher, BOAN"
         },
         {
           "id": "1IHWl5LamUGEuP4ozKQSXZ",
-          "title": "Tit\u00ed Me Pregunt\u00f3",
+          "title": "Tití Me Preguntó",
           "artists": "Bad Bunny"
         },
         {
@@ -7014,7 +6818,7 @@
         {
           "id": "3IRHPt9MGFCUhunOcqZC7R",
           "title": "midnight sun",
-          "artists": "Nil\u00fcfer Yanya"
+          "artists": "Nilüfer Yanya"
         },
         {
           "id": "3W9LUDqaup6AK5uoozN7Wh",
@@ -7159,7 +6963,7 @@
         {
           "id": "6VCNxAwxA83j2jE3QZpYPr",
           "title": "Oral",
-          "artists": "Bj\u00f6rk, ROSAL\u00cdA"
+          "artists": "Björk, ROSALÍA"
         },
         {
           "id": "2FRIWWs5xxPoQrk5pMmsQN",
@@ -7394,7 +7198,7 @@
         {
           "id": "4ORvXsPK9AJmDzm36BYcdy",
           "title": "Reliquia",
-          "artists": "ROSAL\u00cdA"
+          "artists": "ROSALÍA"
         },
         {
           "id": "02kTd6gB8IsBwPygDTHE4c",
@@ -7719,7 +7523,7 @@
         {
           "id": "70cHKK8bHAfJrOGVnfRG9J",
           "title": "Nicole Kidman",
-          "artists": "AD\u00c9LA"
+          "artists": "ADÉLA"
         },
         {
           "id": "32oEEIjEsjx4oB2bMnNYYs",
@@ -7788,7 +7592,7 @@
         },
         {
           "id": "3FxQbxKpiBTfTMO2MFrwbg",
-          "title": "Now I\u2019m",
+          "title": "Now I’m",
           "artists": "Grace Ives"
         },
         {

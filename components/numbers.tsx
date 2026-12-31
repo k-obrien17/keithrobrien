@@ -67,7 +67,7 @@ export function NumbersHeader({
 
 export const rowClass = "border-b border-[var(--color-border)] py-3 last:border-b-0";
 export const yearLinkClass =
-  "inline-flex min-h-[44px] items-center font-bold text-[var(--color-fg)] transition-colors hover:text-[var(--color-accent)]";
+  "inline-flex min-h-[44px] min-w-[44px] items-center font-bold text-[var(--color-fg)] transition-colors hover:text-[var(--color-accent)]";
 
 export function Note({ children }: { children: ReactNode }) {
   return <p className="mb-6 text-[15px] text-[var(--color-muted)]">{children}</p>;

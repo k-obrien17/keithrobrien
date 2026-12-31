@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/container";
+import { YearGrid } from "@/components/year-grid";
 import { CollectHeader } from "@/components/collect-header";
 import { GoatRow } from "@/components/goat-row";
 import { getYears } from "@/lib/collect";
@@ -37,6 +38,11 @@ type Lane = {
 
 const LANES: Lane[] = [
   {
+    label: "numbers",
+    href: "/collect/numbers",
+    blurb: "Top directors, actors, shows, artists and years, by my own scores.",
+  },
+  {
     label: "watching",
     href: "/collect/watching",
     blurb: "A top 10 of all time and the most recently logged, out of 10.",
@@ -50,11 +56,6 @@ const LANES: Lane[] = [
     label: "music",
     href: "/collect/music",
     blurb: "25 songs for every year, with a Spotify link.",
-  },
-  {
-    label: "numbers",
-    href: "/collect/numbers",
-    blurb: "Top directors, actors, shows, artists and years, by my own scores.",
   },
 ];
 
@@ -106,15 +107,46 @@ export default function CollectPage() {
       <CollectHeader crumb="// collect" title="Collect">
         <p>
           One man&apos;s corpus. The entertainment I love on a year-by-year basis
-          and over time. Plus some fun aggregations.
+          and over time. Plus some{" "}
+          <Link
+            href="/collect/numbers"
+            className="text-[var(--color-accent)] underline underline-offset-4"
+          >
+            fun aggregations
+          </Link>
+          .
         </p>
       </CollectHeader>
 
-      <div className="border-t border-[var(--color-border)]">
+      <nav aria-label="Collect sections in detail" className="border-t border-[var(--color-border)]">
+        {LANES.map((lane, i) => (
+          <LaneRow key={lane.label} lane={lane} n={i + 1} />
+        ))}
+      </nav>
+
+      <Container className="py-10">
+        <GoatRow />
+      </Container>
+
+      <section id="years" className="scroll-mt-16 border-t border-[var(--color-border)]">
         <Container className="py-10">
-          <GoatRow />
+          <h2 className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
+            By year
+          </h2>
+          <p className="mt-2 text-[15px] text-[var(--color-muted)]">
+            Everything I loved in a given year, gathered on one page.
+          </p>
+          <div className="mt-6">
+            <YearGrid years={getYears()} base="/collect" label="Best of" />
+          </div>
+          <Link
+            href="/collect/changelog"
+            className="mt-6 inline-flex min-h-[44px] items-center text-[14px] text-[var(--color-muted)] hover:text-[var(--color-accent)] transition-colors"
+          >
+            Changelog &rarr;
+          </Link>
         </Container>
-      </div>
+      </section>
 
       {listening.playlistId && (
         <div className="border-t border-[var(--color-border)]">
@@ -189,39 +221,6 @@ export default function CollectPage() {
           </Container>
         </div>
       )}
-
-      <nav aria-label="Collect sections" className="border-t border-[var(--color-border)]">
-        {LANES.map((lane, i) => (
-          <LaneRow key={lane.label} lane={lane} n={i + 1} />
-        ))}
-      </nav>
-
-      <Container className="py-12">
-        <h2 className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
-          By year
-        </h2>
-        <p className="mt-2 text-[15px] text-[var(--color-muted)]">
-          Everything I loved in a given year, gathered on one page.
-        </p>
-        <ul className="mt-6 grid grid-cols-4 gap-2 sm:grid-cols-6 md:grid-cols-8">
-          {getYears().map((y) => (
-            <li key={y}>
-              <Link
-                href={`/collect/${y}`}
-                className="flex min-h-[48px] items-center justify-center border border-[var(--color-border)] text-[16px] font-bold tracking-[-0.02em] text-[var(--color-fg)] transition-colors hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
-              >
-                {y}
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <Link
-          href="/collect/changelog"
-          className="mt-6 inline-flex min-h-[44px] items-center text-[14px] text-[var(--color-muted)] hover:text-[var(--color-accent)] transition-colors"
-        >
-          Changelog &rarr;
-        </Link>
-      </Container>
     </>
   );
 }

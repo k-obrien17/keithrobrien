@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Section } from "@/components/section";
 import { CollectHeader } from "@/components/collect-header";
 import { ComingSoon } from "@/components/collect-lists";
+import { YearGrid } from "@/components/year-grid";
 import { getMusicYears } from "@/lib/collect";
 
 export const metadata: Metadata = {
@@ -54,23 +55,7 @@ export default function MusicPage() {
 
       <Section label="By year">
         {years.length ? (
-          <ul className="space-y-3">
-            {years.map((y) => (
-              <li
-                key={y}
-                className="border-b border-[var(--color-border)] pb-3 last:border-b-0"
-              >
-                <Link
-                  href={`/collect/music/${y}`}
-                  className="group flex items-baseline gap-4"
-                >
-                  <span className="text-[15px] text-[var(--color-fg)] group-hover:text-[var(--color-accent)] transition-colors">
-                    Songs of {y}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <YearGrid years={years} base="/collect/music" label="Songs of" />
         ) : (
           <ComingSoon />
         )}
@@ -83,7 +68,7 @@ export default function MusicPage() {
       <Section label="Changelog">
         <Link
           href="/collect/changelog"
-          className="text-[14px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
+          className="inline-flex min-h-[44px] items-center text-[14px] text-[var(--color-fg)] hover:text-[var(--color-accent)] transition-colors"
         >
           Full changelog &rarr;
         </Link>

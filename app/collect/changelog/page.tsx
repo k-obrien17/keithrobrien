@@ -60,12 +60,12 @@ function describeEntry(entry: ChangelogEntry): string {
 
 function EntryRow({ entry }: { entry: ChangelogEntry }) {
   return (
-    <li className="flex items-baseline gap-3 text-[14px] border-b border-[var(--color-border)] pb-3 last:border-b-0">
-      <span className="text-[12px] uppercase tracking-[0.06em] text-[var(--color-faint)] w-[110px] shrink-0">
+    <li className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-b border-[var(--color-border)] py-3 text-[14px] last:border-b-0 sm:flex-nowrap">
+      <span className="text-[12px] uppercase tracking-[0.06em] text-[var(--color-faint)] shrink-0 sm:w-[110px]">
         {domainLabel(entry)}
       </span>
-      <span className="flex-1 text-[var(--color-muted)]">{describeEntry(entry)}</span>
-      <span className="text-[var(--color-faint)] w-[80px] text-right shrink-0">
+      <span className="order-last w-full min-w-0 text-[var(--color-fg)] [overflow-wrap:anywhere] sm:order-none sm:w-auto sm:flex-1">{describeEntry(entry)}</span>
+      <span className="text-[var(--color-faint)] shrink-0 whitespace-nowrap text-right text-[13px]">
         {new Date(entry.date).toLocaleDateString("en-US", {
           month: "short",
           day: "numeric",

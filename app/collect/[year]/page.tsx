@@ -4,9 +4,9 @@ import { notFound } from "next/navigation";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { YearHighlights } from "@/components/year-highlights";
-import { FilmList } from "@/components/collect-lists";
+import { AlbumList, FilmList } from "@/components/collect-lists";
 import { getYears, getYearData, getTopFilm, getTopShow } from "@/lib/collect";
-import { getAlbumOfYear } from "@/lib/album-of-year";
+import { getAlbumOfYear, getTopAlbums } from "@/lib/album-of-year";
 
 export function generateStaticParams() {
   return getYears().map((y) => ({ year: String(y) }));
@@ -62,6 +62,7 @@ export default async function YearPage({
   const next = years[idx - 1]; // newer
 
   const album = getAlbumOfYear(y);
+  const albums = getTopAlbums(y);
   const film = getTopFilm(y);
   const show = getTopShow(y);
   const tracks = data.music?.tracks ?? [];
@@ -110,6 +111,12 @@ export default async function YearPage({
           </div>
         ) : null}
       </Container>
+
+      {albums.length ? (
+        <Section label="Albums">
+          <AlbumList albums={albums} />
+        </Section>
+      ) : null}
 
       {data.film.length ? (
         <Section label="Film">

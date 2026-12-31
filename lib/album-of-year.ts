@@ -9,8 +9,17 @@ export interface AlbumOfYear {
   cover_url: string | null;
 }
 
+const data = albumOfYearJson as {
+  by_year: Record<string, AlbumOfYear>;
+  top_by_year?: Record<string, AlbumOfYear[]>;
+};
+
 /** The owner's highest-rated album released in a given year, if any. */
 export function getAlbumOfYear(year: number): AlbumOfYear | null {
-  const byYear = (albumOfYearJson as { by_year: Record<string, AlbumOfYear> }).by_year;
-  return byYear[String(year)] ?? null;
+  return data.by_year[String(year)] ?? null;
+}
+
+/** The owner's top albums released in a given year, best first. */
+export function getTopAlbums(year: number): AlbumOfYear[] {
+  return data.top_by_year?.[String(year)] ?? [];
 }

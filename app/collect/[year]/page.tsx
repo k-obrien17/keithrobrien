@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { YearHighlights } from "@/components/year-highlights";
-import { FilmList, BookList } from "@/components/collect-lists";
+import { FilmList } from "@/components/collect-lists";
 import { getYears, getYearData, getTopFilm, getTopShow } from "@/lib/collect";
 import { getAlbumOfYear } from "@/lib/album-of-year";
 
@@ -25,7 +25,7 @@ export async function generateMetadata({
   const y = parseYear(year);
   if (y === null || !getYears().includes(y)) return {};
   const title = `Best of ${y}`;
-  const description = `Keith O'Brien's favorites of ${y} in one place: songs of the year with a Spotify link, top films ranked by his own score, TV, and reading.`;
+  const description = `Keith O'Brien's favorites of ${y} in one place: songs of the year with a Spotify link, top films ranked by his own score, and TV.`;
   return {
     title,
     description,
@@ -167,12 +167,6 @@ export default async function YearPage({
               Songs of {y}, with albums →
             </Link>
           </p>
-        </Section>
-      ) : null}
-
-      {data.reading.length ? (
-        <Section label="Reading">
-          <BookList books={data.reading} />
         </Section>
       ) : null}
 

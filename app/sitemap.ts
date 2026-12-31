@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/collect/watching",
     "/collect/albums",
     "/collect/music",
-    "/collect/reading",
     ...getYears().map((y) => `/collect/${y}`),
     ...getMusicYears().map((y) => `/collect/music/${y}`),
     ...getFilmYears().map((y) => `/collect/watching/${y}`),

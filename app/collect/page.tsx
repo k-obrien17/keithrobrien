@@ -8,12 +8,12 @@ import { getYears } from "@/lib/collect";
 export const metadata: Metadata = {
   title: "Collect",
   description:
-    "What Keith O'Brien is watching, listening to, and reading: all-time top tens, songs of the year, and favorite films by year. Curated picks, not a feed.",
+    "What Keith O'Brien is watching and listening to: all-time top tens, songs of the year, and favorite films by year. Curated picks, not a feed.",
   alternates: { canonical: "/collect" },
   openGraph: {
     title: "Keith O'Brien — Collect",
     description:
-      "What I'm watching, listening to, and reading. Curated picks, not a feed.",
+      "What I'm watching and listening to. Curated picks, not a feed.",
     url: "/collect",
     type: "website",
     siteName: "Keith O'Brien",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Keith O'Brien — Collect",
     description:
-      "What I'm watching, listening to, and reading. Curated picks, not a feed.",
+      "What I'm watching and listening to. Curated picks, not a feed.",
     images: ["/opengraph-image"],
   },
 };
@@ -49,11 +49,6 @@ const LANES: Lane[] = [
     label: "music",
     href: "/collect/music",
     blurb: "Songs of the year, ranked, with a Spotify link.",
-  },
-  {
-    label: "reading",
-    href: "/collect/reading",
-    blurb: "Books and pieces worth keeping.",
   },
 ];
 
@@ -89,7 +84,7 @@ const jsonLd = {
   "@type": "CollectionPage",
   name: "Collect",
   description:
-    "What Keith O'Brien is watching, listening to, and reading: all-time top tens, songs of the year, and favorite films by year.",
+    "What Keith O'Brien is watching and listening to: all-time top tens, songs of the year, and favorite films by year.",
   url: `${SITE_URL}/collect`,
   isPartOf: { "@id": `${SITE_URL}/#website` },
   author: { "@id": `${SITE_URL}/#person` },
@@ -101,7 +96,7 @@ export default function CollectPage() {
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <CollectHeader crumb="// collect" title="Collect">
         <p>
-          What I&apos;m watching, listening to, and reading. Curated picks, not
+          What I&apos;m watching and listening to. Curated picks, not
           a feed: the handful worth pointing at, kept up to date by hand.
         </p>
       </CollectHeader>

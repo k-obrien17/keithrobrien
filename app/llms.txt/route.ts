@@ -72,7 +72,7 @@ ${writingSection}## Newsletters
 
 - [Projects](${SITE}/projects): software and side-projects
 - [Writing](${SITE}/writing): essay index
-- [Collect](${SITE}/collect): what Keith is watching, listening to, and reading
+- [Collect](${SITE}/collect): what Keith is watching and listening to
 - [Collect: Watching](${SITE}/collect/watching): movies and TV, including an all-time top 10
 - [Collect: Albums](${SITE}/collect/albums): top-ranked albums, exact order
 - [Collect: Music](${SITE}/collect/music): songs of the year by year, plus an all-time list

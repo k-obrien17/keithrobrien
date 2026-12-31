@@ -12,14 +12,20 @@ export function YearBrowser({
   counts = {},
 }: {
   years: number[];
-  counts?: Record<number, { songs: number; films: number; shows: number }>;
+  counts?: Record<number, { songs: number; films: number; shows: number; albums: number }>;
 }) {
-  const [index, setIndex] = useState(0);
+  // Open on the newest year that has something in it, not an empty new one.
+  const [index, setIndex] = useState(() =>
+    Math.max(0, years.findIndex((y) => {
+      const c = counts[y];
+      return c && c.songs + c.films + c.shows + c.albums > 0;
+    })),
+  );
   const year = years[index];
 
   const canOlder = index < years.length - 1;
   const canNewer = index > 0;
-  const selectedCounts = counts[year] ?? { songs: 0, films: 0, shows: 0 };
+  const selectedCounts = counts[year] ?? { songs: 0, films: 0, shows: 0, albums: 0 };
 
   return (
     <div className="flex flex-wrap items-center gap-6">
@@ -41,6 +47,7 @@ export function YearBrowser({
       </Link>
       <span className="text-[14px] text-[var(--color-muted)] tabular-nums">
         {[selectedCounts.songs ? `${selectedCounts.songs} songs` : null,
+          selectedCounts.albums ? `${selectedCounts.albums} albums` : null,
           selectedCounts.films ? `${selectedCounts.films} films` : null,
           selectedCounts.shows ? `${selectedCounts.shows} shows` : null]
           .filter(Boolean)

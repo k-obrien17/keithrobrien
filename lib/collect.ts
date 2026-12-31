@@ -36,12 +36,14 @@ export type YearData = {
   film: Film[];
   tv: Film[];
   reading: Book[];
+  /** Still being filled in: the page shows its gaps instead of hiding them. */
+  open: boolean;
 };
 
 const YEAR_DIR = path.join(process.cwd(), "content/collect/year");
 const annualYears = annual.years as Record<string, { film: Film[]; tv: Film[] }>;
 
-type HandYear = { music?: YearMusic; reading?: Book[] };
+type HandYear = { music?: YearMusic; reading?: Book[]; open?: boolean };
 
 type ShowPin = { title: string; season?: number };
 const showPins = showOrder.years as Record<string, ShowPin[]>;
@@ -101,6 +103,7 @@ export function getYearData(year: number): YearData {
     // hand-picked show is never cut before the picks apply. Trim after ordering.
     tv: orderShows(year, a.tv ?? []).slice(0, 5),
     reading: hand.reading ?? [],
+    open: hand.open === true,
   };
 }
 

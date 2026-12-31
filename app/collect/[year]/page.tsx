@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Section } from "@/components/section";
 import { Container } from "@/components/container";
 import { YearHighlights } from "@/components/year-highlights";
-import { AlbumList, FilmList } from "@/components/collect-lists";
+import { AlbumList, ComingSoon, FilmList } from "@/components/collect-lists";
 import { getYears, getYearData, getTopFilm, getTopShow } from "@/lib/collect";
 import { getAlbumOfYear, getTopAlbums } from "@/lib/album-of-year";
 import { getSongOfYear } from "@/lib/song-of-year";
@@ -26,7 +26,9 @@ export async function generateMetadata({
   const y = parseYear(year);
   if (y === null || !getYears().includes(y)) return {};
   const title = `Best of ${y}`;
-  const description = `Keith O'Brien's favorites of ${y} in one place: songs of the year with a Spotify link, top films ranked by his own score, and TV.`;
+  const description = getYearData(y).open
+    ? `Keith O'Brien's favorites of ${y}, filling in through the year: albums, songs, films and TV.`
+    : `Keith O'Brien's favorites of ${y} in one place: songs of the year with a Spotify link, top films ranked by his own score, and TV.`;
   return {
     title,
     description,
@@ -107,9 +109,9 @@ export default async function YearPage({
             ) : null}
           </div>
         </div>
-        {album || song || film || show ? (
+        {data.open || album || song || film || show ? (
           <div className="mt-10 border-t border-[var(--color-border)] pt-8">
-            <YearHighlights album={album} song={song} film={film} show={show} />
+            <YearHighlights album={album} song={song} film={film} show={show} open={data.open} />
           </div>
         ) : null}
       </Container>
@@ -117,6 +119,10 @@ export default async function YearPage({
       {albums.length ? (
         <Section label="Albums">
           <AlbumList albums={albums} />
+        </Section>
+      ) : data.open ? (
+        <Section label="Albums">
+          <ComingSoon>My top five, as I score them.</ComingSoon>
         </Section>
       ) : null}
 
@@ -132,11 +138,19 @@ export default async function YearPage({
             </Link>
           </p>
         </Section>
+      ) : data.open ? (
+        <Section label="Film">
+          <ComingSoon>My top five, once I&apos;ve scored ten.</ComingSoon>
+        </Section>
       ) : null}
 
       {data.tv.length ? (
         <Section label="TV">
           <FilmList films={data.tv} />
+        </Section>
+      ) : data.open ? (
+        <Section label="TV">
+          <ComingSoon>My top five seasons, once I&apos;ve scored three.</ComingSoon>
         </Section>
       ) : null}
 
@@ -176,6 +190,10 @@ export default async function YearPage({
               Songs of {y}, with albums →
             </Link>
           </p>
+        </Section>
+      ) : data.open ? (
+        <Section label="Songs">
+          <ComingSoon>25 songs, once the playlist is done.</ComingSoon>
         </Section>
       ) : null}
 

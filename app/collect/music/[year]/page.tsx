@@ -22,7 +22,7 @@ export async function generateMetadata({
   const { year } = await params;
   const y = parseYear(year);
   if (y === null || !getMusicYears().includes(y)) return {};
-  const ranked = getYearData(y).music?.ranked ?? true;
+  const ranked = getYearData(y).music?.ranked ?? false;
   const title = `Songs of ${y}`;
   const description = ranked
     ? `Keith O'Brien's songs of the year for ${y}: a hand-picked, ranked tracklist with a Spotify playlist link. One list per year, kept by hand.`

@@ -143,20 +143,6 @@
       "date": "2026-11-08",
       "domain": "tv",
       "type": "watched",
-      "title": "Justified",
-      "year": 2010
-    },
-    {
-      "date": "2026-11-08",
-      "domain": "tv",
-      "type": "watched",
-      "title": "It's Always Sunny in Philadelphia",
-      "year": 2005
-    },
-    {
-      "date": "2026-11-08",
-      "domain": "tv",
-      "type": "watched",
       "title": "Six Feet Under",
       "year": 2001
     },
@@ -883,13 +869,6 @@
       "type": "watched",
       "title": "Justified",
       "year": 2010
-    },
-    {
-      "date": "2026-07-24",
-      "domain": "tv",
-      "type": "watched",
-      "title": "Slow Horses",
-      "year": 2022
     },
     {
       "date": "2026-07-24",

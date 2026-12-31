@@ -1,6 +1,288 @@
 {
   "changes": [
     {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "Monty Python's Flying Circus",
+      "year": 1969,
+      "rank": 1
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "Barry",
+      "year": 2018,
+      "rank": 2
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "30 Rock",
+      "year": 2006,
+      "rank": 3
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "Mr. Show with Bob and David",
+      "year": 1995,
+      "rank": 4
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "Deadwood",
+      "year": 2004,
+      "rank": 5
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "Atlanta",
+      "year": 2016,
+      "rank": 6
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "Andor",
+      "year": 2022,
+      "rank": 7
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "Party Down",
+      "year": 2009,
+      "rank": 8
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "entered",
+      "title": "The Sopranos",
+      "year": 1999,
+      "rank": 9
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "rank-change",
+      "title": "The Leftovers",
+      "year": 2014,
+      "rank": 10,
+      "previousRank": 5
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "The Wire",
+      "year": 2002,
+      "previousRank": 1
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "Fargo",
+      "year": 2014,
+      "previousRank": 2
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "The Rehearsal",
+      "year": 2022,
+      "previousRank": 3
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "Halt and Catch Fire",
+      "year": 2014,
+      "previousRank": 4
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "Mad Men",
+      "year": 2007,
+      "previousRank": 6
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "Station Eleven",
+      "year": 2021,
+      "previousRank": 7
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "Twin Peaks",
+      "year": 1990,
+      "previousRank": 8
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "Curb Your Enthusiasm",
+      "year": 2000,
+      "previousRank": 9
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "tv",
+      "type": "exited",
+      "title": "Arrested Development",
+      "year": 2003,
+      "previousRank": 10
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "annual",
+      "type": "entered",
+      "title": "The X-Files",
+      "year": 1998,
+      "rank": 3
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "annual",
+      "type": "rank-change",
+      "title": "Pi",
+      "year": 1998,
+      "rank": 4,
+      "previousRank": 3
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "annual",
+      "type": "rank-change",
+      "title": "Saving Private Ryan",
+      "year": 1998,
+      "rank": 5,
+      "previousRank": 4
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "annual",
+      "type": "exited",
+      "title": "Ronin",
+      "year": 1998,
+      "previousRank": 5
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "annual",
+      "type": "entered",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "rank": 4
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "annual",
+      "type": "rank-change",
+      "title": "Obsession",
+      "year": 2026,
+      "rank": 5,
+      "previousRank": 4
+    },
+    {
+      "date": "2026-12-31",
+      "domain": "annual",
+      "type": "exited",
+      "title": "Backrooms",
+      "year": 2026,
+      "previousRank": 5
+    },
+    {
+      "date": "2026-12-30",
+      "domain": "movies",
+      "type": "watched",
+      "title": "Nirvanna the Band the Show the Movie",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "domain": "movies",
+      "type": "watched",
+      "title": "The End of Oak Street",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "domain": "movies",
+      "type": "watched",
+      "title": "Digger",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "domain": "movies",
+      "type": "watched",
+      "title": "Dune: Part Three",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "domain": "movies",
+      "type": "watched",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "domain": "tv",
+      "type": "watched",
+      "title": "Lanterns",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-21",
+      "domain": "tv",
+      "type": "watched",
+      "title": "Squid Game",
+      "year": 2021
+    },
+    {
+      "date": "2026-11-21",
+      "domain": "tv",
+      "type": "watched",
+      "title": "That '70s Show",
+      "year": 1998
+    },
+    {
+      "date": "2026-11-21",
+      "domain": "tv",
+      "type": "watched",
+      "title": "Dexter",
+      "year": 2006
+    },
+    {
+      "date": "2026-11-21",
+      "domain": "tv",
+      "type": "watched",
+      "title": "The Walking Dead",
+      "year": 2010
+    },
+    {
       "date": "2026-11-21",
       "domain": "tv",
       "type": "rank-change",

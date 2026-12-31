@@ -1,0 +1,334 @@
+{
+  "note": "Hand-picked by the owner: one song per year, chosen from that year's Best-of playlist. Edit by hand. Cover art is the album the song is on, from the Cover Art Archive.",
+  "by_year": {
+    "1979": {
+      "track": "We Have a Technical",
+      "artist": "Tubeway Army",
+      "album": "Replicas (Remastered)",
+      "mb_url": "https://musicbrainz.org/release-group/c1fa1051-0993-397d-be13-2daec83eb841",
+      "cover_url": "https://coverartarchive.org/release-group/c1fa1051-0993-397d-be13-2daec83eb841/front-500"
+    },
+    "1980": {
+      "track": "Love Will Tear Us Apart",
+      "artist": "Joy Division",
+      "album": "Love Will Tear Us Apart",
+      "mb_url": "https://musicbrainz.org/release-group/c9420b71-00be-424d-a336-a62cd573dde8",
+      "cover_url": null
+    },
+    "1981": {
+      "track": "Poor Old Soul, Pt. 1",
+      "artist": "Orange Juice",
+      "album": "Coals to Newcastle",
+      "mb_url": "https://musicbrainz.org/release-group/fd3d082f-56f2-4d06-96fb-c7ff643edc26",
+      "cover_url": "https://coverartarchive.org/release-group/fd3d082f-56f2-4d06-96fb-c7ff643edc26/front-500"
+    },
+    "1982": {
+      "track": "Situation",
+      "artist": "Yaz",
+      "album": "Upstairs At Eric's",
+      "mb_url": "https://musicbrainz.org/release-group/ca189e76-5704-3097-8dad-b6e1923bc917",
+      "cover_url": "https://coverartarchive.org/release-group/ca189e76-5704-3097-8dad-b6e1923bc917/front-500"
+    },
+    "1983": {
+      "track": "Dance",
+      "artist": "ESG",
+      "album": "Come Away with ESG",
+      "mb_url": "https://musicbrainz.org/release-group/56f22288-1033-3f71-8eed-026e8aeabb01",
+      "cover_url": "https://coverartarchive.org/release-group/56f22288-1033-3f71-8eed-026e8aeabb01/front-500"
+    },
+    "1984": {
+      "track": "So. Central Rain",
+      "artist": "R.E.M.",
+      "album": "Reckoning",
+      "mb_url": "https://musicbrainz.org/release-group/eec55734-1387-3aa3-af3d-ff0ae8083806",
+      "cover_url": "https://coverartarchive.org/release-group/eec55734-1387-3aa3-af3d-ff0ae8083806/front-500"
+    },
+    "1985": {
+      "track": "Primitive Painters",
+      "artist": "Felt",
+      "album": "Absolute Classic Masterpieces",
+      "mb_url": "https://musicbrainz.org/release-group/a386e2c7-3097-3f5a-aeb3-8b79c24bea0a",
+      "cover_url": "https://coverartarchive.org/release-group/a386e2c7-3097-3f5a-aeb3-8b79c24bea0a/front-500"
+    },
+    "1986": {
+      "track": "Fall On Me",
+      "artist": "R.E.M.",
+      "album": "Lifes Rich Pageant (Deluxe Edition)",
+      "mb_url": "https://musicbrainz.org/release-group/8b6b2628-7bd4-3fed-9d65-cf4e5dc45939",
+      "cover_url": "https://coverartarchive.org/release-group/8b6b2628-7bd4-3fed-9d65-cf4e5dc45939/front-500"
+    },
+    "1987": {
+      "track": "Levitate Me",
+      "artist": "Pixies",
+      "album": "Come On Pilgrim",
+      "mb_url": "https://musicbrainz.org/release-group/2a251d31-9958-35f1-b2b1-a64d5541715d",
+      "cover_url": "https://coverartarchive.org/release-group/2a251d31-9958-35f1-b2b1-a64d5541715d/front-500"
+    },
+    "1988": {
+      "track": "The Symphony",
+      "artist": "Marley Marl",
+      "album": "In Control Volume 1",
+      "mb_url": "https://musicbrainz.org/release-group/4d2f307c-1551-3c88-847d-60545633a02f",
+      "cover_url": "https://coverartarchive.org/release-group/4d2f307c-1551-3c88-847d-60545633a02f/front-500"
+    },
+    "1989": {
+      "track": "Waterfall",
+      "artist": "The Stone Roses",
+      "album": "The Stone Roses",
+      "mb_url": "https://musicbrainz.org/release-group/88b86fe0-26f5-3949-817a-8082145e704d",
+      "cover_url": "https://coverartarchive.org/release-group/88b86fe0-26f5-3949-817a-8082145e704d/front-500"
+    },
+    "1990": {
+      "track": "Freedom! '90",
+      "artist": "George Michael",
+      "album": "Listen Without Prejudice / MTV Unplugged (Deluxe)",
+      "mb_url": "https://musicbrainz.org/release-group/a0467615-94c3-3268-a425-9285273adb24",
+      "cover_url": "https://coverartarchive.org/release-group/a0467615-94c3-3268-a425-9285273adb24/front-500"
+    },
+    "1991": {
+      "track": "Lounge Act",
+      "artist": "Nirvana",
+      "album": "Nevermind (Remastered)",
+      "mb_url": "https://musicbrainz.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef",
+      "cover_url": null
+    },
+    "1992": {
+      "track": "Know The Ledge",
+      "artist": "Eric B. & Rakim",
+      "album": "Don't Sweat The Technique",
+      "mb_url": "https://musicbrainz.org/release-group/9dfddf97-e254-3864-8033-1b87f75d902f",
+      "cover_url": "https://coverartarchive.org/release-group/9dfddf97-e254-3864-8033-1b87f75d902f/front-500"
+    },
+    "1993": {
+      "track": "Cherub Rock",
+      "artist": "The Smashing Pumpkins",
+      "album": "Siamese Dream (Deluxe Edition)",
+      "mb_url": "https://musicbrainz.org/release-group/a159e102-18bb-42ca-a59e-5f96a7eff241",
+      "cover_url": "https://coverartarchive.org/release-group/a159e102-18bb-42ca-a59e-5f96a7eff241/front-500"
+    },
+    "1994": {
+      "track": "It's A Fire",
+      "artist": "Portishead",
+      "album": "Dummy",
+      "mb_url": "https://musicbrainz.org/release-group/48140466-cff6-3222-bd55-63c27e43190d",
+      "cover_url": "https://coverartarchive.org/release-group/48140466-cff6-3222-bd55-63c27e43190d/front-500"
+    },
+    "1995": {
+      "track": "Shadowboxin'",
+      "artist": "GZA, Method Man",
+      "album": "Liquid Swords",
+      "mb_url": "https://musicbrainz.org/release-group/6075a004-e983-3a00-8a13-50af32f0e200",
+      "cover_url": "https://coverartarchive.org/release-group/6075a004-e983-3a00-8a13-50af32f0e200/front-500"
+    },
+    "1996": {
+      "track": "The Stars Of Track And Field",
+      "artist": "Belle and Sebastian",
+      "album": "If You're Feeling Sinister",
+      "mb_url": "https://musicbrainz.org/release-group/66be5deb-75d5-3737-9037-1c745891d3ec",
+      "cover_url": "https://coverartarchive.org/release-group/66be5deb-75d5-3737-9037-1c745891d3ec/front-500"
+    },
+    "1997": {
+      "track": "Da Funk",
+      "artist": "Daft Punk",
+      "album": "Homework",
+      "mb_url": "https://musicbrainz.org/release-group/00054665-89fa-33d5-a8f0-1728ea8c32c3",
+      "cover_url": "https://coverartarchive.org/release-group/00054665-89fa-33d5-a8f0-1728ea8c32c3/front-500"
+    },
+    "1998": {
+      "track": "Ghost",
+      "artist": "Neutral Milk Hotel",
+      "album": "In the Aeroplane Over the Sea",
+      "mb_url": "https://musicbrainz.org/release-group/8f310800-045b-3e12-8268-50b3d33a2267",
+      "cover_url": "https://coverartarchive.org/release-group/8f310800-045b-3e12-8268-50b3d33a2267/front-500"
+    },
+    "1999": {
+      "track": "Hot Topic",
+      "artist": "Le Tigre",
+      "album": "Le Tigre",
+      "mb_url": "https://musicbrainz.org/release-group/116d142c-e7fd-3902-8ca5-0d4999abd00e",
+      "cover_url": "https://coverartarchive.org/release-group/116d142c-e7fd-3902-8ca5-0d4999abd00e/front-500"
+    },
+    "2000": {
+      "track": "3030",
+      "artist": "Deltron 3030",
+      "album": "Deltron 3030",
+      "mb_url": "https://musicbrainz.org/release-group/a55be3b5-1d86-317a-ac22-49655313bae0",
+      "cover_url": "https://coverartarchive.org/release-group/a55be3b5-1d86-317a-ac22-49655313bae0/front-500"
+    },
+    "2001": {
+      "track": "July",
+      "artist": "Low",
+      "album": "Things We Lost in the Fire",
+      "mb_url": "https://musicbrainz.org/release-group/71a852c2-60b8-3bea-9e4c-373b1069be28",
+      "cover_url": "https://coverartarchive.org/release-group/71a852c2-60b8-3bea-9e4c-373b1069be28/front-500"
+    },
+    "2002": {
+      "track": "Untitled",
+      "artist": "Interpol",
+      "album": "Turn On The Bright Lights: The Tenth Anniversary Edition (Remastered)",
+      "mb_url": "https://musicbrainz.org/release-group/e7227840-5ef2-3813-af26-15dab34e1a51",
+      "cover_url": "https://coverartarchive.org/release-group/e7227840-5ef2-3813-af26-15dab34e1a51/front-500"
+    },
+    "2003": {
+      "track": "Farewell Transmission",
+      "artist": "Songs: Ohia, Jason Molina",
+      "album": "Magnolia Electric Co. (Deluxe Edition)",
+      "mb_url": "https://musicbrainz.org/release-group/135d0421-2a60-36ca-97a1-c3f91203b74c",
+      "cover_url": "https://coverartarchive.org/release-group/135d0421-2a60-36ca-97a1-c3f91203b74c/front-500"
+    },
+    "2004": {
+      "track": "Rebellion (Lies)",
+      "artist": "Arcade Fire",
+      "album": "Funeral",
+      "mb_url": "https://musicbrainz.org/release-group/05affa96-5959-32da-8d75-1c9eb985ca59",
+      "cover_url": "https://coverartarchive.org/release-group/05affa96-5959-32da-8d75-1c9eb985ca59/front-500"
+    },
+    "2005": {
+      "track": "Losing My Edge",
+      "artist": "LCD Soundsystem",
+      "album": "LCD Soundsystem",
+      "mb_url": "https://musicbrainz.org/release-group/0276770a-5f4b-3b0a-936c-69e295f3c5b9",
+      "cover_url": "https://coverartarchive.org/release-group/0276770a-5f4b-3b0a-936c-69e295f3c5b9/front-500"
+    },
+    "2006": {
+      "track": "You Are the Generation That Bought More Shoes and You Get What You Deserve",
+      "artist": "Johnny Boy",
+      "album": "Johnny Boy",
+      "mb_url": "https://musicbrainz.org/release-group/2e404d0b-7607-34ab-b6f7-74d99908d186",
+      "cover_url": null
+    },
+    "2007": {
+      "track": "You Could Have Both",
+      "artist": "The Long Blondes",
+      "album": "Someone To Drive You Home (Standard Version)",
+      "mb_url": "https://musicbrainz.org/release-group/fc2c8e55-5dec-396f-a5c7-d61259254a70",
+      "cover_url": "https://coverartarchive.org/release-group/fc2c8e55-5dec-396f-a5c7-d61259254a70/front-500"
+    },
+    "2008": {
+      "track": "The Kids Don't Stand A Chance",
+      "artist": "Vampire Weekend",
+      "album": "Vampire Weekend",
+      "mb_url": "https://musicbrainz.org/release-group/44878c8d-4b85-3d7b-9ed2-143b9fbb9169",
+      "cover_url": "https://coverartarchive.org/release-group/44878c8d-4b85-3d7b-9ed2-143b9fbb9169/front-500"
+    },
+    "2009": {
+      "track": "I'm Not Done",
+      "artist": "Fever Ray",
+      "album": "Fever Ray",
+      "mb_url": "https://musicbrainz.org/release-group/5ed697c6-32fe-3ef1-a4ba-adc295304a13",
+      "cover_url": "https://coverartarchive.org/release-group/5ed697c6-32fe-3ef1-a4ba-adc295304a13/front-500"
+    },
+    "2010": {
+      "track": "Rill Rill",
+      "artist": "Sleigh Bells",
+      "album": "Treats",
+      "mb_url": "https://musicbrainz.org/release-group/4089b4e7-eef7-4433-838f-1ca531754cf6",
+      "cover_url": "https://coverartarchive.org/release-group/4089b4e7-eef7-4433-838f-1ca531754cf6/front-500"
+    },
+    "2011": {
+      "track": "Kaputt",
+      "artist": "Destroyer",
+      "album": "Kaputt",
+      "mb_url": "https://musicbrainz.org/release-group/145e5f9c-7be0-4728-80ed-c5e020b362f1",
+      "cover_url": "https://coverartarchive.org/release-group/145e5f9c-7be0-4728-80ed-c5e020b362f1/front-500"
+    },
+    "2012": {
+      "track": "212",
+      "artist": "Azealia Banks, Lazy Jay",
+      "album": "Broke with Expensive Taste",
+      "mb_url": "https://musicbrainz.org/release-group/387abedf-df02-4922-8975-c89c156019c5",
+      "cover_url": "https://coverartarchive.org/release-group/387abedf-df02-4922-8975-c89c156019c5/front-500"
+    },
+    "2013": {
+      "track": "I Blame Myself",
+      "artist": "Sky Ferreira",
+      "album": "Night Time, My Time",
+      "mb_url": "https://musicbrainz.org/release-group/64b9807d-ed23-47a3-a388-41c82bfd8069",
+      "cover_url": "https://coverartarchive.org/release-group/64b9807d-ed23-47a3-a388-41c82bfd8069/front-500"
+    },
+    "2014": {
+      "track": "Avant Gardener",
+      "artist": "Courtney Barnett",
+      "album": "The Double Ep: A Sea of Split Peas",
+      "mb_url": "https://musicbrainz.org/release-group/82d1fb38-4b67-425e-9cf9-274d87df034a",
+      "cover_url": "https://coverartarchive.org/release-group/82d1fb38-4b67-425e-9cf9-274d87df034a/front-500"
+    },
+    "2015": {
+      "track": "Stonemilker",
+      "artist": "Björk",
+      "album": "Vulnicura",
+      "mb_url": "https://musicbrainz.org/release-group/73efadfc-07db-42bd-81ab-7a35a2601990",
+      "cover_url": "https://coverartarchive.org/release-group/73efadfc-07db-42bd-81ab-7a35a2601990/front-500"
+    },
+    "2016": {
+      "track": "Sister",
+      "artist": "Angel Olsen",
+      "album": "MY WOMAN",
+      "mb_url": "https://musicbrainz.org/release-group/c9db1003-a83a-49b7-b04c-237e05260969",
+      "cover_url": "https://coverartarchive.org/release-group/c9db1003-a83a-49b7-b04c-237e05260969/front-500"
+    },
+    "2017": {
+      "track": "Star Roving",
+      "artist": "Slowdive",
+      "album": "Star Roving",
+      "mb_url": "https://musicbrainz.org/release-group/9510a2ca-4a1a-4104-9b05-f7b10fd8222c",
+      "cover_url": "https://coverartarchive.org/release-group/9510a2ca-4a1a-4104-9b05-f7b10fd8222c/front-500"
+    },
+    "2018": {
+      "track": "PIENSO EN TU MIRÁ",
+      "artist": "ROSALÍA",
+      "album": "El Mal Querer",
+      "mb_url": "https://musicbrainz.org/release-group/bb525db3-81e4-4c05-b529-23fa05f35c12",
+      "cover_url": "https://coverartarchive.org/release-group/bb525db3-81e4-4c05-b529-23fa05f35c12/front-500"
+    },
+    "2019": {
+      "track": "Zoo Eyes",
+      "artist": "Aldous Harding",
+      "album": "Designer",
+      "mb_url": "https://musicbrainz.org/release-group/189a9252-59e5-4395-b745-f690915cf213",
+      "cover_url": "https://coverartarchive.org/release-group/189a9252-59e5-4395-b745-f690915cf213/front-500"
+    },
+    "2020": {
+      "track": "Street Fighter",
+      "artist": "SAULT",
+      "album": "Untitled (Rise)",
+      "mb_url": "https://musicbrainz.org/release-group/c24db83b-e929-4dbf-b270-6344a7ea4fea",
+      "cover_url": "https://coverartarchive.org/release-group/c24db83b-e929-4dbf-b270-6344a7ea4fea/front-500"
+    },
+    "2021": {
+      "track": "I Can Wait",
+      "artist": "Low",
+      "album": "HEY WHAT",
+      "mb_url": "https://musicbrainz.org/release-group/b835ce22-736e-4338-8a88-f558daa84d60",
+      "cover_url": "https://coverartarchive.org/release-group/b835ce22-736e-4338-8a88-f558daa84d60/front-500"
+    },
+    "2022": {
+      "track": "After The Earthquake",
+      "artist": "Alvvays",
+      "album": "Blue Rev",
+      "mb_url": "https://musicbrainz.org/release-group/0e68df76-a5fc-4d70-9ff6-e71e2ad83330",
+      "cover_url": "https://coverartarchive.org/release-group/0e68df76-a5fc-4d70-9ff6-e71e2ad83330/front-500"
+    },
+    "2023": {
+      "track": "Chosen to Deserve",
+      "artist": "Wednesday",
+      "album": "Rat Saw God",
+      "mb_url": "https://musicbrainz.org/release-group/a0ad316d-89a2-4f49-b439-8296ca98be01",
+      "cover_url": "https://coverartarchive.org/release-group/a0ad316d-89a2-4f49-b439-8296ca98be01/front-500"
+    },
+    "2024": {
+      "track": "Docket",
+      "artist": "Blondshell, Bully",
+      "album": "Docket (feat. Bully)",
+      "mb_url": "https://musicbrainz.org/release-group/39cb82fb-1ecd-4be6-909e-c33f277fa767",
+      "cover_url": "https://coverartarchive.org/release-group/39cb82fb-1ecd-4be6-909e-c33f277fa767/front-500"
+    },
+    "2025": {
+      "track": "A thousand lies",
+      "artist": "Smerz",
+      "album": "Big city life",
+      "mb_url": "https://musicbrainz.org/release-group/d3d7d45e-8300-4393-a031-e3d5273b0b4a",
+      "cover_url": "https://coverartarchive.org/release-group/d3d7d45e-8300-4393-a031-e3d5273b0b4a/front-500"
+    }
+  }
+}

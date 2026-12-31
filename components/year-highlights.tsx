@@ -24,7 +24,7 @@ function Pick({
 }) {
   const body = (
     <>
-      <span className="block h-[200px] sm:h-[230px]">{art}</span>
+      <span className="block sm:h-[230px]">{art}</span>
       <span className="mt-4 block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
         {label}
       </span>
@@ -62,7 +62,7 @@ export function YearHighlights({
 }) {
   if (!album && !song && !film && !show) return null;
   return (
-    <div className="flex flex-wrap items-start gap-x-8 gap-y-10">
+    <div className="grid grid-cols-2 items-start gap-x-5 gap-y-10 sm:flex sm:flex-wrap sm:gap-x-8">
       {album ? (
         <Pick
           label="Album"

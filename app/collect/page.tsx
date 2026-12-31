@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     url: "/collect",
     type: "website",
     siteName: "Keith O'Brien",
-    images: ["/opengraph-image"],
+    images: ["/collect-share.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Keith O'Brien — Collect",
     description:
       "What I'm watching and listening to. Curated picks, not a feed.",
-    images: ["/opengraph-image"],
+    images: ["/collect-share.png"],
   },
 };
 
@@ -49,7 +49,7 @@ const LANES: Lane[] = [
   {
     label: "music",
     href: "/collect/music",
-    blurb: "Songs of the year, ranked, with a Spotify link.",
+    blurb: "25 songs for every year, with a Spotify link.",
   },
 ];
 

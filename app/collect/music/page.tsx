@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "/collect/music",
     type: "website",
     siteName: "Keith O'Brien",
-    images: ["/opengraph-image"],
+    images: ["/collect-share.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Keith O'Brien — Music",
     description: "Songs of the year, by year, plus an all-time list.",
-    images: ["/opengraph-image"],
+    images: ["/collect-share.png"],
   },
 };
 
@@ -47,8 +47,8 @@ export default function MusicPage() {
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <CollectHeader crumb="// collect · music" title="Music">
         <p>
-          What I&apos;m listening to, kept by hand. Songs of the year are ranked
-          per year with a Spotify link; an all-time list is on the way.
+          What I&apos;m listening to, kept by hand. Each year has its
+          songs in alphabetical order, with a Spotify link; an all-time list is on the way.
         </p>
       </CollectHeader>
 

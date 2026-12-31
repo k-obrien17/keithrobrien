@@ -6,8 +6,8 @@ import { Artwork } from "@/components/album-cover";
 
 // The picks of the year for /collect/[year], shown as artwork across the top
 // of the page: album cover, song (its album cover), film poster, show poster. A pick that does not
-// exist yet is left out, so nothing ever says "TBD". The one exception is a
-// year still in progress (`open`), which holds the spot with an empty frame.
+// exist yet is left out, except in a year still in progress (`open`), which
+// holds the spot with a frame that says "TBD".
 function Pick({
   label,
   href,
@@ -56,14 +56,15 @@ function EmptyPick({ label, shape = "square" }: { label: string; shape?: "square
     <div className="max-w-[280px]">
       <div className="sm:h-[230px]">
         <div
-          className={`w-full border border-dashed border-[var(--color-border-btn)] sm:h-full sm:w-auto ${
+          className={`flex w-full items-center justify-center border border-dashed border-[var(--color-border-btn)] text-[20px] font-bold tracking-[-0.03em] text-[var(--color-muted)] sm:h-full sm:w-auto ${
             shape === "poster" ? "aspect-[2/3]" : "aspect-square"
           }`}
-        />
+        >
+          TBD
+        </div>
       </div>
       <p className="mt-4 text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
         {label}
-        <span className="sr-only">, not picked yet</span>
       </p>
     </div>
   );

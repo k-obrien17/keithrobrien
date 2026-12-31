@@ -86,73 +86,9 @@
   ],
   "top_tv": [
     {
-      "title": "Monty Python's Flying Circus",
-      "year": 1969,
-      "score": 10,
-      "type": "tv",
-      "tmdb_url": "https://www.themoviedb.org/tv/849",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hZtMtL8Pqv9FAMljN9911U4qBhI.jpg"
-    },
-    {
-      "title": "Barry",
-      "year": 2018,
-      "score": 10,
-      "type": "tv",
-      "tmdb_url": "https://www.themoviedb.org/tv/73107",
-      "poster_url": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg"
-    },
-    {
-      "title": "30 Rock",
-      "year": 2006,
-      "score": 10,
-      "type": "tv",
-      "tmdb_url": "https://www.themoviedb.org/tv/4608",
-      "poster_url": "https://image.tmdb.org/t/p/w500/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg"
-    },
-    {
-      "title": "Mr. Show with Bob and David",
-      "year": 1995,
-      "score": 10,
-      "type": "tv",
-      "tmdb_url": "https://www.themoviedb.org/tv/610",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rNPF7Zad87aXa7bQt4W4AYmnwL4.jpg"
-    },
-    {
-      "title": "Deadwood",
-      "year": 2004,
-      "score": 10,
-      "type": "tv",
-      "tmdb_url": "https://www.themoviedb.org/tv/1406",
-      "poster_url": "https://image.tmdb.org/t/p/w500/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg"
-    },
-    {
-      "title": "Atlanta",
-      "year": 2016,
-      "score": 10,
-      "type": "tv",
-      "tmdb_url": "https://www.themoviedb.org/tv/65495",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8HZyGMnPLVVb00rmrh6A2SbK9NX.jpg"
-    },
-    {
-      "title": "Andor",
-      "year": 2022,
-      "score": 10,
-      "type": "tv",
-      "tmdb_url": "https://www.themoviedb.org/tv/83867",
-      "poster_url": "https://image.tmdb.org/t/p/w500/khZqmwHQicTYoS7Flreb9EddFZC.jpg"
-    },
-    {
-      "title": "Party Down",
-      "year": 2009,
-      "score": 10,
-      "type": "tv",
-      "tmdb_url": "https://www.themoviedb.org/tv/17287",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hbsoFctJ1dDPp3KUIuUgd2E1U4r.jpg"
-    },
-    {
       "title": "The Sopranos",
       "year": 1999,
-      "score": 10,
+      "score": 9.83,
       "type": "tv",
       "tmdb_url": "https://www.themoviedb.org/tv/1398",
       "poster_url": "https://image.tmdb.org/t/p/w500/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg"
@@ -160,10 +96,74 @@
     {
       "title": "The Leftovers",
       "year": 2014,
-      "score": 10,
+      "score": 9.8,
       "type": "tv",
       "tmdb_url": "https://www.themoviedb.org/tv/54344",
       "poster_url": "https://image.tmdb.org/t/p/w500/ri8xr223xBb2TeHX3GKypvQPV2B.jpg"
+    },
+    {
+      "title": "Halt and Catch Fire",
+      "year": 2014,
+      "score": 9.78,
+      "type": "tv",
+      "tmdb_url": "https://www.themoviedb.org/tv/59659",
+      "poster_url": "https://image.tmdb.org/t/p/w500/AtKo2gANo2QBgZN9ebTAa8hXnvv.jpg"
+    },
+    {
+      "title": "Twin Peaks",
+      "year": 1990,
+      "score": 9.77,
+      "type": "tv",
+      "tmdb_url": "https://www.themoviedb.org/tv/1920",
+      "poster_url": "https://image.tmdb.org/t/p/w500/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg"
+    },
+    {
+      "title": "The Wire",
+      "year": 2002,
+      "score": 9.72,
+      "type": "tv",
+      "tmdb_url": "https://www.themoviedb.org/tv/1438",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
+    },
+    {
+      "title": "Mad Men",
+      "year": 2007,
+      "score": 9.71,
+      "type": "tv",
+      "tmdb_url": "https://www.themoviedb.org/tv/1104",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
+    },
+    {
+      "title": "Party Down",
+      "year": 2009,
+      "score": 9.7,
+      "type": "tv",
+      "tmdb_url": "https://www.themoviedb.org/tv/17287",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hbsoFctJ1dDPp3KUIuUgd2E1U4r.jpg"
+    },
+    {
+      "title": "Mr. Show with Bob and David",
+      "year": 1995,
+      "score": 9.6,
+      "type": "tv",
+      "tmdb_url": "https://www.themoviedb.org/tv/610",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rNPF7Zad87aXa7bQt4W4AYmnwL4.jpg"
+    },
+    {
+      "title": "Atlanta",
+      "year": 2016,
+      "score": 9.6,
+      "type": "tv",
+      "tmdb_url": "https://www.themoviedb.org/tv/65495",
+      "poster_url": "https://image.tmdb.org/t/p/w500/8HZyGMnPLVVb00rmrh6A2SbK9NX.jpg"
+    },
+    {
+      "title": "Deadwood",
+      "year": 2004,
+      "score": 9.6,
+      "type": "tv",
+      "tmdb_url": "https://www.themoviedb.org/tv/1406",
+      "poster_url": "https://image.tmdb.org/t/p/w500/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg"
     }
   ],
   "recently_watched": [
@@ -244,7 +244,7 @@
     {
       "title": "Dexter",
       "year": 2006,
-      "score": 8.4,
+      "score": 5.48,
       "type": "tv",
       "tmdb_url": "https://www.themoviedb.org/tv/1405",
       "poster_url": "https://image.tmdb.org/t/p/w500/q8dWfc4JwQuv3HayIZeO84jAXED.jpg",

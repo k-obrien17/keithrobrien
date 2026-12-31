@@ -127,6 +127,9 @@ export default function WatchingPage() {
       </Section>
 
       <Section label="Top 10 TV shows">
+        <p className="mb-6 text-[15px] text-[var(--color-muted)]">
+          The average of my season scores, for shows with at least three.
+        </p>
         <ol className="space-y-3">
           {topTv.map((entry, idx) => (
             <li
@@ -140,7 +143,7 @@ export default function WatchingPage() {
                 <span className="flex-1">
                   <TitleCell entry={entry} />
                 </span>
-                <Meta>{entry.score.toFixed(1)}</Meta>
+                <Meta>{entry.score.toFixed(2)}</Meta>
               </div>
             </li>
           ))}
@@ -167,7 +170,7 @@ export default function WatchingPage() {
 
       <Section label="Recently rated">
         <p className="text-[13px] text-[var(--color-muted)] mb-4">
-          The last {recent.length} I rated, newest first
+          The last {recent.length} I rated, newest first. TV scores are season averages.
         </p>
         <ul className="space-y-3">
           {recent.map((entry, idx) => (
@@ -193,7 +196,7 @@ export default function WatchingPage() {
 
       <Section label="Recently rated TV">
         <p className="text-[13px] text-[var(--color-muted)] mb-4">
-          The last {recentTv.length} TV shows I rated, newest first
+          The last {recentTv.length} TV shows I rated, newest first. Scores are season averages.
         </p>
         <ul className="space-y-3">
           {recentTv.map((entry, idx) => (

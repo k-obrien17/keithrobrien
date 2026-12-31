@@ -19,7 +19,7 @@ export function GoatRow() {
         {goats.map(({ key, label, shape, pick }) => {
           const body = (
             <>
-              <span className="block h-[200px] sm:h-[280px]">
+              <span className="block h-[200px] sm:h-[230px]">
                 <Artwork
                   src={pick.image_url}
                   title={pick.title}

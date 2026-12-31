@@ -21,6 +21,12 @@
     "url": "https://www.themoviedb.org/tv/1438",
     "image_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
   },
-  "song": null,
+  "song": {
+    "title": "Farewell Transmission",
+    "by": "Songs: Ohia",
+    "year": 2003,
+    "url": "https://musicbrainz.org/release-group/135d0421-2a60-36ca-97a1-c3f91203b74c",
+    "image_url": "https://coverartarchive.org/release-group/135d0421-2a60-36ca-97a1-c3f91203b74c/front-500"
+  },
   "book": null
 }

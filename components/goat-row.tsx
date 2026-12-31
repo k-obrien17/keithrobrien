@@ -13,7 +13,7 @@ export function GoatRow() {
         id="goat-heading"
         className="text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-accent)]"
       >
-        Best of
+        GOATs
       </h2>
       <div className="mt-6 grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-8 max-w-[580px]">
         {goats.map(({ key, label, shape, pick }) => {

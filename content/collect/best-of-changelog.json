@@ -2,6 +2,132 @@
   "changes": [
     {
       "date": "2026-12-31",
+      "type": "added",
+      "title": "Mariners Apartment Complex",
+      "artists": "Lana Del Rey",
+      "year": 2019
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "M.A.H.",
+      "artists": "U.S. Girls",
+      "year": 2018
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "HUMBLE.",
+      "artists": "Kendrick Lamar",
+      "year": 2017
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "My Love Is Better",
+      "artists": "Annie",
+      "year": 2009
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Iamundernodisguise",
+      "artists": "School Of Seven Bells",
+      "year": 2008
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Mass Romantic",
+      "artists": "The New Pornographers",
+      "year": 2000
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Spit on a Stranger",
+      "artists": "Pavement",
+      "year": 1999
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Shook Ones, Pt. II",
+      "artists": "Mobb Deep",
+      "year": 1995
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Alex Chilton - 2008 Remaster",
+      "artists": "The Replacements",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "New Sensation",
+      "artists": "INXS",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "True Faith",
+      "artists": "New Order",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Criminal Minded",
+      "artists": "Boogie Down Productions",
+      "year": 1987
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Ego Trippin'",
+      "artists": "Ultramagnetic MC's",
+      "year": 1986
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Don't You (Forget About Me)",
+      "artists": "Simple Minds",
+      "year": 1985
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Sunlight Bathed the Golden Glow",
+      "artists": "Felt",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Material Girl",
+      "artists": "Madonna",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Easy Lover",
+      "artists": "Philip Bailey, Phil Collins",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "added",
+      "title": "Cruel Summer",
+      "artists": "Bananarama",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
       "type": "removed",
       "title": "French Disko",
       "artists": "Stereolab",
@@ -2026,6 +2152,26 @@
           "id": "0QUpBXTOdB4JJyTGFN6dH1",
           "title": "Jungle Love",
           "artists": "The Time"
+        },
+        {
+          "id": "2UoPtpigX6buwUYuiZhoZa",
+          "title": "Sunlight Bathed the Golden Glow",
+          "artists": "Felt"
+        },
+        {
+          "id": "7bkyXSi4GtVfD7itZRUR3e",
+          "title": "Material Girl",
+          "artists": "Madonna"
+        },
+        {
+          "id": "5LYJ631w9ps5h9tdvac7yP",
+          "title": "Easy Lover",
+          "artists": "Philip Bailey, Phil Collins"
+        },
+        {
+          "id": "2EGaDf0cPX789H3LNeB03D",
+          "title": "Cruel Summer",
+          "artists": "Bananarama"
         }
       ]
     },
@@ -2151,6 +2297,11 @@
           "id": "1gsQmDnyXfq6jPIXYCPKHB",
           "title": "Love Vigilantes - 2015 Remaster",
           "artists": "New Order"
+        },
+        {
+          "id": "3fH4KjXFYMmljxrcGrbPj9",
+          "title": "Don't You (Forget About Me)",
+          "artists": "Simple Minds"
         }
       ]
     },
@@ -2276,6 +2427,11 @@
           "id": "4ZExvJvQXPEeYzGU0N3THi",
           "title": "Higher Love",
           "artists": "Steve Winwood"
+        },
+        {
+          "id": "0WVqFNhP455QxcS1VhIWmo",
+          "title": "Ego Trippin'",
+          "artists": "Ultramagnetic MC's"
         }
       ]
     },
@@ -2393,9 +2549,19 @@
           "artists": "U2"
         },
         {
-          "id": "2eXKIiuLZdn1H0yNAW7Fvm",
-          "title": "Criminal Minded",
-          "artists": "Boogie Down Productions"
+          "id": "2g9EvzLR2sYscJQubwKGqu",
+          "title": "Alex Chilton - 2008 Remaster",
+          "artists": "The Replacements"
+        },
+        {
+          "id": "2bxY1baYlyXNzmjOkFvqId",
+          "title": "New Sensation",
+          "artists": "INXS"
+        },
+        {
+          "id": "4fpxnJGDWFxjGvLJOqPPt8",
+          "title": "True Faith",
+          "artists": "New Order"
         }
       ]
     },
@@ -3431,6 +3597,11 @@
           "id": "6SI4JD7iyQ0rrudhCNtMv0",
           "title": "Ice Cream (feat. Ghostface Killah, Method Man & Cappadonna)",
           "artists": "Raekwon, Ghostface Killah, Method Man, Cappadonna"
+        },
+        {
+          "id": "33ZXjLCpiINn8eQIDYEPTD",
+          "title": "Shook Ones, Pt. II",
+          "artists": "Mobb Deep"
         }
       ]
     },
@@ -3946,6 +4117,11 @@
           "id": "0uNAoB7FnG3Riz4BmZfB6D",
           "title": "Soon",
           "artists": "Low"
+        },
+        {
+          "id": "6qmFqZpBMbPEDw4vniOdMv",
+          "title": "Spit on a Stranger",
+          "artists": "Pavement"
         }
       ]
     },
@@ -4071,6 +4247,11 @@
           "id": "7s3548yd3bletCda8v5zQs",
           "title": "Sweepstakes Prize",
           "artists": "Mirah"
+        },
+        {
+          "id": "2ws9VFJlPaxfeAX8YtQSiY",
+          "title": "Mass Romantic",
+          "artists": "The New Pornographers"
         }
       ]
     },
@@ -5096,6 +5277,11 @@
           "id": "3xm0eAgjnLfo9Gbd98zksE",
           "title": "Until The Day Is Done",
           "artists": "R.E.M."
+        },
+        {
+          "id": "2CCYTu7LxuVSmWVGdYfBnL",
+          "title": "Iamundernodisguise",
+          "artists": "School Of Seven Bells"
         }
       ]
     },
@@ -5221,6 +5407,11 @@
           "id": "4V0x90QcMh4ZxwHzEWOdtK",
           "title": "Feel It All Around",
           "artists": "Washed Out"
+        },
+        {
+          "id": "4bgOP8QYQDv6gs6ZFqVicI",
+          "title": "My Love Is Better",
+          "artists": "Annie"
         }
       ]
     },
@@ -6256,6 +6447,11 @@
           "id": "71MT6AXgjh1b7jcZSC9rSY",
           "title": "Baby I'm Bleeding",
           "artists": "JPEGMAFIA"
+        },
+        {
+          "id": "7KXjTSCq5nL1LoYtL7XAwS",
+          "title": "HUMBLE.",
+          "artists": "Kendrick Lamar"
         }
       ]
     },
@@ -6381,6 +6577,11 @@
           "id": "0F24vte4FYxJaB2jDU1OXy",
           "title": "PINK",
           "artists": "Mothers"
+        },
+        {
+          "id": "1TottpXvpyG2bvp7OmlIZz",
+          "title": "M.A.H.",
+          "artists": "U.S. Girls"
         }
       ]
     },
@@ -6506,6 +6707,11 @@
           "id": "0spXmYRCgO10zVvQwkj4hZ",
           "title": "Little Bit",
           "artists": "Erika de Casier"
+        },
+        {
+          "id": "6OG05bPAwUuV3OMvy2Vy1P",
+          "title": "Mariners Apartment Complex",
+          "artists": "Lana Del Rey"
         }
       ]
     },

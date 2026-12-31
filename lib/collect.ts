@@ -97,7 +97,9 @@ export function getYearData(year: number): YearData {
     year,
     music,
     film: a.film ?? [],
-    tv: orderShows(year, a.tv ?? []),
+    // The export can send more than five when seasons tie for first, so a
+    // hand-picked show is never cut before the picks apply. Trim after ordering.
+    tv: orderShows(year, a.tv ?? []).slice(0, 5),
     reading: hand.reading ?? [],
   };
 }

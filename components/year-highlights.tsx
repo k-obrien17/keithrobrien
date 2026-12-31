@@ -24,7 +24,7 @@ function Pick({
 }) {
   const body = (
     <>
-      <span className="block h-[200px] sm:h-[280px]">{art}</span>
+      <span className="block h-[200px] sm:h-[230px]">{art}</span>
       <span className="mt-4 block text-[12px] font-medium uppercase tracking-[0.14em] text-[var(--color-muted)]">
         {label}
       </span>

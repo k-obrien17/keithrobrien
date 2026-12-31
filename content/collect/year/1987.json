@@ -5,9 +5,9 @@
     "spotify_url": "https://open.spotify.com/playlist/4zTP1rjMLWenlvhRqE2Nnk",
     "tracks": [
       {
-        "track": "Criminal Minded",
-        "artist": "Boogie Down Productions",
-        "album": "Criminal Minded (Deluxe)"
+        "track": "Alex Chilton - 2008 Remaster",
+        "artist": "The Replacements",
+        "album": ""
       },
       {
         "track": "Don't Tell Yourself",
@@ -70,6 +70,11 @@
         "album": "The Lion and the Cobra"
       },
       {
+        "track": "New Sensation",
+        "artist": "INXS",
+        "album": ""
+      },
+      {
         "track": "North By North",
         "artist": "The Bats",
         "album": "Daddy's Highway"
@@ -108,6 +113,11 @@
         "track": "Touch of Grey - 2013 Remaster",
         "artist": "Grateful Dead",
         "album": "In the Dark"
+      },
+      {
+        "track": "True Faith",
+        "artist": "New Order",
+        "album": ""
       },
       {
         "track": "U Got The Look - 2020 Remaster",

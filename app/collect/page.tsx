@@ -9,12 +9,12 @@ import { getListening, getListeningChanges } from "@/lib/site-content";
 export const metadata: Metadata = {
   title: "Collect",
   description:
-    "What Keith O'Brien is watching and listening to: all-time top tens, songs of the year, and favorite films by year. Curated picks, not a feed.",
+    "What Keith O'Brien is watching and listening to: all-time top tens, songs of the year, and favorite films by year.",
   alternates: { canonical: "/collect" },
   openGraph: {
     title: "Keith O'Brien — Collect",
     description:
-      "What I'm watching and listening to. Curated picks, not a feed.",
+      "One man's corpus. The entertainment I love on a year-by-year basis and over time. Plus some fun aggregations.",
     url: "/collect",
     type: "website",
     siteName: "Keith O'Brien",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Keith O'Brien — Collect",
     description:
-      "What I'm watching and listening to. Curated picks, not a feed.",
+      "One man's corpus. The entertainment I love on a year-by-year basis and over time. Plus some fun aggregations.",
     images: ["/collect-share.png"],
   },
 };
@@ -100,8 +100,8 @@ export default function CollectPage() {
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <CollectHeader crumb="// collect" title="Collect">
         <p>
-          What I&apos;m watching and listening to. Curated picks, not
-          a feed: the handful worth pointing at, kept up to date by hand.
+          One man&apos;s corpus. The entertainment I love on a year-by-year basis
+          and over time. Plus some fun aggregations.
         </p>
       </CollectHeader>
 

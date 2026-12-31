@@ -5,11 +5,6 @@
     "spotify_url": "https://open.spotify.com/playlist/79nHgyfuhNvE8IwP42LZw1",
     "tracks": [
       {
-        "track": "99 Luftballons",
-        "artist": "Nena",
-        "album": ""
-      },
-      {
         "track": "Back on the Chain Gang - 2007 Remaster",
         "artist": "Pretenders",
         "album": "Learning to Crawl (Expanded & Remastered)"
@@ -45,11 +40,6 @@
         "album": "The Smiths"
       },
       {
-        "track": "Human Fly",
-        "artist": "The Cramps",
-        "album": "Bad Music For Bad People"
-      },
-      {
         "track": "I Feel for You",
         "artist": "Chaka Khan",
         "album": "I Feel for You"
@@ -80,6 +70,11 @@
         "album": "It's My Life"
       },
       {
+        "track": "Jungle Love",
+        "artist": "The Time",
+        "album": ""
+      },
+      {
         "track": "Just Can't Get Enough",
         "artist": "Depeche Mode",
         "album": ""
@@ -105,19 +100,9 @@
         "album": "The Unforgettable Fire (Remastered)"
       },
       {
-        "track": "Primitive Painters",
-        "artist": "Felt",
-        "album": ""
-      },
-      {
         "track": "So. Central Rain",
         "artist": "R.E.M.",
         "album": "Reckoning"
-      },
-      {
-        "track": "Tainted Love",
-        "artist": "Soft Cell",
-        "album": ""
       },
       {
         "track": "The Killing Moon",

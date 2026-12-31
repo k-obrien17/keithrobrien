@@ -12,6 +12,14 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg"
     },
     {
+      "title": "Fargo",
+      "year": 1996,
+      "score": 9.7,
+      "type": "film",
+      "tmdb_url": "https://www.themoviedb.org/movie/275",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg"
+    },
+    {
       "title": "You Can See Everything",
       "year": 2026,
       "score": 9.6,
@@ -74,14 +82,6 @@
       "type": "film",
       "tmdb_url": "https://www.themoviedb.org/movie/2118",
       "poster_url": "https://image.tmdb.org/t/p/w500/lWCgf5sD5FpMljjpkRhcC8pXcch.jpg"
-    },
-    {
-      "title": "The Zone of Interest",
-      "year": 2023,
-      "score": 9.5,
-      "type": "film",
-      "tmdb_url": "https://www.themoviedb.org/movie/467244",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg"
     }
   ],
   "top_tv": [

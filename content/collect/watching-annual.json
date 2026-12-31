@@ -715,15 +715,6 @@
       ],
       "tv": [
         {
-          "title": "Seinfeld",
-          "season": 4,
-          "year": 1992,
-          "score": 9.5,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1400",
-          "poster_url": "https://image.tmdb.org/t/p/w500/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg"
-        },
-        {
           "title": "The Simpsons",
           "season": 4,
           "year": 1992,
@@ -731,6 +722,15 @@
           "type": "tv",
           "tmdb_url": "https://www.themoviedb.org/tv/456",
           "poster_url": "https://image.tmdb.org/t/p/w500/uWpG7GqfKGQqX4YMAo3nv5OrglV.jpg"
+        },
+        {
+          "title": "Seinfeld",
+          "season": 4,
+          "year": 1992,
+          "score": 9.3,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/1400",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg"
         },
         {
           "title": "Cheers",
@@ -901,15 +901,6 @@
       ],
       "tv": [
         {
-          "title": "The Larry Sanders Show",
-          "season": 3,
-          "year": 1994,
-          "score": 9.5,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/1915",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uAYwC1jnIgwjaIAhy4SE9nnRgwN.jpg"
-        },
-        {
           "title": "The Simpsons",
           "season": 6,
           "year": 1994,
@@ -917,6 +908,15 @@
           "type": "tv",
           "tmdb_url": "https://www.themoviedb.org/tv/456",
           "poster_url": "https://image.tmdb.org/t/p/w500/uWpG7GqfKGQqX4YMAo3nv5OrglV.jpg"
+        },
+        {
+          "title": "The Larry Sanders Show",
+          "season": 3,
+          "year": 1994,
+          "score": 9.4,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/1915",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uAYwC1jnIgwjaIAhy4SE9nnRgwN.jpg"
         },
         {
           "title": "The X-Files",
@@ -1045,6 +1045,14 @@
     "1996": {
       "film": [
         {
+          "title": "Fargo",
+          "year": 1996,
+          "score": 9.7,
+          "type": "film",
+          "tmdb_url": "https://www.themoviedb.org/movie/275",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg"
+        },
+        {
           "title": "Bottle Rocket",
           "year": 1996,
           "score": 9.4,
@@ -1075,14 +1083,6 @@
           "type": "film",
           "tmdb_url": "https://www.themoviedb.org/movie/954",
           "poster_url": "https://image.tmdb.org/t/p/w500/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg"
-        },
-        {
-          "title": "That Thing You Do!",
-          "year": 1996,
-          "score": 8.7,
-          "type": "film",
-          "tmdb_url": "https://www.themoviedb.org/movie/9591",
-          "poster_url": "https://image.tmdb.org/t/p/w500/9RmZu33qHdyZFGLfhEOmkTjdNEu.jpg"
         }
       ],
       "tv": [
@@ -1132,7 +1132,7 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/uWpG7GqfKGQqX4YMAo3nv5OrglV.jpg"
         }
       ],
-      "film_pool": 29,
+      "film_pool": 30,
       "tv_pool": 10
     },
     "1997": {
@@ -1831,15 +1831,6 @@
       ],
       "tv": [
         {
-          "title": "Arrested Development",
-          "season": 2,
-          "year": 2004,
-          "score": 9.9,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4589",
-          "poster_url": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg"
-        },
-        {
           "title": "The Sopranos",
           "season": 5,
           "year": 2004,
@@ -1856,6 +1847,15 @@
           "type": "tv",
           "tmdb_url": "https://www.themoviedb.org/tv/1438",
           "poster_url": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg"
+        },
+        {
+          "title": "Arrested Development",
+          "season": 2,
+          "year": 2004,
+          "score": 9.7,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/4589",
+          "poster_url": "https://image.tmdb.org/t/p/w500/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg"
         },
         {
           "title": "Chappelle's Show",
@@ -2305,24 +2305,6 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg"
         },
         {
-          "title": "The Thick of It",
-          "season": 3,
-          "year": 2009,
-          "score": 9.9,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/4507",
-          "poster_url": "https://image.tmdb.org/t/p/w500/xuOz95tUuXclfnlOID7ejtREYqf.jpg"
-        },
-        {
-          "title": "The Whitest Kids U' Know",
-          "season": 3,
-          "year": 2009,
-          "score": 9.9,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/10420",
-          "poster_url": "https://image.tmdb.org/t/p/w500/7nBZbpqjImz5azIM91ZUaFjTdVR.jpg"
-        },
-        {
           "title": "Party Down",
           "season": 1,
           "year": 2009,
@@ -2339,6 +2321,24 @@
           "type": "tv",
           "tmdb_url": "https://www.themoviedb.org/tv/4546",
           "poster_url": "https://image.tmdb.org/t/p/w500/pjRRB1NCFJzCb0euvpia4rKDov1.jpg"
+        },
+        {
+          "title": "It's Always Sunny in Philadelphia",
+          "season": 5,
+          "year": 2009,
+          "score": 9.5,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/2710",
+          "poster_url": "https://image.tmdb.org/t/p/w185/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg"
+        },
+        {
+          "title": "Breaking Bad",
+          "season": 2,
+          "year": 2009,
+          "score": 9.4,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/1396",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg"
         }
       ],
       "film_pool": 20,
@@ -2761,15 +2761,6 @@
       ],
       "tv": [
         {
-          "title": "Fargo",
-          "season": 1,
-          "year": 2014,
-          "score": 10,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/60622",
-          "poster_url": "https://image.tmdb.org/t/p/w500/6U9CPeD8obHzweikFhiLhpc7YBT.jpg"
-        },
-        {
           "title": "Halt and Catch Fire",
           "season": 1,
           "year": 2014,
@@ -2777,6 +2768,15 @@
           "type": "tv",
           "tmdb_url": "https://www.themoviedb.org/tv/59659",
           "poster_url": "https://image.tmdb.org/t/p/w500/AtKo2gANo2QBgZN9ebTAa8hXnvv.jpg"
+        },
+        {
+          "title": "Fargo",
+          "season": 1,
+          "year": 2014,
+          "score": 9.9,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/60622",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6U9CPeD8obHzweikFhiLhpc7YBT.jpg"
         },
         {
           "title": "The Leftovers",
@@ -2863,15 +2863,6 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/AtKo2gANo2QBgZN9ebTAa8hXnvv.jpg"
         },
         {
-          "title": "Veep",
-          "season": 4,
-          "year": 2015,
-          "score": 9.9,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/2947",
-          "poster_url": "https://image.tmdb.org/t/p/w500/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
-        },
-        {
           "title": "Fargo",
           "season": 2,
           "year": 2015,
@@ -2888,6 +2879,15 @@
           "type": "tv",
           "tmdb_url": "https://www.themoviedb.org/tv/1436",
           "poster_url": "https://image.tmdb.org/t/p/w500/ie1quhMk09lDtvtAyQAHTu09R9Z.jpg"
+        },
+        {
+          "title": "Veep",
+          "season": 4,
+          "year": 2015,
+          "score": 9.8,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/2947",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg"
         },
         {
           "title": "The Leftovers",
@@ -3598,15 +3598,6 @@
       ],
       "tv": [
         {
-          "title": "Silo",
-          "season": 1,
-          "year": 2023,
-          "score": 9.5,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/125988",
-          "poster_url": "https://image.tmdb.org/t/p/w500/fDMTqUcEh6qJwWZP1SHTfoaqsCy.jpg"
-        },
-        {
           "title": "Succession",
           "season": 4,
           "year": 2023,
@@ -3614,15 +3605,6 @@
           "type": "tv",
           "tmdb_url": "https://www.themoviedb.org/tv/76331",
           "poster_url": "https://image.tmdb.org/t/p/w500/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
-        },
-        {
-          "title": "The Bear",
-          "season": 2,
-          "year": 2023,
-          "score": 9.5,
-          "type": "tv",
-          "tmdb_url": "https://www.themoviedb.org/tv/136315",
-          "poster_url": "https://image.tmdb.org/t/p/w500/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg"
         },
         {
           "title": "Party Down",
@@ -3634,6 +3616,15 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/hbsoFctJ1dDPp3KUIuUgd2E1U4r.jpg"
         },
         {
+          "title": "Silo",
+          "season": 1,
+          "year": 2023,
+          "score": 9.3,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/125988",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fDMTqUcEh6qJwWZP1SHTfoaqsCy.jpg"
+        },
+        {
           "title": "What We Do in the Shadows",
           "season": 5,
           "year": 2023,
@@ -3641,6 +3632,15 @@
           "type": "tv",
           "tmdb_url": "https://www.themoviedb.org/tv/83631",
           "poster_url": "https://image.tmdb.org/t/p/w500/wa3ZQE9kLnqwN3vQ0NNjg1NPsCa.jpg"
+        },
+        {
+          "title": "I Think You Should Leave with Tim Robinson",
+          "season": 3,
+          "year": 2023,
+          "score": 9.2,
+          "type": "tv",
+          "tmdb_url": "https://www.themoviedb.org/tv/88728",
+          "poster_url": "https://image.tmdb.org/t/p/w500/26fMaTPRczCrTUOQ5svA1Db7l4h.jpg"
         }
       ],
       "film_pool": 32,

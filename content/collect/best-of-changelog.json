@@ -3,6 +3,48 @@
     {
       "date": "2026-12-31",
       "type": "removed",
+      "title": "No One's Easy to Love",
+      "artists": "Sharon Van Etten",
+      "year": 2019
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Lust For Life",
+      "artists": "Girls",
+      "year": 2009
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Ghosts",
+      "artists": "Ladytron",
+      "year": 2008
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Tainted Love",
+      "artists": "Soft Cell",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "99 Luftballons",
+      "artists": "Nena",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
+      "title": "Primitive Painters",
+      "artists": "Felt",
+      "year": 1984
+    },
+    {
+      "date": "2026-12-31",
+      "type": "removed",
       "title": "Salt In The Wound",
       "artists": "Julien Baker, Phoebe Bridgers, Lucy Dacus",
       "year": 2018
@@ -1899,29 +1941,14 @@
           "artists": "Metallica"
         },
         {
-          "id": "58E1XVmZTODC67YNjneuXM",
-          "title": "Tainted Love",
-          "artists": "Soft Cell"
-        },
-        {
           "id": "0qi4b1l0eT3jpzeNHeFXDT",
           "title": "Just Can't Get Enough",
           "artists": "Depeche Mode"
         },
         {
-          "id": "2IJftBfq7pJ43tfnOR0RB3",
-          "title": "99 Luftballons",
-          "artists": "Nena"
-        },
-        {
           "id": "2J6QnTjHIWwXErNWyF0RUC",
           "title": "It's Like That",
           "artists": "Run–D.M.C."
-        },
-        {
-          "id": "6lNdJVx5QloSub5FcX9Pmm",
-          "title": "Primitive Painters",
-          "artists": "Felt"
         },
         {
           "id": "0QUpBXTOdB4JJyTGFN6dH1",
@@ -4964,11 +4991,6 @@
           "artists": "Los Campesinos!"
         },
         {
-          "id": "4wIZspOLYmjCbA3nA6bI8u",
-          "title": "Ghosts",
-          "artists": "Ladytron"
-        },
-        {
           "id": "4UhvA8bL35Pza2idEIXC78",
           "title": "For Our Elegant Caste",
           "artists": "of Montreal"
@@ -5107,11 +5129,6 @@
           "id": "2e3KUBfcAwAyQtgbeUBKob",
           "title": "Walkabout (W/ Noah Lennox)",
           "artists": "Atlas Sound, Noah Lennox"
-        },
-        {
-          "id": "5Xwnop0rKigPgdYv6X3vIP",
-          "title": "Lust For Life",
-          "artists": "Girls"
         },
         {
           "id": "5FRmsiVS8ybJHQCV0fjuI1",
@@ -6422,11 +6439,6 @@
           "id": "41uX0L4bro4KfKtDIIEFFe",
           "title": "FUN!",
           "artists": "Vince Staples"
-        },
-        {
-          "id": "3p0YazIk9m0WS11ZtpPa7I",
-          "title": "No One's Easy to Love",
-          "artists": "Sharon Van Etten"
         },
         {
           "id": "0spXmYRCgO10zVvQwkj4hZ",
